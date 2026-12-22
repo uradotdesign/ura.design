@@ -7,7 +7,7 @@
                 {{ range where (where .Site.RegularPages "Type" "clients") "Params.home" true }}
                 <div class="col-xl-2 col-lg-4 col-6 text-center">
                     <a class="d-flex justify-content-center" href="{{ .Page.Params.link }}" target="_blank" rel="noopener noreferrer">
-                        <img class="img-fluid client-logo" src="/img/clients/{{ .Params.image }}.svg" width="200" height="100" alt="{{ .Params.name }}">
+                        <img class="img-fluid client-logo" src="{{ (resources.Get (printf "img/clients/%s.svg" .Params.image) | fingerprint).RelPermalink }}" width="200" height="100" alt="{{ .Params.name }}">
                     </a>
                 </div>
                 {{ end }}

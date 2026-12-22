@@ -4,7 +4,9 @@
 {{- if not $image }}{{ errorf "Missing image dimensions for %s. Run npm run media." $src }}{{ end -}}
 {{- $sizes := .sizes | default "(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px" -}}
 {{- $fallback := $src | relURL -}}
-{{- if $image.webp -}}
+{{- if strings.HasSuffix $src ".svg" -}}
+  {{- $fallback = (resources.Get $src | fingerprint).RelPermalink -}}
+{{- else if $image.webp -}}
   {{- $fallback = (resources.Get (index (last 1 $image.webp) 0).src).RelPermalink -}}
   <picture>
     <source type="image/avif" srcset="{{ partial "srcset.html" $image.avif }}" sizes="{{ $sizes }}">

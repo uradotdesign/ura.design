@@ -1,9 +1,16 @@
 {{ partial "metadata.html" . }}
-<link rel="preload" as="font" href="/fonts/subsets/inter-latin-standard-normal.woff2" type="font/woff2" crossorigin>
-{{ $style := resources.Get "main.css" | fingerprint }}
+<link rel="preload" as="font" href="{{ (resources.Get "fonts/subsets/inter-latin-standard-normal.woff2" | fingerprint).RelPermalink }}" type="font/woff2" crossorigin>
+{{ $style := resources.Get "main.css" | resources.ExecuteAsTemplate "main.css" . | fingerprint }}
 <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}">
 {{ partial "favicons.html" . }}
 <script>
+  {{ if hugo.IsProduction }}
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("/sw.js").catch(() => {});
+    }, { once: true });
+  }
+  {{ end }}
   // Reserve space for enhanced controls before the browser lays out the page.
   document.documentElement.classList.add("js");
   document.addEventListener("error", event => {

@@ -6,7 +6,7 @@ const bootstrap = await readFile("node_modules/bootstrap/dist/css/bootstrap.min.
 const fonts = (await Promise.all(["standard", "standard-italic"].map(name =>
   readFile("node_modules/@fontsource-variable/inter/" + name + ".css", "utf8")
 ))).join("\n")
-  .replaceAll("./files/", "/fonts/subsets/")
+  .replaceAll(/\.\/files\/([\w-]+\.woff2)/g, '{{ (resources.Get "fonts/subsets/$1" | fingerprint).RelPermalink }}')
   // Keep the fallback for this visit if the preloaded font misses first paint.
   .replaceAll(/font-display:\s*swap;/g, "font-display: optional;");
 const custom = compile("assets/scss/main.scss", { style: "compressed" });

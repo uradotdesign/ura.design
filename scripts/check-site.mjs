@@ -39,14 +39,13 @@ for (const file of files) {
   check(links.some(l => l.rel === "icon" && l.href), "missing browser icon");
   if (alias) {
     check(files.has("favicon.ico"), "missing fallback browser icon");
-    check(tags("meta").map(attr).some(m => m["http-equiv"] === "refresh" && m.content === "0; url=" + target), "incorrect language redirect");
+    check(html === read("en/index.html"), "root must serve the canonical English homepage");
+    check(!tags("meta").some(m => attr(m)["http-equiv"]?.toLowerCase() === "refresh"), "unexpected client redirect");
   }
   check(hidden === !!meta.get("robots")?.includes("noindex"), "incorrect indexing directive");
   if (!hidden) check(canonical.length === 1 && canonical[0].href === target, "incorrect canonical");
-  if (!alias) {
-    check(tags("h1").length === 1 && tags("main").length === 1, "expected one main and h1");
-    if (file !== "404.html") check(lang === file.split("/")[0], "wrong page language");
-  }
+  check(tags("h1").length === 1 && tags("main").length === 1, "expected one main and h1");
+  if (file !== "404.html") check(lang === (alias ? "en" : file.split("/")[0]), "wrong page language");
   check(title && title === meta.get("og:title") && title === meta.get("twitter:title"), "title mismatch");
   const description = meta.get("description");
   check(!/(?:srcset|fetchpriority|loading)=/i.test(description), "image markup in page description");
@@ -103,6 +102,14 @@ for (const lang of ["en", "de"]) {
     errors.push(lang + " home feed must contain published entries and exclude utility pages");
 }
 for (const url of sitemap) if (!pages.has(url)) errors.push("missing sitemap page " + url);
+const style = [...files].find(f => /^main\.[a-f0-9]{64}\.css$/.test(f));
+if (!style || !files.has("sw.js")) errors.push("missing stylesheet or asset worker");
+if (style) {
+  const css = read(style);
+  const fonts = [...css.matchAll(/url\(\/(fonts\/subsets\/[^)]+\.woff2)\)/g)].map(m => m[1]);
+  if (!fonts.length || fonts.some(f => !files.has(f) || !/\.[a-f0-9]{64}\.woff2$/.test(f)))
+    errors.push("missing or unversioned font");
+}
 if (read("CNAME").trim() !== new URL(origin).host || !read("robots.txt").includes(origin + "/sitemap.xml"))
   errors.push("incorrect domain or robots.txt");
 if (errors.length) {

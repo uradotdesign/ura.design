@@ -201,8 +201,24 @@ disableHugoGeneratorInject = true
     target = "static"
   [[module.mounts]]
     source = "node_modules/@fontsource-variable/inter/files"
+    target = "assets/fonts/subsets"
+    files = ["*-standard-normal.woff2", "*-standard-italic.woff2"]
+  # Keep unversioned URLs available for previously downloaded stylesheets.
+  [[module.mounts]]
+    source = "node_modules/@fontsource-variable/inter/files"
     target = "static/fonts/subsets"
     files = ["*-standard-normal.woff2", "*-standard-italic.woff2"]
   [[module.mounts]]
     source = "node_modules/@fontsource-variable/inter/LICENSE"
     target = "static/fonts/subsets/LICENSE.txt"
+
+# Match the published root document when running the local server.
+[[server.redirects]]
+  from = "/"
+  to = "/en/"
+  status = 200
+  force = true
+[[server.redirects]]
+  from = "/**"
+  to = "/404.html"
+  status = 404
