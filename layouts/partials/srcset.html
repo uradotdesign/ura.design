@@ -1,0 +1,6 @@
+{{- $urls := slice -}}
+{{- range . -}}
+  {{- $file := resources.Get .src -}}
+  {{- $urls = $urls | append (printf "%s %dw" $file.RelPermalink (int .width)) -}}
+{{- end -}}
+{{- return (delimit $urls ", ") -}}

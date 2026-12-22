@@ -210,6 +210,25 @@ async function interactions() {
     assert.equal(await page.locator("html").getAttribute("data-theme"), "dark");
     await page.locator("#theme-toggle").click();
   }
+  await page.goto(origin + "/en/blog/securedrop-styleguide/");
+  const lead = page.locator(".post-content picture img").first();
+  await lead.evaluate(img => img.decode());
+  assert.equal(await lead.getAttribute("fetchpriority"), "high");
+  // WebKit builds without an AVIF decoder should select WebP immediately.
+  const selected = await lead.evaluate(img => img.currentSrc);
+  if (browser.browserType().name() === "chromium") assert.match(selected, /\.avif$/);
+  else assert.match(selected, /\.(avif|webp)$/);
+  // Simulate a browser that cannot use the preferred format.
+  await lead.evaluate(img => img.parentElement.querySelector("source").remove());
+  await page.waitForFunction(() => {
+    const image = document.querySelector(".post-content picture img");
+    return image.currentSrc.endsWith(".webp") && image.complete && image.naturalWidth > 0;
+  });
+  await page.goto(origin + "/en/work/ooni/");
+  await page.locator(".animation-sample").scrollIntoViewIfNeeded();
+  await page.locator(".animation-sample.is-ready").waitFor();
+  await page.locator('[data-animation="play"]').click();
+  await page.locator('[data-animation="pause"]').click();
   await scriptFailure(page);
   await ctx.close();
   await fallbacks("light");

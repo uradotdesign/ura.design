@@ -9,10 +9,8 @@
            data-categories="{{ range .Params.categories }}{{ . | urlize }} {{ end }}">
         <article class="{{ if eq $i 0 }}first background-blue-50{{ else }}card{{ end }}">
           {{ if lt $i 5 }}
-            {{ $cover := resources.Get (strings.TrimPrefix "/" .Params.image) }}
-            {{ $thumb := $cover.Fill "672x378 webp q73" }}
-            <img class="grayscale mb-3" src="{{ $thumb.RelPermalink }}" alt="" width="672" height="378"
-                 {{ if eq $i 0 }}fetchpriority="high"{{ else }}loading="lazy"{{ end }}>
+            {{ partial "responsive-image.html" (dict "src" .Params.image "card" true "class" "grayscale mb-3"
+              "sizes" (cond (eq $i 0) "(max-width: 767px) calc(100vw - 48px), (max-width: 1199px) 45vw, 850px" "(max-width: 767px) 85vw, 365px") "priority" (eq $i 0)) }}
           {{ end }}
           <div class="data">
             <p class="info mb-1">{{ i18n "readingTime" .ReadingTime }} / <strong><time datetime="{{ .Date.Format "2006-01-02" }}">{{ time.Format ":date_medium" .Date }}</time></strong></p>

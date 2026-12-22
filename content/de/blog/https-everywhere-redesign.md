@@ -41,16 +41,16 @@ After completing the research phase, we started shaping the design. We decided t
 
 ### Original
 
-{{% figure src="/img/blog/httpse-old.webp" alt="HTTPSE Old Interface" %}}
+{{< figure src="/img/blog/httpse-old.webp" alt="HTTPSE Old Interface" >}}
 
 ### Iteration
 
-{{% figure src="/img/blog/httpse-iteration.webp" alt="HTTPSE Iteration 1 Interface" %}}
+{{< figure src="/img/blog/httpse-iteration.webp" alt="HTTPSE Iteration 1 Interface" >}}
 
 ### Iteration 2 & 3
 
-{{% figure src="/img/blog/httpse-iteration2.webp" alt="HTTPSE New Interface" %}}
-{{% figure src="/img/blog/httpse-iteration3.webp" alt="HTTPSE New Interface" %}}
+{{< figure src="/img/blog/httpse-iteration2.webp" alt="HTTPSE New Interface" >}}
+{{< figure src="/img/blog/httpse-iteration3.webp" alt="HTTPSE New Interface" >}}
 
 ## Conclusion
 

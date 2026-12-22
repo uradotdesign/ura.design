@@ -73,6 +73,14 @@ footer .social-link:is(:hover, :focus-visible) .inline-svg {
 // Keep transparent children, icons and illustrations on their component surface.
 @mixin contrast {
   color-scheme: dark;
+  --surface: #{$gray-900};
+  --surface-soft: #{$gray-800};
+  --ink: #{$gray-50};
+  --muted: #{$gray-300};
+  --rule: #{$gray-500};
+  --action: #{$contrast};
+  --action-hover: #{$blue-200};
+  --on-action: #{$gray-950};
   --bs-body-bg: #{$gray-900};
   --bs-body-color: #{$gray-50};
   --bs-heading-color: #{$gray-50};
@@ -111,7 +119,7 @@ footer .social-link:is(:hover, :focus-visible) .inline-svg {
   .acctoggle { box-shadow: inset 0 0 0 2px $contrast; }
   .home a, .design, .see-more, .book-button, [data-animation] {
     border: 2px solid $contrast;
-    background: transparent;
+    background: transparent !important;
     &:is(:hover, :focus-visible, :active) {
       background: $contrast !important;
       color: $gray-950 !important;

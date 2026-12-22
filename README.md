@@ -6,6 +6,8 @@ This Hugo project serves [old.ura.design](https://old.ura.design/). The current 
 
 Use Hugo 0.173.0 and Node.js 24. From the repository root, run `npm ci --ignore-scripts` and `npm run dev`. Run `npm run styles` after changing Sass or introducing new CSS classes. The styles task removes unused Bootstrap selectors before appending locally served Inter subsets and the project Sass. This preserves hover, focus, theme and no-script styles. Keep dynamically added Bootstrap classes in the content list or safelist in `scripts/styles.mjs`.
 
+Run `npm run media` when replacing images in `static/img`. Both `npm run dev` and `npm run build` run this step automatically. Sharp reads the source dimensions and generates responsive AVIF and WebP files in `assets/variants`. The generated manifest in `data/media.json` and encoded files are ignored by Git. Original URLs remain available for links and social previews. Reuse the responsive image partial and mark a lead image as a priority only when it is visible on initial load. Use the HTML shortcode delimiters `{{< figure ... >}}` for figures.
+
 The English and German content trees share layouts. Company details for the imprint and contact pages come from `data/company.toml`. Update both languages together. The public sources for those fields are the [current imprint](https://ura.design/en/imprint) and the [main site footer](https://ura.design/en). Keep the archive's domain in canonical links, feeds and CNAME.
 
 ## Preflight checks

@@ -12,13 +12,9 @@
                     {{ range $variant := slice "light" "dark" "nojs" }}
                         {{ $key := printf "%s_%s" $side $variant }}
                         {{ $desktop := or ($.Get (print $key "_desktop")) ($.Get $key) }}
-                        {{ $mobile := $.Get (print $key "_mobile") }}
                         {{ with $desktop }}
                         <figure class="{{ if eq $variant "nojs" }}comparison-static{{ else }}comparison-interactive on-{{ $variant }}{{ end }}">
-                            <picture>
-                                {{ with $mobile }}<source media="(max-width: 991.98px)" srcset="{{ . }}">{{ end }}
-                                <img loading="lazy" src="{{ . }}" alt="{{ $caption }}">
-                            </picture>
+                            {{ partial "responsive-image.html" (dict "src" . "alt" $caption) }}
                             {{ if eq $variant "nojs" }}<figcaption>{{ $caption }}</figcaption>{{ end }}
                         </figure>
                         {{ end }}
