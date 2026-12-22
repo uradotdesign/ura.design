@@ -1,0 +1,5 @@
+{
+  "featured": "(min-width: 1400px) 416px, (min-width: 1200px) 356px, (min-width: 992px) 936px, (min-width: 768px) 696px, (min-width: 576px) 516px, calc(100vw - 48px)",
+  "third": "(min-width: 1400px) 416px, (min-width: 1200px) 356px, (min-width: 992px) 456px, (min-width: 768px) 336px, (min-width: 576px) 516px, calc(100vw - 24px)",
+  "half": "(min-width: 1400px) 636px, (min-width: 1200px) 546px, (min-width: 992px) 456px, (min-width: 768px) 336px, (min-width: 576px) 516px, calc(100vw - 24px)"
+}

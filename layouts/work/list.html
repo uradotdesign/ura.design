@@ -8,7 +8,7 @@
       <div class="col-xl-{{ if lt $i 2 }}6{{ else }}4{{ end }} col-md-6 work"
            data-categories="{{ range .Params.categories }}{{ . | urlize }} {{ end }}">
         <a class="zoom-wrapper" href="{{ .RelPermalink }}" aria-label="{{ .Title }}">
-          {{ partial "responsive-image.html" (dict "src" (index .Params.images 0) "class" "img-fluid w-100" "sizes" (cond (lt $i 2) "(max-width: 767px) 100vw, (max-width: 1399px) 45vw, 636px" "(max-width: 767px) calc(100vw - 48px), (max-width: 1199px) 45vw, 416px") "priority" (lt $i 2)) }}
+          {{ partial "responsive-image.html" (dict "src" (index .Params.images 0) "class" "img-fluid w-100" "sizes" (cond (lt $i 2) hugo.Data.grid.half hugo.Data.grid.third) "priority" (lt $i 2)) }}
         </a>
         <a class="title mt-3 mb-0" href="{{ .RelPermalink }}">{{ .Title }}</a>
         <p class="mb-0">

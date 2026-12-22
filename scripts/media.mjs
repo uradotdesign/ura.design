@@ -25,9 +25,13 @@ async function prepare(file) {
   const image = media[src] = { width, height };
   if (format === "svg" || pages > 1) return;
 
+  // A seven-column project figure is 641px wide at the XL breakpoint.
+  const medium = file.startsWith("work/") && width <= 800 ? 648 : 704;
   const sizes = file.startsWith("authors/") ? [160, 320, 480]
     : file.startsWith("researchers/") ? [240, 480]
-    : [400, 704, 1080, 1440];
+    : [400, medium, 1080, 1440];
+  // Portrait insets occupy a quarter of the article column on larger screens.
+  if (file.startsWith("blog/") && height > width) sizes.unshift(192);
   await encode(input, image, src, format, formats, sizes);
   if (file.startsWith("blog/")) {
     image.card = { width: 16, height: 9 };
