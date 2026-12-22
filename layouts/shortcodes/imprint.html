@@ -1,0 +1,28 @@
+{{ $de := eq site.Language.Lang "de" }}
+{{ with hugo.Data.company }}
+{{ partial "address.html" (dict "invoice" false) }}
+
+<h2>{{ if $de }}Handelsregister{{ else }}Commercial register{{ end }}</h2>
+<p>{{ .register }}</p>
+<p>{{ if $de }}Geschäftsführer{{ else }}Managing director{{ end }} &ndash; {{ .director }}</p>
+<p>{{ if $de }}Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG{{ else }}VAT ID under § 27a UStG{{ end }} &ndash; {{ .vat }}</p>
+
+<h2>{{ i18n "contact" }}</h2>
+<p><a href="mailto:{{ .email }}">{{ .email }}</a><br>
+<a href="{{ .signal }}">Signal · ura.to/signal</a></p>
+<p>{{ if $de }}Verantwortlich für den Inhalt gemäß § 18 Abs. 2 MStV ist {{ .director }} unter der oben genannten Anschrift.{{ else }}{{ .director }} is responsible for content under § 18 (2) MStV at the address above.{{ end }}</p>
+
+<h2>{{ if $de }}Rechnungsanschrift{{ else }}Invoicing details{{ end }}</h2>
+{{ partial "address.html" (dict "invoice" true) }}
+<p>{{ if $de }}USt-IdNr.{{ else }}VAT ID{{ end }} &ndash; {{ .vat }}</p>
+<p>{{ if $de }}Bitte senden Sie Rechnungen mit Projektnamen oder Bestellnummer an{{ else }}Please include the project name or purchase order number and send invoices to{{ end }}
+<a href="mailto:{{ .billing }}">{{ .billing }}</a>.</p>
+
+<h2>{{ if $de }}Bankverbindung für Zahlungen an uns{{ else }}Bank details for paying our invoices{{ end }}</h2>
+<dl>
+  <dt>{{ if $de }}Kontoinhaber{{ else }}Account holder{{ end }}</dt><dd>{{ .name }}</dd>
+  <dt>IBAN</dt><dd>{{ .bank.iban }}</dd>
+  <dt>BIC</dt><dd>{{ .bank.bic }}</dd>
+  <dt>Bank</dt><dd>{{ .bank.name }}</dd>
+</dl>
+{{ end }}

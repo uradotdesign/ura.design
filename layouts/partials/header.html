@@ -4,13 +4,13 @@
     {{ end }}
 
     {{ if .IsHome }}
-    <div class="container-fluid py-5 my-4 text-white">
+    <div class="container-fluid py-4 py-lg-5 my-lg-4 text-white">
         <div class="container">
             <div class="row home justify-content-lg-center justify-content-start py-lg-5 py-0">
-                <div class="col-xl-6 col-lg-11 col-10">
+                <div class="col-xl-6 col-lg-11 col-12">
                     <h1>{{ i18n "homeTitle" }}</h1>
                 </div>
-                <div class="col-xl-4 col-11 py-3">
+                <div class="col-xl-4 col-12 py-3">
                     <p>{{ i18n "homeSubtitle" }}</p>
                     <a href="{{ "/work/" | absLangURL }}">{{ i18n "ourWork" }} {{ partial "fontawesome.html" "solid/arrow-right" }}</a>
                 </div>

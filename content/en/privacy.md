@@ -48,7 +48,7 @@ We use social media accounts to share our work. We occasionally use the analytic
 - [Ura Design on Twitter](https://twitter.com/uradotdesign "Twitter Link") | [Privacy policy](https://twitter.com/en/privacy#update)
 - [Ura Design on Instagram](https://www.instagram.com/uradotdesign/) | [Privacy policy](https://help.instagram.com/519522125107875/?helpref=uf_share)
 
-If you’d like content about you removed from any of our social media profiles, please contact us at https://chat.ura.design/.
+If you’d like content about you removed from any of our social media profiles, please contact us at [Ura Design Chat](https://chat.ura.design/).
 
 ## Research participants
 

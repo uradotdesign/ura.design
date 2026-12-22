@@ -1,0 +1,18 @@
+# Public details from https://ura.design/en/imprint and https://ura.design/en
+name = "Ura Design GmbH"
+careOf = "Center for the Cultivation of Technology gGmbH"
+street = "Gottschedstraße 4, Aufgang 4"
+city = "13357 Berlin"
+register = "Amtsgericht Berlin (Charlottenburg), HRB 279684"
+director = "Elio Qoshi"
+vat = "DE458974679"
+inquiries = "hi@ura.design"
+email = "hello@ura.design"
+billing = "billing@ura.design"
+signal = "https://ura.to/signal"
+contact = "https://ura.design/en#contact-modal"
+
+[bank]
+iban = "BE36 9674 3911 1181"
+bic = "TRWIBEB1XXX"
+name = "Wise Europe SA"

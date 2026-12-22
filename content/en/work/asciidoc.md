@@ -13,7 +13,7 @@ tags = []
 categories = ["Branding", "Interaction Design", "Layout Design"]
 [links]
     "AsciiDoc Website" = "https://asciidoc.org/"
-    "Brand Guidelines" = "#"
+
 +++
 
 While Markdown remains a very popular markup language, easily accessible to many people (in fact this very post is written in Markdown), it is not an ideal solution for some use cases, like deeply nested hierarchies within documentation or book publishing.

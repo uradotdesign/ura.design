@@ -1,27 +1,33 @@
 {{ define "main" }}
-<main class="post py-5">
-  <div class="container-fluid">
-      <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-xl-10 col-lg-10 col-md-12 col-12">
-            {{ $title := substr (replace .Title " " "") 0 }}
-            <h1 class="post-title mb-3">{{ i18n $title }}</h1>
-          </div>
+<main class="post container py-5">
+  {{ if eq .Kind "taxonomy" }}
+    <h1 class="post-title mb-4">{{ i18n "topics" }}</h1>
+    <ul class="list-unstyled fs-4">
+      {{ range .Pages.ByTitle }}
+        <li class="mb-2"><a href="{{ .RelPermalink }}">{{ partial "category.html" . }}</a> ({{ len .Pages }})</li>
+      {{ end }}
+    </ul>
+  {{ else }}
+    <h1 class="post-title mb-4">{{ partial "category.html" . }}</h1>
+    <div class="row gy-4">
+      {{ range $i, $page := .Pages }}
+        {{ $image := "" }}
+        {{ with .Params.images }}
+          {{ $image = index . 0 | relURL }}
+        {{ else }}
+          {{ $cover := resources.Get (strings.TrimPrefix "/" .Params.image) }}
+          {{ $image = ($cover.Fill "672x378 webp q73").RelPermalink }}
+        {{ end }}
+        <div class="col-xl-4 col-md-6 categories">
+          <a class="title d-block" href="{{ .RelPermalink }}">
+            <span class="zoom-wrapper mb-3">
+              <img class="img-fluid w-100" src="{{ $image }}" width="640" height="360" {{ if eq $i 0 }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} alt="">
+            </span>
+            {{ .Title }}
+          </a>
         </div>
-      </div>
-        <div class="container">
-          <div class="row py-4">
-              {{ range .Pages }}
-              <div class="col-xl-4 col-lg-12 col-12 pb-4 categories">
-                  <a class="zoom-wrapper" href="{{ .Permalink }}" aria-label="{{ .Title }} case study">
-                    <img class="img-fluid w-100 with-js" src="{{ .Site.BaseURL }}/img/work/{{- with .Params.images }}{{ index . 1 }}{{ end -}}.svg" alt="{{ .Title }}">
-                    <img class="img-fluid w-100 no-js" src="{{ .Site.BaseURL }}/img/work/{{- with .Params.images }}{{ index . 1 }}{{ end -}}.webp" alt="{{ .Title }}">
-                  </a>
-                  <a class="title mt-3 mb-0" href="{{ .Permalink }}">{{ .Title }}</a>
-              </div>
-              {{ end }}
-          </div>
-      </div>
-  </div>
+      {{ end }}
+    </div>
+  {{ end }}
 </main>
 {{ end }}

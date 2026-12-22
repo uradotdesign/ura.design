@@ -1,0 +1,15 @@
+{{ $src := .src }}
+{{ $image := resources.Get (strings.TrimPrefix "/" $src) }}
+{{ $raster := and $image (in (slice "webp" "png" "jpeg") $image.MediaType.SubType) }}
+<img src="{{ $src }}" alt="{{ .alt }}" class="{{ .class | default "" }}"
+  {{ if $raster }}
+    width="{{ $image.Width }}" height="{{ $image.Height }}"
+    {{ if gt $image.Width 600 }}
+      {{ $small := $image.Resize "600x webp q80" }}
+      {{ $large := $image }}
+      {{ if gt $image.Width 1200 }}{{ $large = $image.Resize "1200x webp q82" }}{{ end }}
+      srcset="{{ $small.RelPermalink }} 600w, {{ $large.RelPermalink }} {{ $large.Width }}w"
+      sizes="{{ .sizes | default "(max-width: 768px) 100vw, 800px" }}"
+    {{ end }}
+  {{ end }}
+  {{ if .priority }}fetchpriority="high"{{ else }}loading="lazy"{{ end }}>

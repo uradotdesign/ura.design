@@ -193,7 +193,7 @@ other = "Startseite"
 [notFound]
 other = "Ups, Seite nicht gefunden..."
 
-# Blog 
+# Blog
 [newerPosts]
 other = "Neuere Beiträge"
 [olderPosts]
@@ -218,3 +218,37 @@ other = "Veröffentlicht am"
 
 [updatedOn]
 other = "zuletzt aktualisiert am"
+
+
+[topics]
+other = "Themen"
+
+[topicsDescription]
+other = "Entdecken Sie Fallstudien und Blogbeiträge von Ura Design nach Thema."
+
+[topicIntro]
+other = "Arbeiten und Beiträge von Ura Design zum Thema"
+
+[blogIntro]
+other = "Neuigkeiten, Workshops und Beiträge des Teams von Ura Design zu Barrierefreiheit, Benutzerfreundlichkeit und Open-Source-Software."
+
+[menuIntro]
+other = "Entdecken Sie unsere Projekte, Kunden, Blogbeiträge und Kontaktmöglichkeiten."
+
+[imprintIntro]
+other = "Handelsregister, Anschrift, Kontakt und Rechnungsdaten der Ura Design GmbH in Berlin."
+
+[navigation]
+other = "Menü"
+
+[closeMenu]
+other = "Menü schließen"
+
+[designSupport]
+other = "Brauchen Sie Unterstützung beim Design?"
+
+[designChat]
+other = "Erzählen Sie uns von Ihrem Projekt und wie wir helfen können."
+
+[bookChat]
+other = "Kontakt aufnehmen"

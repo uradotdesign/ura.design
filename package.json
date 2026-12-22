@@ -1,7 +1,23 @@
 {
-  "dependencies": {
-    "@fullhuman/postcss-purgecss": "^5.0.0",
-    "postcss": "^8.4.21",
-    "postcss-cli": "^10.1.0"
+  "name": "ura-design",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "styles": "node scripts/styles.mjs",
+    "build": "npm run styles && hugo --minify --cleanDestinationDir --panicOnWarning && node scripts/pages.mjs",
+    "test": "node scripts/check-site.mjs",
+    "dev": "npm run styles && hugo server",
+    "test:browser": "node scripts/check-browser.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "axe-core": "4.14.1",
+    "bootstrap": "5.3.9",
+    "parse5": "8.1.1",
+    "playwright-core": "1.66.1",
+    "purgecss": "9.1.0",
+    "sass": "2.3.0"
   }
 }

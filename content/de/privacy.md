@@ -48,7 +48,7 @@ Wir nutzen Konten in den sozialen Medien, um unsere Arbeit zu verbreiten. Gelege
 - [Ura Design on Twitter](https://twitter.com/uradotdesign "Twitter Link") | [Privacy policy](https://twitter.com/en/privacy#update)
 - [Ura Design on Instagram](https://www.instagram.com/uradotdesign/) | [Privacy policy](https://help.instagram.com/519522125107875/?helpref=uf_share)
 
-Wenn Sie möchten, dass Inhalte über Sie von einem unserer Profile in den sozialen Medien entfernt werden, kontaktieren Sie uns bitte unter https://chat.ura.design/.
+Wenn Sie möchten, dass Inhalte über Sie von einem unserer Profile in den sozialen Medien entfernt werden, kontaktieren Sie uns bitte unter [Ura Design Chat](https://chat.ura.design/).
 
 ## Teilnehmer an der Forschung
 

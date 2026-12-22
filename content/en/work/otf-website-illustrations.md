@@ -56,7 +56,7 @@ We offered six different compositions, one for each page of The OTF’s website,
 {{< figure class="with-js d-block d-lg-none" src="/img/work/otf-website-illustrations-compositions-mobile.svg" alt="OTF Website Illustrations Compositions" >}}
 
 {{< figure class="no-js d-lg-block d-none" src="/img/work/otf-website-illustrations-compositions.webp" alt="OTF Website Illustrations Compositions" >}}
-{{< figure class="no-js d-block d-lg-none" src="/img/work/otf-website-illustrations-compositions-mobile.webp" alt="OTF Website Illustrations Compositions" >}}
+{{< figure class="no-js d-block d-lg-none" src="/img/work/otf-website-illustrations-compositions-mobile.svg" alt="OTF Website Illustrations Compositions" >}}
 
 ## How we helped
 

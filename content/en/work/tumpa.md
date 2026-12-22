@@ -14,7 +14,7 @@ categories = ["Accessibility", "Branding", "Illustrations", "Interaction Design"
     "Website" = "https://tumpa.rocks/"
 +++
 
-OpenPGP is used by people worldwide for both privacy (encryption) and security (signing) of messages/files. Many folks try to use the same with secure hardware tokens (say Yubikeys). But, the whole experience of creating a new OpenPGP key properly with various subkey settings and then putting it correctly to a smartcard is not easy even for hardcore command-line users. 
+OpenPGP is used by people worldwide for both privacy (encryption) and security (signing) of messages/files. Many folks try to use the same with secure hardware tokens (say Yubikeys). But, the whole experience of creating a new OpenPGP key properly with various subkey settings and then putting it correctly to a smartcard is not easy even for hardcore command-line users.
 
 Dcomms is hosted on various Ukrainian servers, offering decentralized and peer-to-peer alternatives for people to use when the internet is down or blocked for any reason. The instructions aim to make it as easy as possible for people to get started using these apps, particularly in Ukraine and Russia, enabling seamless connections with friends and family even in challenging internet environments.
 
@@ -53,7 +53,7 @@ From there we reorganized the user interface elements, ensuring a smooth and int
 {{< figure class="with-js" src="/img/work/tumpa-ui.svg" alt="Tumpa User Interface" >}}
 {{< figure class="no-js" src="/img/work/tumpa-ui.webp" alt="Tumpa User Interface" >}}
 
-We also accounted for scenarios where the key has expired, preventing users from transferring it to their card while still providing access to additional information. We enhanced visibility and accessibility by placing the primary and secondary buttons at the top of the view. 
+We also accounted for scenarios where the key has expired, preventing users from transferring it to their card while still providing access to additional information. We enhanced visibility and accessibility by placing the primary and secondary buttons at the top of the view.
 
 This adjustment ensures better navigation, especially for users relying on keyboards or screen readers, as the focus order prioritizes these buttons as one of the initial elements they encounter.
 
@@ -66,7 +66,7 @@ This adjustment ensures better navigation, especially for users relying on keybo
 Due to accessibility considerations, we chose not to disable the "Send Key to Card" button. Instead, we implemented user education, informing them that this action is unavailable when attempted.
 
 {{< figure class="with-js" src="/img/work/tumpa-expired-key.svg" alt="Tumpa Expired key" >}}
-{{< figure class="no-js" src="/img/work/tumpa-expired-key.webp" alt="Tumpa Expired key" >}}
+{{< figure class="no-js" src="/img/work/tumpa-expired-key.svg" alt="Tumpa Expired key" >}}
 
 Users also have the option to revoke and/or remove their user IDs if they choose to do so. When a user ID is revoked, it notifies other individuals using that key that it is no longer valid and should not be utilized. Since these actions, particularly revoking, are non-reversible and destructive, we added a confirmation dialog to ensure the user is fully aware of the consequences of their actions before proceeding.
 

@@ -194,7 +194,7 @@ other = "Home"
 [notFound]
 other = "Oops, page not found…"
 
-# Blog 
+# Blog
 [newerPosts]
 other = "Newer post"
 [olderPosts]
@@ -219,3 +219,37 @@ other = "Published on"
 
 [updatedOn]
 other = "last updated on"
+
+
+[topics]
+other = "Topics"
+
+[topicsDescription]
+other = "Explore Ura Design case studies and blog posts by topic."
+
+[topicIntro]
+other = "Explore Ura Design’s work and articles on"
+
+[blogIntro]
+other = "News, workshops and design stories from the Ura Design team about accessibility, usability and open source software."
+
+[menuIntro]
+other = "Browse Ura Design’s work, clients, blog and contact information."
+
+[imprintIntro]
+other = "Company registration, contact and invoicing details for Ura Design GmbH in Berlin."
+
+[navigation]
+other = "Menu"
+
+[closeMenu]
+other = "Close menu"
+
+[designSupport]
+other = "Need design support?"
+
+[designChat]
+other = "Tell us about your project and how we can help."
+
+[bookChat]
+other = "Contact us"

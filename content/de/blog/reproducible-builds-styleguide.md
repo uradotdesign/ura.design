@@ -24,12 +24,10 @@ The style guide itself features visuals, assets and components ready to be used 
 
 The style guide is now migrated to [Debian infrastructure](https://salsa.debian.org/reproducible-builds/reproducible-styleguide), but you can view a [live version on GitHub pages](https://uradotdesign.github.io/reproducible-builds-styleguide/).
 
-In the coming weeks, the official version will live on [https://reproducible-builds.org/style](https://reproducible-builds.org/style)
+In the coming weeks, the official version will live on [the Reproducible Builds style guide](https://reproducible-builds.org/style)
 
-### Identihub
+## Identihub
 
 While a live style guide is an ideal solution to offer powerful guidelines in one place, creating an Identihub page is an accessible alternative which can be deployed right away without too much hassle.
 
 There you can also find the [style guide assets](https://demo.identihub.co/project/reproducible-builds) where Identihub should make it easier to link, share and convert them.
-
-Also head over to our [portfolio page](/en/work/reproducible-builds) of Reproducible Builds!

@@ -7,10 +7,10 @@
             <div class="col-xl-4 col-lg-6 col-12">
                 <div class="row mb-3 mb-lg-5">
                     <div class="col-xxl-5 col-xl-12 col-5">
-                        <img class="img-fluid pb-3" src="/img/authors/{{ .Page.Params.image }}" alt="">
+                        <img width="160" height="160" loading="lazy" class="img-fluid pb-3" src="/img/authors/{{ .Page.Params.image }}" alt="">
                     </div>
                     <div class="col-xxl-7 col-xl-12 col-7 circle-icons">
-                        <h4 class="mb-1">{{ .Page.Params.name }}</h4>
+                        <h3 class="h4 mb-1">{{ .Page.Params.name }}</h3>
                         <p>{{ .Page.Params.position }}</p>
                         {{ if .Page.Params.linkedin }}
                             <a href="https://www.linkedin.com/in/{{ .Page.Params.linkedin }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .Page.Params.name }}'s LinkedIn">{{ partial "fontawesome.html" "brands/linkedin" }}</a>
@@ -22,7 +22,7 @@
                             <a href="mailto:{{ .Page.Params.email }}" aria-label="{{ .Page.Params.name }}'s email">{{ partial "fontawesome.html" "solid/envelope" }}</a>
                         {{ end }}
                         {{ if .Page.Params.gpg }}
-                            <a href="{{ .Site.BaseURL }}/pgp/publickey.{{ .Page.Params.gpg }}@ura.design.asc" aria-label="{{ .Page.Params.name }}'s GPG key">{{ partial "fontawesome.html" "solid/key" }}</a>
+                            <a href="/pgp/publickey.{{ .Page.Params.gpg }}@ura.design.asc" aria-label="{{ .Page.Params.name }}'s GPG key">{{ partial "fontawesome.html" "solid/key" }}</a>
                         {{ end }}
                     </div>
                 </div>
@@ -36,10 +36,10 @@
             <div class="col-xl-4 col-lg-6 col-12">
                 <div class="row mb-3 mb-lg-5">
                     <div class="col-xxl-5 col-xl-12 col-5">
-                        <img class="img-fluid pb-3" src="/img/authors/{{ .Page.Params.image }}" alt="">
+                        <img width="160" height="160" loading="lazy" class="img-fluid pb-3" src="/img/authors/{{ .Page.Params.image }}" alt="">
                     </div>
                     <div class="col-xxl-7 col-xl-12 col-7 circle-icons">
-                        <h4 class="mb-1">{{ .Page.Params.name }}</h4>
+                        <h3 class="h4 mb-1">{{ .Page.Params.name }}</h3>
                         <p>{{ .Page.Params.position }}</p>
                         {{ if .Page.Params.linkedin }}
                             <a href="https://www.linkedin.com/in/{{ .Page.Params.linkedin }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .Page.Params.name }}'s LinkedIn">{{ partial "fontawesome.html" "brands/linkedin" }}</a>
@@ -51,7 +51,7 @@
                             <a href="mailto:{{ .Page.Params.email }}" aria-label="{{ .Page.Params.name }}'s email">{{ partial "fontawesome.html" "solid/envelope" }}</a>
                         {{ end }}
                         {{ if .Page.Params.gpg }}
-                            <a href="{{ .Site.BaseURL }}/pgp/publickey.{{ .Page.Params.gpg }}@ura.design.asc" aria-label="{{ .Page.Params.name }}'s GPG key">{{ partial "fontawesome.html" "solid/key" }}</a>
+                            <a href="/pgp/publickey.{{ .Page.Params.gpg }}@ura.design.asc" aria-label="{{ .Page.Params.name }}'s GPG key">{{ partial "fontawesome.html" "solid/key" }}</a>
                         {{ end }}
                     </div>
                 </div>
@@ -63,7 +63,7 @@
         <div class="row pt-4">
             {{ range where (where .Site.RegularPages "Type" "authors") "Params.alumni" "=" true }}
             <div class="col-xl-4 col-lg-4 col-sm-6 col-12 mb-3">
-                <h4 class="mb-1">{{ .Page.Params.name }}</h4>
+                <h3 class="h4 mb-1">{{ .Page.Params.name }}</h3>
                 <p>{{ .Page.Params.position }}</p>
                 {{ if .Page.Params.github }}
                     <a href="https://github.com/{{ .Page.Params.github }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .Page.Params.name }}'s GitHub">{{ partial "fontawesome.html" "brands/github" }}</a>
@@ -72,7 +72,7 @@
                     <a href="mailto:{{ .Page.Params.email }}" aria-label="{{ .Page.Params.name }}'s email">{{ partial "fontawesome.html" "solid/envelope" }}</a>
                 {{ end }}
                 {{ if .Page.Params.gpg }}
-                    <a href="{{ .Site.BaseURL }}/pgp/publickey.{{ .Page.Params.gpg }}@ura.design.asc" aria-label="{{ .Page.Params.name }}'s GPG key">{{ partial "fontawesome.html" "solid/key" }}</a>
+                    <a href="/pgp/publickey.{{ .Page.Params.gpg }}@ura.design.asc" aria-label="{{ .Page.Params.name }}'s GPG key">{{ partial "fontawesome.html" "solid/key" }}</a>
                 {{ end }}
             </div>
             {{ end }}

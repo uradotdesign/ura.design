@@ -1,0 +1,11 @@
+{{ $name := .Title }}
+{{ if .IsHome }}
+  {{ $name = i18n "homeTitle" }}
+{{ else if eq .Kind "term" }}
+  {{ $name = partial "category.html" . }}
+{{ else if eq .Kind "taxonomy" }}
+  {{ $name = i18n "topics" }}
+{{ else if eq .Kind "404" }}
+  {{ $name = i18n "404Title" }}
+{{ end }}
+{{ return (printf "%s | %s" ($name | plainify | htmlUnescape) site.Title) }}

@@ -1,0 +1,143 @@
+@use "colors" as *;
+
+.menu-list {
+  margin-top: 1.5rem;
+  .navbar-nav { gap: .25rem; }
+  .navbar-nav + .navbar-nav { margin: 1rem 0 0 !important; }
+  .nav-link { font-size: 1.25rem; min-height: 44px; }
+  .language { padding-inline: .75rem; }
+  .language.active { border: 2px solid currentColor; }
+}
+
+#navbar-mobile {
+  padding: 0 12px 1rem;
+  .navbar-brand { font-size: 1.25rem; }
+  .nav-link:not(.language) { font-size: clamp(1.5rem, 5.5vh, 2.5rem); }
+  .nav-link:is(:hover, :focus-visible, .active):not(.language),
+  a.language:is(:hover, :focus-visible) {
+    text-decoration: underline;
+    text-underline-offset: .15em;
+  }
+}
+
+.client-logo { filter: brightness(.78); transition: filter .2s; }
+a:is(:hover, :focus-visible) .client-logo { filter: brightness(.48); }
+a:is(:hover, :focus-visible) .zoom-wrapper img,
+a.zoom-wrapper:is(:hover, :focus-visible) img { transform: scale(1.055); }
+article:is(.card, .first):is(:hover, :focus-within) {
+  .title { text-decoration: underline; text-underline-offset: .12em; }
+  .grayscale { filter: none; }
+}
+a.stretched-link:focus-visible { outline: none !important; }
+a.stretched-link:focus-visible::after {
+  outline: 3px solid $blue-800;
+  outline-offset: 3px;
+}
+footer .cta .arrow-link {
+  font-size: clamp(1.5rem, 2.45vw, 2.25rem);
+  line-height: 1.35;
+}
+footer .cta .inline-svg { font-size: .9em; }
+footer .social-link {
+  display: inline-grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  vertical-align: middle;
+}
+#footerIcons .inline-svg { margin: 0; }
+footer .social-link:is(:hover, :focus-visible) .inline-svg {
+  color: $blue-900;
+}
+@media (max-width: 991.98px) {
+  .services img { max-width: 100%; height: auto; }
+  #expertise .see-more { text-align: center; }
+  .post .cutoff { padding-top: 2.25rem !important; }
+}
+
+.animation-sample {
+  text-align: center;
+  max-width: 100%;
+  lottie-player, .animation-still { display: block; margin-inline: auto; max-width: 100%; height: auto; }
+  .sync-lottie { width: 120px; aspect-ratio: 1; }
+  lottie-player:not(.sync-lottie) { aspect-ratio: 957 / 230; }
+}
+.player {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  padding: .6rem;
+  &:hover, &:focus-visible { text-decoration: underline; }
+}
+
+// Keep transparent children, icons and illustrations on their component surface.
+@mixin contrast {
+  color-scheme: dark;
+  --bs-body-bg: #{$gray-900};
+  --bs-body-color: #{$gray-50};
+  --bs-heading-color: #{$gray-50};
+
+  body, header, header .about, .overlay, .post .header,
+  .post .header .white-block, .services, .background-white {
+    background: $gray-900 !important;
+  }
+  body, .project, .project-content, header nav, .post .post-title,
+  #reading-date, #reading-time, .cta h2, .copyright,
+  .testimonial blockquote, .testimonial-organization, .schedule,
+  article .description, article .info, details summary,
+  [class*="color-gray-"], [class*="color-blue-"] {
+    color: $gray-50 !important;
+  }
+  footer, .background-blue-50, .background-gray-50, .research-card,
+  .schedule, .signup, .cta-card, article.first .data, article.card {
+    background: $gray-800 !important;
+    color: $gray-50;
+  }
+  .research-card, details { border-color: $gray-500; }
+  .client-logo { filter: brightness(1.35); }
+  a:is(:hover, :focus-visible) .client-logo { filter: brightness(1.75); }
+  .logo, .carousel-control-next path, .paginate path { fill: $contrast; }
+  a, .nav-link, .navbar-toggler, button, .circle-icons .inline-svg,
+  .cta .inline-svg, #footerIcons .inline-svg, .post-category,
+  .tablinkservice, .button-filter, .player {
+    color: $contrast !important;
+  }
+  .nav-link.active.language, .tablinkservice:is(:hover, :focus-visible, .active) {
+    color: $gray-950 !important;
+    background-color: $contrast;
+    border-color: $contrast;
+  }
+  .tablinkservice.active { border-left-color: $white; }
+  .acctoggle { box-shadow: inset 0 0 0 2px $contrast; }
+  .home a, .design, .see-more, .book-button, [data-animation] {
+    border: 2px solid $contrast;
+    background: transparent;
+    &:is(:hover, :focus-visible, :active) {
+      background: $contrast !important;
+      color: $gray-950 !important;
+    }
+  }
+  a.stretched-link:focus-visible::after { outline-color: $contrast; }
+  .paginate a:hover { background: $gray-800; }
+  .on-light { display: none !important; }
+  .on-dark:where(:not(.d-none, .d-lg-none)) { display: block !important; }
+  @media (min-width: 992px) {
+    .on-dark:where(.d-lg-block) { display: block !important; }
+  }
+  @media (max-width: 991.98px) {
+    .on-dark:where(.d-lg-none) { display: block !important; }
+  }
+  // Shared artwork keeps its original background so embedded labels stay legible.
+  .ba-slider-container.fixed-palette .image-container,
+  .comparison-static img, figure.no-js img { background: var(--project-background, white); }
+  .ba-slider-container:not(.fixed-palette) .image-before { background: $gray-900; }
+  .slider:focus-visible ~ .slider-button { outline-color: $contrast; }
+  .toggle-container .text-muted { color: $gray-300 !important; }
+  .ba-slider-container:not(.fixed-palette) .slider-line { background-color: white; }
+  .screen-reader-text:focus { background-color: $gray-900; }
+}
+
+html[data-theme="dark"] { @include contrast; }
+@media (scripting: none) and (prefers-color-scheme: dark) {
+  html { @include contrast; }
+}

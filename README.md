@@ -1,2 +1,29 @@
-# ura.design
-The repo tracks work progress for ura.design website
+# Ura Design archive
+
+This Hugo project serves [old.ura.design](https://old.ura.design/). The current site at [ura.design](https://ura.design/en) is maintained separately.
+
+## Development
+
+Use Hugo 0.173.0 and Node.js 24. From the repository root, run `npm ci --ignore-scripts` and `npm run dev`. Run `npm run styles` after changing Sass or introducing new CSS classes. The styles task removes unused Bootstrap selectors before appending locally served Inter subsets and the project Sass. This preserves hover, focus, theme and no-script styles. Keep dynamically added Bootstrap classes in the content list or safelist in `scripts/styles.mjs`.
+
+The English and German content trees share layouts. Company details for the imprint and contact pages come from `data/company.toml`. Update both languages together. The public sources for those fields are the [current imprint](https://ura.design/en/imprint) and the [main site footer](https://ura.design/en). Keep the archive's domain in canonical links, feeds and CNAME.
+
+## Preflight checks
+
+```sh
+npm audit --audit-level=high
+npm run build
+npm test
+npx --no-install playwright-core install --only-shell chromium
+npm run test:browser
+```
+
+The production build cleans generated output in `public/`. The static checks cover all generated HTML, internal links and assets, page metadata, language links, sitemap membership, robots.txt and CNAME. Hugo's cascade keeps supporting records available to templates without publishing them as individual pages.
+
+Browser checks serve local files through Playwright request interception and block external requests. They exercise hover and focus states, filters, services, manual testimonials, sliders and contrast mode. They also check navigation when the script download fails, plus light and dark fallbacks with JavaScript disabled. Layout checks run at 320, 390 and 1440 CSS pixels, with extra checks for fallback images at 360, 850 and 1280 pixels. Automated accessibility checks complement keyboard, screen reader and device testing.
+
+To check WebKit locally, run `npx --no-install playwright-core install webkit` followed by `npm run test:browser -- --webkit`.
+
+## Publishing
+
+Pull requests and manual workflow runs only run checks. A push to `main` also publishes the tested artifact to the `gh-pages` branch. Only that publishing job has write permissions. When upgrading Hugo, update both the pinned version and the Linux archive checksum in `.github/workflows/deploy.yml`.

@@ -1,70 +1,18 @@
-{{/* Only include the script and style once */}}
-{{- if not (.Page.Scratch.Get "lottie-script-loaded") -}}
-  {{- $lottieScript := resources.Get "js/lottie-player.js" | resources.Minify -}}
-  <script src="{{ $lottieScript.RelPermalink }}"></script>
-  <style>
-    lottie-player {
-      height: 300px;
-      max-width: 100%;
-      max-height: 100%;
-      --lottie-player-seeker-display: none;
-      --lottie-player-toolbar-icon-color: #999;
-      --lottie-player-toolbar-icon-hover-color: #555;
-      --lottie-player-toolbar-icon-active-color: #222;
-    }
-
-    .sync-lottie {
-      display: inline-flex;
-      width: auto;
-      height: auto;
-    }
-
-    .player {
-      border: 0;
-      background-color: transparent;
-      color: #525252;
-    }
-
-    .player:hover {
-        color: #000000;
-    }
-  </style>
-  {{- .Page.Scratch.Set "lottie-script-loaded" true -}}
-{{- end -}}
-
-<div class="col-auto">
-<lottie-player
-  src="{{ .Get "src" }}"
-  background="{{ .Get "background" | default "transparent" }}"
-  speed="{{ .Get "speed" | default "1" }}"
-  {{ if .Get "loop" }}loop{{ end }}
-  {{ if .Get "controls" }}controls{{ end }}
-  {{ if .Get "autoplay" }}autoplay{{ end }}
-  {{ with .Get "id" }}id="{{ . }}"{{ end }}
-  {{ with .Get "class" }}class="{{ . }}"{{ end }}>
-</lottie-player>
-
-{{ with .Get "caption" }}
-  <div class="mt-1 fs-5">
-    {{ . }}
-  </div>
-{{ end }}
+{{ $solo := .Get "controls" }}
+{{ $alt := cond (eq site.Language.Lang "de") "Augen des OONI-Maskottchens" "The OONI mascot’s eyes" }}
+<div class="col-auto animation-sample">
+  <img class="animation-still" loading="lazy" src="{{ replace (.Get "src") ".json" ".svg" }}"
+       width="{{ if $solo }}957{{ else }}120{{ end }}" height="{{ if $solo }}230{{ else }}120{{ end }}"
+       alt="{{ if $solo }}{{ $alt }}{{ end }}">
+  <lottie-player src="{{ .Get "src" }}" background="{{ .Get "background" | default "transparent" }}"
+    speed="{{ .Get "speed" | default "1" }}" {{ if .Get "loop" }}loop{{ end }}
+    {{ if .Get "autoplay" }}data-autoplay{{ end }}
+    {{ with .Get "id" }}id="{{ . }}"{{ end }}
+    {{ with .Get "class" }}class="{{ . }}"{{ end }}
+    {{ if $solo }}aria-label="{{ $alt }}"{{ end }}></lottie-player>
+  {{ with .Get "caption" }}<div class="mt-1 fs-5">{{ . }}</div>{{ end }}
 </div>
-
-<script>
-  document.addEventListener("DOMContentLoaded", function () {
-    const animations = document.querySelectorAll(".sync-lottie");
-
-    document.getElementById("playAll").addEventListener("click", () => {
-      animations.forEach(anim => anim.play());
-    });
-
-    document.getElementById("pauseAll").addEventListener("click", () => {
-      animations.forEach(anim => anim.pause());
-    });
-
-    document.getElementById("stopAll").addEventListener("click", () => {
-      animations.forEach(anim => anim.stop());
-    });
-  });
-</script>
+{{ if $solo }}
+  <button type="button" class="btn btn-outline-dark" data-animation="play">{{ if eq site.Language.Lang "de" }}Abspielen{{ else }}Play{{ end }}</button>
+  <button type="button" class="btn btn-outline-dark" data-animation="pause">Pause</button>
+{{ end }}
