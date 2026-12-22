@@ -1,4 +1,4 @@
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Blog on Ura Design</title><link>https://old.ura.design/en/blog/</link><description>Recent content in Blog on Ura Design</description><language>en</language><copyright>Some rights reserved. Unless otherwise noted, content on this page is under a &lt;a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener" title="License"&gt; Creative Commons license&lt;/a&gt;.</copyright><lastBuildDate>Wed, 02 Apr 2025 15:30:00 +0200</lastBuildDate><atom:link href="https://old.ura.design/en/blog/index.xml" rel="self" type="application/rss+xml"/><item><title>Ura Design is now an Ecosystem Partner of the GitHub Secure Open Source (SOSS) Fund</title><link>https://old.ura.design/en/blog/github-ura-soss-fund/</link><pubDate>Wed, 02 Apr 2025 15:30:00 +0200</pubDate><guid>https://old.ura.design/en/blog/github-ura-soss-fund/</guid><description>&lt;p&gt;&lt;figure class="with-js"&gt;&lt;img src="https://old.ura.design/img/blog/github-ura.svg" alt="GitHub and Ura Design logos"
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Blog on Ura Design</title><link>https://old.ura.design/en/blog/</link><description>Recent content in Blog on Ura Design</description><language>en</language><copyright>Some rights reserved. Unless otherwise noted, content on this page is under a &lt;a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener" title="License"&gt; Creative Commons license&lt;/a&gt;.</copyright><lastBuildDate>Wed, 02 Apr 2025 15:30:00 +0200</lastBuildDate><atom:link href="https://old.ura.design/en/blog/index.xml" rel="self" type="application/rss+xml"/><item><title>Ura Design is now an Ecosystem Partner of the GitHub Secure Open Source (SOSS) Fund</title><link>https://old.ura.design/en/blog/github-ura-soss-fund/</link><pubDate>Wed, 02 Apr 2025 15:30:00 +0200</pubDate><guid>https://old.ura.design/en/blog/github-ura-soss-fund/</guid><description>&lt;p&gt;&lt;figure class="with-js"&gt;&lt;img src="https://old.ura.design/img/blog/github-ura.642f3892f505af8292657832d915dc88b42c2d3fdfbab4c0680d5747befd928e.svg" alt="GitHub and Ura Design logos"
 width="1200" height="302"
 fetchpriority="high"&gt;
 &lt;/figure&gt;
@@ -8,7 +8,7 @@ width="1200" height="984"
 srcset="https://old.ura.design/variants/3f3b42b91e2ba37f-400.webp 400w, https://old.ura.design/variants/3f3b42b91e2ba37f-704.webp 704w, https://old.ura.design/variants/3f3b42b91e2ba37f-1080.webp 1080w, https://old.ura.design/img/blog/github-ura-thumbnail.webp 1200w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
 loading="lazy"&gt;&lt;/picture&gt;
 &lt;/figure&gt;&lt;/p&gt;
-&lt;p&gt;We&amp;rsquo;re excited to announce that Ura Design has joined GitHub&amp;rsquo;s Secure Open Source (SOSS) Fund as an Ecosystem Partner! The SOSS Fund is a program designed to enhance the security and sustainability of open source projects by providing maintainers with financial support, training, and resources.&lt;/p&gt;</description><content:encoded><![CDATA[<p><figure class="with-js"><img src="/img/blog/github-ura.svg" alt="GitHub and Ura Design logos"
+&lt;p&gt;We&amp;rsquo;re excited to announce that Ura Design has joined GitHub&amp;rsquo;s Secure Open Source (SOSS) Fund as an Ecosystem Partner! The SOSS Fund is a program designed to enhance the security and sustainability of open source projects by providing maintainers with financial support, training, and resources.&lt;/p&gt;</description><content:encoded><![CDATA[<p><figure class="with-js"><img src="/img/blog/github-ura.642f3892f505af8292657832d915dc88b42c2d3fdfbab4c0680d5747befd928e.svg" alt="GitHub and Ura Design logos"
      width="1200" height="302"
      
      
@@ -203,13 +203,13 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
 &lt;p&gt;From our interactions, a recurring sentiment emerged: many clients expressed a preference for a more structured engagement with us. They desired a support contract model, where they could allocate a set monthly budget. In return, we’d reserve dedicated time for them consistently each month.&lt;/p&gt;</description><content:encoded><![CDATA[<p>Over our years immersed in the open source community, we’ve forged invaluable relationships. This spans both commercial and non-profit open source projects. Many of these collaborations entailed continuous projects that often involved paperwork and, for organizations, even procurement processes.</p>
 <p>From our interactions, a recurring sentiment emerged: many clients expressed a preference for a more structured engagement with us. They desired a support contract model, where they could allocate a set monthly budget. In return, we’d reserve dedicated time for them consistently each month.</p>
 <p>Navigating the digital landscape is no easy task, especially for organizations in the open source and non-profit sectors. These sectors have unique challenges that can sometimes feel overwhelming. With this understanding, we’re delighted to introduce Bridgebeam, a SaaS-like design subscription site powered by Ura.</p>
-<p><figure class="with-js on-light"><img src="/img/blog/bridgebeam-logo.svg" alt="Bridgebeam logo"
+<p><figure class="with-js on-light"><img src="/img/blog/bridgebeam-logo.6a1d6c05db4ceb250ce7762849d03f5138968bc251822089946cdae5bf21a6f8.svg" alt="Bridgebeam logo"
      width="402" height="113"
      
      
      fetchpriority="high">
 </figure>
-<figure class="with-js on-dark"><img src="/img/blog/bridgebeam-logo-dark.svg" alt="Bridgebeam logo"
+<figure class="with-js on-dark"><img src="/img/blog/bridgebeam-logo-dark.1c39bbe9e2a162b58fc324c91ebf2821e4952bd1f4bf17ebd8cc9735e8409cb8.svg" alt="Bridgebeam logo"
      width="401" height="113"
      
      
@@ -245,7 +245,7 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
 <p>As part of the Open Tech Fund Secure Usability and Accessibility Lab, we supported Briar with an illustration audit, redesigning a set of illustrations and iconography assets and documenting them for future usage across different platforms.</p>
 <h2 id="process">Process</h2>
 <p>We started by exploring several visual style directions for Briar’s Illustration System, basing the creative process on Briar’s brand identity and communicating with the project leads to better understand the needs and determine the best direction. After refreshing the UI color system, we proposed two main directions for the style of the illustrations, all scalable, having the possibility to create a consistent illustration system out of them.</p>
-<p><figure class="wide with-js"><img src="/img/blog/briar-illustration-phone.svg" alt="Briar phone illustration"
+<p><figure class="wide with-js"><img src="/img/blog/briar-illustration-phone.a03e524850ed585f564212c24c03fd9f1319240152d13f72defa98b4229dbe8e.svg" alt="Briar phone illustration"
      width="1440" height="507"
      
      
@@ -260,7 +260,7 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
 </figure></p>
 <hr>
 <p>After presenting the visual styles and receiving feedback from the Briar team, we decided to keep elements from both and work on a new direction to replace the current Briar’s App illustrations. We recreated five of the current images for the third visual style using the updated color system and visual style.</p>
-<p><figure class="wide with-js"><img src="/img/blog/briar-illustrations.svg" alt="Briar device illustrations"
+<p><figure class="wide with-js"><img src="/img/blog/briar-illustrations.b79f2609a03674110139b7f3d5cdb1c3fba2ab03e353427d6dcd66e4f83b0ec1.svg" alt="Briar device illustrations"
      width="1296" height="191"
      
      
@@ -276,7 +276,7 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
 <h2 id="illustration-system">Illustration System</h2>
 <p>After deciding on the visual direction, we built an Open source variant-based illustration system with over 368 unique elements, including variants for dark mode and light mode, offering a variety of possible combinations. This way, new illustrations can be created just by dragging &amp; dropping elements and playing with their variants on Figma while preserving the visual consistency.</p>
 <p>We are working to release these illustrations licensed under a Creative Commons license on Figma community as well.</p>
-<p><figure class="with-js"><img src="/img/blog/briar-illustration-components.svg" alt="Briar device illustrations"
+<p><figure class="with-js"><img src="/img/blog/briar-illustration-components.50a7f6c451a3e457e7a47a642b8850e009470253f1b08c29dba8841f2a277747.svg" alt="Briar device illustrations"
      width="770" height="504"
      
      
