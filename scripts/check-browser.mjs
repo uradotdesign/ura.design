@@ -235,6 +235,34 @@ async function interactions() {
   await fallbacks("dark");
 }
 
+async function slowFont() {
+  if (browser.browserType().name() !== "chromium") return;
+  const ctx = await context({ viewport: { width: 1350, height: 940 } });
+  const page = await ctx.newPage();
+  await page.route("**/*.woff2", async route => {
+    await new Promise(resolve => setTimeout(resolve, 650));
+    await route.fallback();
+  });
+  await page.addInitScript(() => {
+    window.layoutShift = 0;
+    new PerformanceObserver(list => {
+      for (const entry of list.getEntries()) {
+        if (!entry.hadRecentInput) window.layoutShift += entry.value;
+      }
+    }).observe({ type: "layout-shift", buffered: true });
+  });
+  const font = page.waitForResponse(r => r.url().endsWith("inter-latin-standard-normal.woff2"));
+  await page.goto(origin + "/de/work/otf-annual-report/");
+  assert((await font).ok(), "preloaded font did not arrive");
+  const shift = await page.evaluate(async () => {
+    await document.fonts.ready;
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    return window.layoutShift;
+  });
+  assert(shift < 0.05, "late font shifted the project layout by " + shift);
+  await ctx.close();
+}
+
 try {
   const queue = [...pages];
   await Promise.all([scan(queue), scan(queue)]);
@@ -244,6 +272,7 @@ try {
     process.exitCode = 1;
   }
   await interactions();
+  await slowFont();
   console.log("Interaction checks passed.");
 } finally {
   await browser.close();
