@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readdirSync } from "node:fs";
 import { createRequire } from "node:module";
 import { chromium, webkit } from "playwright-core";
+import { checkCache } from "./check-cache.mjs";
 
 const axe = createRequire(import.meta.url).resolve("axe-core/axe.min.js");
 const origin = "https://old.ura.design";
@@ -14,7 +15,7 @@ const results = [];
 
 // Route production URLs directly to the checked build. Never send analytics or form data.
 async function context(options) {
-  const ctx = await browser.newContext({ reducedMotion: "reduce", ...options });
+  const ctx = await browser.newContext({ reducedMotion: "reduce", serviceWorkers: "block", ...options });
   await ctx.route("**/*", route => {
     const url = new URL(route.request().url());
     if (url.origin !== origin) return route.abort();
@@ -37,7 +38,7 @@ async function scan(queue) {
     page.on("response", r => { if (r.status() >= 400) results.push([file, r.url()]); });
     try {
       await page.goto(origin + "/" + file.replace(/index\.html$/, ""));
-      if (file === "index.html") await page.waitForURL(origin + "/en/");
+      if (file === "index.html") assert.equal(page.url(), origin + "/");
       await page.evaluate(() => document.fonts.ready);
       await page.addScriptTag({ path: axe });
       const accessibility = () => page.evaluate(async () => {
@@ -119,6 +120,10 @@ async function fallbacks(colorScheme) {
   const ctx = await context({ javaScriptEnabled: false, colorScheme, viewport: { width: 360, height: 720 } });
   const page = await ctx.newPage();
   page.setDefaultTimeout(5000);
+  const entry = origin + "/?visit=check#content";
+  await page.goto(entry);
+  assert.equal(page.url(), entry);
+  assert(await page.locator("#content main").isVisible());
   await page.goto(origin + "/de/");
   await page.locator("a.navbar-toggler").click();
   await page.waitForURL(origin + "/de/menu/");
@@ -251,7 +256,7 @@ async function slowFont() {
       }
     }).observe({ type: "layout-shift", buffered: true });
   });
-  const font = page.waitForResponse(r => r.url().endsWith("inter-latin-standard-normal.woff2"));
+  const font = page.waitForResponse(r => /\/inter-latin-standard-normal\.[a-f0-9]{64}\.woff2$/.test(r.url()));
   await page.goto(origin + "/de/work/otf-annual-report/");
   assert((await font).ok(), "preloaded font did not arrive");
   const shift = await page.evaluate(async () => {
@@ -273,6 +278,7 @@ try {
   }
   await interactions();
   await slowFont();
+  await checkCache(browser, files);
   console.log("Interaction checks passed.");
 } finally {
   await browser.close();
