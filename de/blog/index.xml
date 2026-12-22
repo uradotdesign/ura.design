@@ -95,30 +95,27 @@ By following WCAG 2.2, organizations can ensure that their digital offerings are
 Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything from unforgettable logos, to compelling visual storytelling to creating a unique visual identity, you can be sure it bears Ergi’s handwriting. He has been with Ura for more than 5 years. In the following conversation, he introduces us to his creative process, sheds light onto the myths of logo design, and what design collaboration looks like. Finally, he explains why we at Ura should integrate the Open Source Community more systematically into that process.
 &lt;/div&gt;
 &lt;div class="col-lg-3 col-12 mt-lg-0 mt-4"&gt;
-&lt;p&gt;&lt;a href="https://old.ura.design/img/blog/ergi-interview.webp"
-&gt;&lt;picture&gt;
-&lt;source type="image/avif" srcset="https://old.ura.design/variants/65f5c066cb3a0b71-400.avif 400w, https://old.ura.design/variants/65f5c066cb3a0b71-704.avif 704w, https://old.ura.design/variants/65f5c066cb3a0b71-808.avif 808w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"&gt;&lt;img src="https://old.ura.design/img/blog/ergi-interview.webp" alt="Ergi"
+&lt;figure&gt;&lt;a href="https://old.ura.design/img/blog/ergi-interview.webp"&gt;&lt;picture&gt;
+&lt;source type="image/avif" srcset="https://old.ura.design/variants/65f5c066cb3a0b71-192.avif 192w, https://old.ura.design/variants/65f5c066cb3a0b71-400.avif 400w, https://old.ura.design/variants/65f5c066cb3a0b71-704.avif 704w, https://old.ura.design/variants/65f5c066cb3a0b71-808.avif 808w" sizes="(min-width: 1400px) 169px, (min-width: 1200px) 143px, (min-width: 992px) 116px, (min-width: 768px) 696px, (min-width: 576px) 516px, calc(100vw - 48px)"&gt;&lt;img src="https://old.ura.design/img/blog/ergi-interview.webp" alt="Ergi Shkelzeni"
 width="808" height="1171"
-srcset="https://old.ura.design/variants/65f5c066cb3a0b71-400.webp 400w, https://old.ura.design/variants/65f5c066cb3a0b71-704.webp 704w, https://old.ura.design/img/blog/ergi-interview.webp 808w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
-fetchpriority="high"&gt;&lt;/picture&gt;
-&lt;/a&gt;&lt;/p&gt;
+srcset="https://old.ura.design/variants/65f5c066cb3a0b71-192.webp 192w, https://old.ura.design/variants/65f5c066cb3a0b71-400.webp 400w, https://old.ura.design/variants/65f5c066cb3a0b71-704.webp 704w, https://old.ura.design/img/blog/ergi-interview.webp 808w" sizes="(min-width: 1400px) 169px, (min-width: 1200px) 143px, (min-width: 992px) 116px, (min-width: 768px) 696px, (min-width: 576px) 516px, calc(100vw - 48px)"
+fetchpriority="high"&gt;&lt;/picture&gt;&lt;/a&gt;
+&lt;/figure&gt;
 &lt;/div&gt;
-&lt;/div&gt;</description><content:encoded><![CDATA[<div class="row">
+&lt;/div&gt;
+&lt;h2 id="creating-something-out-of-nothing"&gt;Creating Something out of Nothing&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Marit&lt;/strong&gt;: Do you find yourself in moments where you explore something out of nothing, and how does that work for you?&lt;/p&gt;</description><content:encoded><![CDATA[<div class="row">
 <div class="col-lg-8 col-12">
 Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything from unforgettable logos, to compelling visual storytelling to creating a unique visual identity, you can be sure it bears Ergi’s handwriting. He has been with Ura for more than 5 years. In the following conversation, he introduces us to his creative process, sheds light onto the myths of logo design, and what design collaboration looks like. Finally, he explains why we at Ura should integrate the Open Source Community more systematically into that process.
 </div>
 <div class="col-lg-3 col-12 mt-lg-0 mt-4">
-<p><a href="/img/blog/ergi-interview.webp"
-    
-    
-    
-><picture>
-    <source type="image/avif" srcset="/variants/65f5c066cb3a0b71-400.avif 400w, /variants/65f5c066cb3a0b71-704.avif 704w, /variants/65f5c066cb3a0b71-808.avif 808w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/ergi-interview.webp" alt="Ergi"
+<figure><a href="/img/blog/ergi-interview.webp"><picture>
+    <source type="image/avif" srcset="/variants/65f5c066cb3a0b71-192.avif 192w, /variants/65f5c066cb3a0b71-400.avif 400w, /variants/65f5c066cb3a0b71-704.avif 704w, /variants/65f5c066cb3a0b71-808.avif 808w" sizes="(min-width: 1400px) 169px, (min-width: 1200px) 143px, (min-width: 992px) 116px, (min-width: 768px) 696px, (min-width: 576px) 516px, calc(100vw - 48px)"><img src="/img/blog/ergi-interview.webp" alt="Ergi Shkelzeni"
      width="808" height="1171"
      
-     srcset="/variants/65f5c066cb3a0b71-400.webp 400w, /variants/65f5c066cb3a0b71-704.webp 704w, /img/blog/ergi-interview.webp 808w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
-     fetchpriority="high"></picture>
-</a></p>
+     srcset="/variants/65f5c066cb3a0b71-192.webp 192w, /variants/65f5c066cb3a0b71-400.webp 400w, /variants/65f5c066cb3a0b71-704.webp 704w, /img/blog/ergi-interview.webp 808w" sizes="(min-width: 1400px) 169px, (min-width: 1200px) 143px, (min-width: 992px) 116px, (min-width: 768px) 696px, (min-width: 576px) 516px, calc(100vw - 48px)"
+     fetchpriority="high"></picture></a>
+</figure>
 </div>
 </div>
 <h2 id="creating-something-out-of-nothing">Creating Something out of Nothing</h2>
@@ -290,10 +287,10 @@ The survey included 12 questions, a mix of open and closed questions. We shared 
 <p>After completing the research phase, we started shaping the design. We decided to take an iterative approach. First, we did tentative design mockups and then tested them with participants’ matching profiles with users extracted from persona development.</p>
 <h3 id="original">Original</h3>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/141529a9e67a7647-223.avif 223w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/httpse-old.webp" alt="HTTPSE Old Interface"
+    <source type="image/avif" srcset="/variants/141529a9e67a7647-192.avif 192w, /variants/141529a9e67a7647-223.avif 223w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/httpse-old.webp" alt="HTTPSE Old Interface"
      width="223" height="419"
      
-     srcset="/img/blog/httpse-old.webp 223w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/141529a9e67a7647-192.webp 192w, /img/blog/httpse-old.webp 223w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      fetchpriority="high"></picture>
 </figure>
 <h3 id="iteration">Iteration</h3>
@@ -306,10 +303,10 @@ The survey included 12 questions, a mix of open and closed questions. We shared 
 </figure>
 <h3 id="iteration-2--3">Iteration 2 &amp; 3</h3>
 <p><figure><picture>
-    <source type="image/avif" srcset="/variants/c9b6e6a8d87c0720-319.avif 319w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/httpse-iteration2.webp" alt="HTTPSE New Interface"
+    <source type="image/avif" srcset="/variants/c9b6e6a8d87c0720-192.avif 192w, /variants/c9b6e6a8d87c0720-319.avif 319w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/httpse-iteration2.webp" alt="HTTPSE New Interface"
      width="319" height="346"
      
-     srcset="/img/blog/httpse-iteration2.webp 319w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/c9b6e6a8d87c0720-192.webp 192w, /img/blog/httpse-iteration2.webp 319w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <figure><picture>
@@ -545,10 +542,10 @@ target="_blank" rel="noopener noreferrer"
     
 >Patreon</a> to help fund the time we help Open Source projects. It was very little but the thought that people would support us kept us fueled. During that time we were also approached by I2P for helping them with updating their website and some branding. We resided to simplify the logo to something which would offer more flexibility and be already an improvement of the former logo. Some months later we also helped with a logo for the I2P Summer Dev Initative.</p>
 <p><picture>
-    <source type="image/avif" srcset="/variants/9fc85242a505b37f-400.avif 400w, /variants/9fc85242a505b37f-704.avif 704w, /variants/9fc85242a505b37f-770.avif 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/9fc85242a505b37f-770.webp" alt="I2P New Logo"
+    <source type="image/avif" srcset="/variants/9fc85242a505b37f-400.avif 400w, /variants/9fc85242a505b37f-648.avif 648w, /variants/9fc85242a505b37f-770.avif 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/9fc85242a505b37f-770.webp" alt="I2P New Logo"
      width="770" height="350"
      
-     srcset="/variants/9fc85242a505b37f-400.webp 400w, /variants/9fc85242a505b37f-704.webp 704w, /variants/9fc85242a505b37f-770.webp 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/9fc85242a505b37f-400.webp 400w, /variants/9fc85242a505b37f-648.webp 648w, /variants/9fc85242a505b37f-770.webp 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      fetchpriority="high"></picture>
 </p>
 <p>During this process we were brought closer with the <a href="https://geti2p.net"
@@ -950,10 +947,10 @@ target="_blank" rel="noopener noreferrer"
     
 >You can read the final Thunderbid Usability Study here</a>.</p>
 <p><picture>
-    <source type="image/avif" srcset="/variants/e1374caa2c4b3948-400.avif 400w, /variants/e1374caa2c4b3948-704.avif 704w, /variants/e1374caa2c4b3948-775.avif 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-onboarding.webp" alt="Thunderbird onboarding"
+    <source type="image/avif" srcset="/variants/e1374caa2c4b3948-400.avif 400w, /variants/e1374caa2c4b3948-648.avif 648w, /variants/e1374caa2c4b3948-775.avif 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-onboarding.webp" alt="Thunderbird onboarding"
      width="775" height="578"
      
-     srcset="/variants/e1374caa2c4b3948-400.webp 400w, /variants/e1374caa2c4b3948-704.webp 704w, /img/work/thunderbird-onboarding.webp 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/e1374caa2c4b3948-400.webp 400w, /variants/e1374caa2c4b3948-648.webp 648w, /img/work/thunderbird-onboarding.webp 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </p>
 <h2 id="style-guide">Style Guide</h2>
@@ -972,10 +969,10 @@ target="_blank" rel="noopener noreferrer"
     
 >Identihub page</a> where you can easily access the Thunderbird assets.</p>
 <p><picture>
-    <source type="image/avif" srcset="/variants/cb9933a084638199-400.avif 400w, /variants/cb9933a084638199-704.avif 704w, /variants/cb9933a084638199-774.avif 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-mockup.webp" alt="Thunderbird interface mockup"
+    <source type="image/avif" srcset="/variants/cb9933a084638199-400.avif 400w, /variants/cb9933a084638199-648.avif 648w, /variants/cb9933a084638199-774.avif 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-mockup.webp" alt="Thunderbird interface mockup"
      width="774" height="566"
      
-     srcset="/variants/cb9933a084638199-400.webp 400w, /variants/cb9933a084638199-704.webp 704w, /img/work/thunderbird-mockup.webp 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/cb9933a084638199-400.webp 400w, /variants/cb9933a084638199-648.webp 648w, /img/work/thunderbird-mockup.webp 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </p>
 <h2 id="more-to-come">More to come</h2>

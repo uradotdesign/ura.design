@@ -306,10 +306,10 @@ loading="lazy"&gt;&lt;/picture&gt;
 <h3 id="simplifying-integration">Simplifying Integration</h3>
 <p>After discovering Mailvelope’s integration with Nextcloud Mail, users had no clear way to complete the setup without leaving Nextcloud. To fix this, we added a floating notification card and a CTA button, guiding users to the integration page with step-by-step instructions.</p>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/982691efb1ca4999-400.avif 400w, /variants/982691efb1ca4999-704.avif 704w, /variants/982691efb1ca4999-793.avif 793w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/mailvelope-integration.webp" alt="Mailvelope Integration"
+    <source type="image/avif" srcset="/variants/982691efb1ca4999-400.avif 400w, /variants/982691efb1ca4999-648.avif 648w, /variants/982691efb1ca4999-793.avif 793w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/mailvelope-integration.webp" alt="Mailvelope Integration"
      width="793" height="459"
      
-     srcset="/variants/982691efb1ca4999-400.webp 400w, /variants/982691efb1ca4999-704.webp 704w, /img/work/mailvelope-integration.webp 793w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/982691efb1ca4999-400.webp 400w, /variants/982691efb1ca4999-648.webp 648w, /img/work/mailvelope-integration.webp 793w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <h3 id="streamlining-access-to-encrypted-email">Streamlining Access to Encrypted Email</h3>
@@ -822,10 +822,10 @@ loading="lazy"&gt;&lt;/picture&gt;
                         
                         <figure class="comparison-static">
                             <picture>
-    <source type="image/avif" srcset="/variants/e711ffe48155ac1e-400.avif 400w, /variants/e711ffe48155ac1e-704.avif 704w, /variants/e711ffe48155ac1e-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/qubesos-general-settings-before.webp" alt="Before"
+    <source type="image/avif" srcset="/variants/e711ffe48155ac1e-400.avif 400w, /variants/e711ffe48155ac1e-648.avif 648w, /variants/e711ffe48155ac1e-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/qubesos-general-settings-before.webp" alt="Before"
      width="747" height="769"
      
-     srcset="/variants/e711ffe48155ac1e-400.webp 400w, /variants/e711ffe48155ac1e-704.webp 704w, /img/work/qubesos-general-settings-before.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/e711ffe48155ac1e-400.webp 400w, /variants/e711ffe48155ac1e-648.webp 648w, /img/work/qubesos-general-settings-before.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
                             <figcaption>Before</figcaption>
                         </figure>
@@ -867,10 +867,10 @@ loading="lazy"&gt;&lt;/picture&gt;
                         
                         <figure class="comparison-static">
                             <picture>
-    <source type="image/avif" srcset="/variants/2a3e8f82d00302bd-400.avif 400w, /variants/2a3e8f82d00302bd-704.avif 704w, /variants/2a3e8f82d00302bd-748.avif 748w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/qubesos-general-settings-after.webp" alt="After"
+    <source type="image/avif" srcset="/variants/2a3e8f82d00302bd-400.avif 400w, /variants/2a3e8f82d00302bd-648.avif 648w, /variants/2a3e8f82d00302bd-748.avif 748w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/qubesos-general-settings-after.webp" alt="After"
      width="748" height="769"
      
-     srcset="/variants/2a3e8f82d00302bd-400.webp 400w, /variants/2a3e8f82d00302bd-704.webp 704w, /img/work/qubesos-general-settings-after.webp 748w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/2a3e8f82d00302bd-400.webp 400w, /variants/2a3e8f82d00302bd-648.webp 648w, /img/work/qubesos-general-settings-after.webp 748w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
                             <figcaption>After</figcaption>
                         </figure>
@@ -1083,10 +1083,10 @@ loading="lazy"&gt;&lt;/picture&gt;
      loading="lazy">
 </figure></p>
 <p><figure class="no-js d-lg-block d-none"><picture>
-    <source type="image/avif" srcset="/variants/af8aac0cd47d112b-400.avif 400w, /variants/af8aac0cd47d112b-704.avif 704w, /variants/af8aac0cd47d112b-748.avif 748w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/ooni-octopus-tentacles.webp" alt="OONI octopus tentacles"
+    <source type="image/avif" srcset="/variants/af8aac0cd47d112b-400.avif 400w, /variants/af8aac0cd47d112b-648.avif 648w, /variants/af8aac0cd47d112b-748.avif 748w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/ooni-octopus-tentacles.webp" alt="OONI octopus tentacles"
      width="748" height="255"
      
-     srcset="/variants/af8aac0cd47d112b-400.webp 400w, /variants/af8aac0cd47d112b-704.webp 704w, /img/work/ooni-octopus-tentacles.webp 748w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/af8aac0cd47d112b-400.webp 400w, /variants/af8aac0cd47d112b-648.webp 648w, /img/work/ooni-octopus-tentacles.webp 748w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <figure class="no-js d-block d-lg-none"><picture>
@@ -1106,10 +1106,10 @@ loading="lazy"&gt;&lt;/picture&gt;
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/e1952e3dd8c373fd-400.avif 400w, /variants/e1952e3dd8c373fd-704.avif 704w, /variants/e1952e3dd8c373fd-748.avif 748w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/ooni-tentacles.webp" alt="OONI octopus tentacles"
+    <source type="image/avif" srcset="/variants/e1952e3dd8c373fd-400.avif 400w, /variants/e1952e3dd8c373fd-648.avif 648w, /variants/e1952e3dd8c373fd-748.avif 748w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/ooni-tentacles.webp" alt="OONI octopus tentacles"
      width="748" height="230"
      
-     srcset="/variants/e1952e3dd8c373fd-400.webp 400w, /variants/e1952e3dd8c373fd-704.webp 704w, /img/work/ooni-tentacles.webp 748w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/e1952e3dd8c373fd-400.webp 400w, /variants/e1952e3dd8c373fd-648.webp 648w, /img/work/ooni-tentacles.webp 748w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="adding-emotional-depth">Adding Emotional Depth</h2>
@@ -1277,10 +1277,10 @@ By following WCAG 2.2, organizations can ensure that their digital offerings are
      fetchpriority="high">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/304ca56846dc4d1c-400.avif 400w, /variants/304ca56846dc4d1c-704.avif 704w, /variants/304ca56846dc4d1c-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/koolee-brand.webp" alt="Kolee Logo"
+    <source type="image/avif" srcset="/variants/304ca56846dc4d1c-400.avif 400w, /variants/304ca56846dc4d1c-648.avif 648w, /variants/304ca56846dc4d1c-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/koolee-brand.webp" alt="Kolee Logo"
      width="747" height="196"
      
-     srcset="/variants/304ca56846dc4d1c-400.webp 400w, /variants/304ca56846dc4d1c-704.webp 704w, /img/work/koolee-brand.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/304ca56846dc4d1c-400.webp 400w, /variants/304ca56846dc4d1c-648.webp 648w, /img/work/koolee-brand.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="brand-transformation">Brand Transformation</h2>
@@ -1301,10 +1301,10 @@ We kicked off the visual identity exploration by introducing logo concepts. Our 
      loading="lazy">
 </figure>
 <figure class="no-js d-lg-block d-none"><picture>
-    <source type="image/avif" srcset="/variants/bd8585cf54f6399b-400.avif 400w, /variants/bd8585cf54f6399b-704.avif 704w, /variants/bd8585cf54f6399b-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/koolee-exploration.webp" alt="Kolee Logo explorations"
+    <source type="image/avif" srcset="/variants/bd8585cf54f6399b-400.avif 400w, /variants/bd8585cf54f6399b-648.avif 648w, /variants/bd8585cf54f6399b-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/koolee-exploration.webp" alt="Kolee Logo explorations"
      width="747" height="338"
      
-     srcset="/variants/bd8585cf54f6399b-400.webp 400w, /variants/bd8585cf54f6399b-704.webp 704w, /img/work/koolee-exploration.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/bd8585cf54f6399b-400.webp 400w, /variants/bd8585cf54f6399b-648.webp 648w, /img/work/koolee-exploration.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <p><figure class="with-js d-block d-lg-none text-start"><img src="/img/work/koolee-exploration-mobile.svg" alt="Kolee Logo explorations"
@@ -1329,10 +1329,10 @@ After receiving feedback on the initial designs, the stakeholder requested that 
      loading="lazy">
 </figure>
 <figure class="no-js d-lg-block d-none"><picture>
-    <source type="image/avif" srcset="/variants/1b6268364b33027f-400.avif 400w, /variants/1b6268364b33027f-704.avif 704w, /variants/1b6268364b33027f-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/koolee-final-exploration.webp" alt="Kolee final logo explorations"
+    <source type="image/avif" srcset="/variants/1b6268364b33027f-400.avif 400w, /variants/1b6268364b33027f-648.avif 648w, /variants/1b6268364b33027f-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/koolee-final-exploration.webp" alt="Kolee final logo explorations"
      width="747" height="337"
      
-     srcset="/variants/1b6268364b33027f-400.webp 400w, /variants/1b6268364b33027f-704.webp 704w, /img/work/koolee-final-exploration.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/1b6268364b33027f-400.webp 400w, /variants/1b6268364b33027f-648.webp 648w, /img/work/koolee-final-exploration.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <p><figure class="with-js d-block d-lg-none text-start"><img src="/img/work/koolee-final-exploration-mobile.svg" alt="Kolee final logo explorations"
@@ -1356,10 +1356,10 @@ After receiving feedback on the initial designs, the stakeholder requested that 
      style="color: #54298B;"
 >Visual Identity Guidelines</a></strong></p>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/7999941f5316717d-400.avif 400w, /variants/7999941f5316717d-704.avif 704w, /variants/7999941f5316717d-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/koolee-visual-guidelines.webp" alt="Kolee visual guidelines"
+    <source type="image/avif" srcset="/variants/7999941f5316717d-400.avif 400w, /variants/7999941f5316717d-648.avif 648w, /variants/7999941f5316717d-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/koolee-visual-guidelines.webp" alt="Kolee visual guidelines"
      width="747" height="529"
      
-     srcset="/variants/7999941f5316717d-400.webp 400w, /variants/7999941f5316717d-704.webp 704w, /img/work/koolee-visual-guidelines.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/7999941f5316717d-400.webp 400w, /variants/7999941f5316717d-648.webp 648w, /img/work/koolee-visual-guidelines.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <h2 id="user-research">User Research</h2>
@@ -1385,10 +1385,10 @@ Our user testing aimed to understand how people used Rallly to create event poll
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/0a72a28e9c836f92-400.avif 400w, /variants/0a72a28e9c836f92-704.avif 704w, /variants/0a72a28e9c836f92-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/rallly-testing.webp" alt="Rallly user testing"
+    <source type="image/avif" srcset="/variants/0a72a28e9c836f92-400.avif 400w, /variants/0a72a28e9c836f92-648.avif 648w, /variants/0a72a28e9c836f92-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/rallly-testing.webp" alt="Rallly user testing"
      width="747" height="590"
      
-     srcset="/variants/0a72a28e9c836f92-400.webp 400w, /variants/0a72a28e9c836f92-704.webp 704w, /img/work/rallly-testing.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/0a72a28e9c836f92-400.webp 400w, /variants/0a72a28e9c836f92-648.webp 648w, /img/work/rallly-testing.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <p><strong>Participant Profiles</strong><br>
@@ -1609,10 +1609,10 @@ How are users interacting with week view?</p>
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/aa66a16086b962e3-400.avif 400w, /variants/aa66a16086b962e3-704.avif 704w, /variants/aa66a16086b962e3-719.avif 719w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/rallly-landing-page.webp" alt="Rallly new rebranded landing page"
+    <source type="image/avif" srcset="/variants/aa66a16086b962e3-400.avif 400w, /variants/aa66a16086b962e3-648.avif 648w, /variants/aa66a16086b962e3-719.avif 719w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/rallly-landing-page.webp" alt="Rallly new rebranded landing page"
      width="719" height="655"
      
-     srcset="/variants/aa66a16086b962e3-400.webp 400w, /variants/aa66a16086b962e3-704.webp 704w, /img/work/rallly-landing-page.webp 719w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/aa66a16086b962e3-400.webp 400w, /variants/aa66a16086b962e3-648.webp 648w, /img/work/rallly-landing-page.webp 719w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="how-we-helped">How we helped</h2>
@@ -1627,30 +1627,27 @@ How are users interacting with week view?</p>
 Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything from unforgettable logos, to compelling visual storytelling to creating a unique visual identity, you can be sure it bears Ergi’s handwriting. He has been with Ura for more than 5 years. In the following conversation, he introduces us to his creative process, sheds light onto the myths of logo design, and what design collaboration looks like. Finally, he explains why we at Ura should integrate the Open Source Community more systematically into that process.
 &lt;/div&gt;
 &lt;div class="col-lg-3 col-12 mt-lg-0 mt-4"&gt;
-&lt;p&gt;&lt;a href="https://old.ura.design/img/blog/ergi-interview.webp"
-&gt;&lt;picture&gt;
-&lt;source type="image/avif" srcset="https://old.ura.design/variants/65f5c066cb3a0b71-400.avif 400w, https://old.ura.design/variants/65f5c066cb3a0b71-704.avif 704w, https://old.ura.design/variants/65f5c066cb3a0b71-808.avif 808w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"&gt;&lt;img src="https://old.ura.design/img/blog/ergi-interview.webp" alt="Ergi"
+&lt;figure&gt;&lt;a href="https://old.ura.design/img/blog/ergi-interview.webp"&gt;&lt;picture&gt;
+&lt;source type="image/avif" srcset="https://old.ura.design/variants/65f5c066cb3a0b71-192.avif 192w, https://old.ura.design/variants/65f5c066cb3a0b71-400.avif 400w, https://old.ura.design/variants/65f5c066cb3a0b71-704.avif 704w, https://old.ura.design/variants/65f5c066cb3a0b71-808.avif 808w" sizes="(min-width: 1400px) 169px, (min-width: 1200px) 143px, (min-width: 992px) 116px, (min-width: 768px) 696px, (min-width: 576px) 516px, calc(100vw - 48px)"&gt;&lt;img src="https://old.ura.design/img/blog/ergi-interview.webp" alt="Ergi Shkelzeni"
 width="808" height="1171"
-srcset="https://old.ura.design/variants/65f5c066cb3a0b71-400.webp 400w, https://old.ura.design/variants/65f5c066cb3a0b71-704.webp 704w, https://old.ura.design/img/blog/ergi-interview.webp 808w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
-fetchpriority="high"&gt;&lt;/picture&gt;
-&lt;/a&gt;&lt;/p&gt;
+srcset="https://old.ura.design/variants/65f5c066cb3a0b71-192.webp 192w, https://old.ura.design/variants/65f5c066cb3a0b71-400.webp 400w, https://old.ura.design/variants/65f5c066cb3a0b71-704.webp 704w, https://old.ura.design/img/blog/ergi-interview.webp 808w" sizes="(min-width: 1400px) 169px, (min-width: 1200px) 143px, (min-width: 992px) 116px, (min-width: 768px) 696px, (min-width: 576px) 516px, calc(100vw - 48px)"
+fetchpriority="high"&gt;&lt;/picture&gt;&lt;/a&gt;
+&lt;/figure&gt;
 &lt;/div&gt;
-&lt;/div&gt;</description><content:encoded><![CDATA[<div class="row">
+&lt;/div&gt;
+&lt;h2 id="creating-something-out-of-nothing"&gt;Creating Something out of Nothing&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Marit&lt;/strong&gt;: Do you find yourself in moments where you explore something out of nothing, and how does that work for you?&lt;/p&gt;</description><content:encoded><![CDATA[<div class="row">
 <div class="col-lg-8 col-12">
 Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything from unforgettable logos, to compelling visual storytelling to creating a unique visual identity, you can be sure it bears Ergi’s handwriting. He has been with Ura for more than 5 years. In the following conversation, he introduces us to his creative process, sheds light onto the myths of logo design, and what design collaboration looks like. Finally, he explains why we at Ura should integrate the Open Source Community more systematically into that process.
 </div>
 <div class="col-lg-3 col-12 mt-lg-0 mt-4">
-<p><a href="/img/blog/ergi-interview.webp"
-    
-    
-    
-><picture>
-    <source type="image/avif" srcset="/variants/65f5c066cb3a0b71-400.avif 400w, /variants/65f5c066cb3a0b71-704.avif 704w, /variants/65f5c066cb3a0b71-808.avif 808w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/ergi-interview.webp" alt="Ergi"
+<figure><a href="/img/blog/ergi-interview.webp"><picture>
+    <source type="image/avif" srcset="/variants/65f5c066cb3a0b71-192.avif 192w, /variants/65f5c066cb3a0b71-400.avif 400w, /variants/65f5c066cb3a0b71-704.avif 704w, /variants/65f5c066cb3a0b71-808.avif 808w" sizes="(min-width: 1400px) 169px, (min-width: 1200px) 143px, (min-width: 992px) 116px, (min-width: 768px) 696px, (min-width: 576px) 516px, calc(100vw - 48px)"><img src="/img/blog/ergi-interview.webp" alt="Ergi Shkelzeni"
      width="808" height="1171"
      
-     srcset="/variants/65f5c066cb3a0b71-400.webp 400w, /variants/65f5c066cb3a0b71-704.webp 704w, /img/blog/ergi-interview.webp 808w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
-     fetchpriority="high"></picture>
-</a></p>
+     srcset="/variants/65f5c066cb3a0b71-192.webp 192w, /variants/65f5c066cb3a0b71-400.webp 400w, /variants/65f5c066cb3a0b71-704.webp 704w, /img/blog/ergi-interview.webp 808w" sizes="(min-width: 1400px) 169px, (min-width: 1200px) 143px, (min-width: 992px) 116px, (min-width: 768px) 696px, (min-width: 576px) 516px, calc(100vw - 48px)"
+     fetchpriority="high"></picture></a>
+</figure>
 </div>
 </div>
 <h2 id="creating-something-out-of-nothing">Creating Something out of Nothing</h2>
@@ -1719,10 +1716,10 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
      loading="lazy">
 </figure></p>
 <p><figure class="no-js d-lg-block d-none"><picture>
-    <source type="image/avif" srcset="/variants/caf8cab0928f865a-400.avif 400w, /variants/caf8cab0928f865a-704.avif 704w, /variants/caf8cab0928f865a-763.avif 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/tumpa-brand.webp" alt="Tumpa brand"
+    <source type="image/avif" srcset="/variants/caf8cab0928f865a-400.avif 400w, /variants/caf8cab0928f865a-648.avif 648w, /variants/caf8cab0928f865a-763.avif 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/tumpa-brand.webp" alt="Tumpa brand"
      width="763" height="218"
      
-     srcset="/variants/caf8cab0928f865a-400.webp 400w, /variants/caf8cab0928f865a-704.webp 704w, /img/work/tumpa-brand.webp 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/caf8cab0928f865a-400.webp 400w, /variants/caf8cab0928f865a-648.webp 648w, /img/work/tumpa-brand.webp 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <figure class="no-js d-block d-lg-none"><picture>
@@ -1762,10 +1759,10 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
      loading="lazy">
 </figure></p>
 <p><figure class="no-js d-lg-block d-none"><picture>
-    <source type="image/avif" srcset="/variants/31c36dd7307b4849-400.avif 400w, /variants/31c36dd7307b4849-704.avif 704w, /variants/31c36dd7307b4849-763.avif 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/tumpa-information-architecture.webp" alt="OTF Website Illustrations People"
+    <source type="image/avif" srcset="/variants/31c36dd7307b4849-400.avif 400w, /variants/31c36dd7307b4849-648.avif 648w, /variants/31c36dd7307b4849-763.avif 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/tumpa-information-architecture.webp" alt="OTF Website Illustrations People"
      width="763" height="527"
      
-     srcset="/variants/31c36dd7307b4849-400.webp 400w, /variants/31c36dd7307b4849-704.webp 704w, /img/work/tumpa-information-architecture.webp 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/31c36dd7307b4849-400.webp 400w, /variants/31c36dd7307b4849-648.webp 648w, /img/work/tumpa-information-architecture.webp 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <figure class="no-js d-block d-lg-none"><picture>
@@ -1784,10 +1781,10 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/fd4253286011cc98-400.avif 400w, /variants/fd4253286011cc98-704.avif 704w, /variants/fd4253286011cc98-763.avif 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/tumpa-ui.webp" alt="Tumpa User Interface"
+    <source type="image/avif" srcset="/variants/fd4253286011cc98-400.avif 400w, /variants/fd4253286011cc98-648.avif 648w, /variants/fd4253286011cc98-763.avif 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/tumpa-ui.webp" alt="Tumpa User Interface"
      width="763" height="527"
      
-     srcset="/variants/fd4253286011cc98-400.webp 400w, /variants/fd4253286011cc98-704.webp 704w, /img/work/tumpa-ui.webp 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/fd4253286011cc98-400.webp 400w, /variants/fd4253286011cc98-648.webp 648w, /img/work/tumpa-ui.webp 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <p>We also accounted for scenarios where the key has expired, preventing users from transferring it to their card while still providing access to additional information. We enhanced visibility and accessibility by placing the primary and secondary buttons at the top of the view.</p>
@@ -1805,10 +1802,10 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
      loading="lazy">
 </figure></p>
 <p><figure class="no-js d-lg-block d-none"><picture>
-    <source type="image/avif" srcset="/variants/f2cc8ffef43274c9-400.avif 400w, /variants/f2cc8ffef43274c9-704.avif 704w, /variants/f2cc8ffef43274c9-763.avif 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/tumpa-ux.webp" alt="Tumpa User Experience"
+    <source type="image/avif" srcset="/variants/f2cc8ffef43274c9-400.avif 400w, /variants/f2cc8ffef43274c9-648.avif 648w, /variants/f2cc8ffef43274c9-763.avif 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/tumpa-ux.webp" alt="Tumpa User Experience"
      width="763" height="526"
      
-     srcset="/variants/f2cc8ffef43274c9-400.webp 400w, /variants/f2cc8ffef43274c9-704.webp 704w, /img/work/tumpa-ux.webp 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/f2cc8ffef43274c9-400.webp 400w, /variants/f2cc8ffef43274c9-648.webp 648w, /img/work/tumpa-ux.webp 763w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <figure class="no-js d-block d-lg-none"><picture>
@@ -1839,10 +1836,10 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/a45fc5dbd3175aa9-400.avif 400w, /variants/a45fc5dbd3175aa9-704.avif 704w, /variants/a45fc5dbd3175aa9-765.avif 765w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/tumpa-revoke-key.webp" alt="Tumpa Revoke key"
+    <source type="image/avif" srcset="/variants/a45fc5dbd3175aa9-400.avif 400w, /variants/a45fc5dbd3175aa9-648.avif 648w, /variants/a45fc5dbd3175aa9-765.avif 765w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/tumpa-revoke-key.webp" alt="Tumpa Revoke key"
      width="765" height="528"
      
-     srcset="/variants/a45fc5dbd3175aa9-400.webp 400w, /variants/a45fc5dbd3175aa9-704.webp 704w, /img/work/tumpa-revoke-key.webp 765w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/a45fc5dbd3175aa9-400.webp 400w, /variants/a45fc5dbd3175aa9-648.webp 648w, /img/work/tumpa-revoke-key.webp 765w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="new-landing-page">New Landing Page</h2>
@@ -1854,10 +1851,10 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/2fa215f52f6dd8e1-400.avif 400w, /variants/2fa215f52f6dd8e1-704.avif 704w, /variants/2fa215f52f6dd8e1-725.avif 725w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/tumpa-landing-page.webp" alt="Tumpa Landing Page"
+    <source type="image/avif" srcset="/variants/2fa215f52f6dd8e1-400.avif 400w, /variants/2fa215f52f6dd8e1-648.avif 648w, /variants/2fa215f52f6dd8e1-725.avif 725w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/tumpa-landing-page.webp" alt="Tumpa Landing Page"
      width="725" height="954"
      
-     srcset="/variants/2fa215f52f6dd8e1-400.webp 400w, /variants/2fa215f52f6dd8e1-704.webp 704w, /img/work/tumpa-landing-page.webp 725w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/2fa215f52f6dd8e1-400.webp 400w, /variants/2fa215f52f6dd8e1-648.webp 648w, /img/work/tumpa-landing-page.webp 725w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <p><figure class="with-js"><img src="/img/work/tumpa-pattern.svg" alt="Tumpa Pattern design"
@@ -1897,10 +1894,10 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/ba74a8bd1dde874b-400.avif 400w, /variants/ba74a8bd1dde874b-704.avif 704w, /variants/ba74a8bd1dde874b-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-website-illustrations-cover.webp" alt="OTF Website Illustrations Cover"
+    <source type="image/avif" srcset="/variants/ba74a8bd1dde874b-400.avif 400w, /variants/ba74a8bd1dde874b-648.avif 648w, /variants/ba74a8bd1dde874b-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-website-illustrations-cover.webp" alt="OTF Website Illustrations Cover"
      width="747" height="548"
      
-     srcset="/variants/ba74a8bd1dde874b-400.webp 400w, /variants/ba74a8bd1dde874b-704.webp 704w, /img/work/otf-website-illustrations-cover.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/ba74a8bd1dde874b-400.webp 400w, /variants/ba74a8bd1dde874b-648.webp 648w, /img/work/otf-website-illustrations-cover.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="color-system">Color System</h2>
@@ -1930,17 +1927,17 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
      loading="lazy">
 </figure></p>
 <p><figure class="no-js d-lg-block d-none"><picture>
-    <source type="image/avif" srcset="/variants/5155d90ab158da70-400.avif 400w, /variants/5155d90ab158da70-704.avif 704w, /variants/5155d90ab158da70-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-website-illustrations-color-system.webp" alt="OTF Website Illustrations Color System"
+    <source type="image/avif" srcset="/variants/5155d90ab158da70-400.avif 400w, /variants/5155d90ab158da70-648.avif 648w, /variants/5155d90ab158da70-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-website-illustrations-color-system.webp" alt="OTF Website Illustrations Color System"
      width="747" height="868"
      
-     srcset="/variants/5155d90ab158da70-400.webp 400w, /variants/5155d90ab158da70-704.webp 704w, /img/work/otf-website-illustrations-color-system.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/5155d90ab158da70-400.webp 400w, /variants/5155d90ab158da70-648.webp 648w, /img/work/otf-website-illustrations-color-system.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <figure class="no-js d-block d-lg-none"><picture>
-    <source type="image/avif" srcset="/variants/5155d90ab158da70-400.avif 400w, /variants/5155d90ab158da70-704.avif 704w, /variants/5155d90ab158da70-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-website-illustrations-color-system.webp" alt="OTF Website Illustrations Color System"
+    <source type="image/avif" srcset="/variants/5155d90ab158da70-400.avif 400w, /variants/5155d90ab158da70-648.avif 648w, /variants/5155d90ab158da70-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-website-illustrations-color-system.webp" alt="OTF Website Illustrations Color System"
      width="747" height="868"
      
-     srcset="/variants/5155d90ab158da70-400.webp 400w, /variants/5155d90ab158da70-704.webp 704w, /img/work/otf-website-illustrations-color-system.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/5155d90ab158da70-400.webp 400w, /variants/5155d90ab158da70-648.webp 648w, /img/work/otf-website-illustrations-color-system.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="the-people">The People</h2>
@@ -1958,10 +1955,10 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
      loading="lazy">
 </figure></p>
 <p><figure class="no-js d-lg-block d-none"><picture>
-    <source type="image/avif" srcset="/variants/820f412d51eaae6e-400.avif 400w, /variants/820f412d51eaae6e-704.avif 704w, /variants/820f412d51eaae6e-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-website-illustrations-people.webp" alt="OTF Website Illustrations People"
+    <source type="image/avif" srcset="/variants/820f412d51eaae6e-400.avif 400w, /variants/820f412d51eaae6e-648.avif 648w, /variants/820f412d51eaae6e-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-website-illustrations-people.webp" alt="OTF Website Illustrations People"
      width="747" height="548"
      
-     srcset="/variants/820f412d51eaae6e-400.webp 400w, /variants/820f412d51eaae6e-704.webp 704w, /img/work/otf-website-illustrations-people.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/820f412d51eaae6e-400.webp 400w, /variants/820f412d51eaae6e-648.webp 648w, /img/work/otf-website-illustrations-people.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <figure class="no-js d-block d-lg-none"><picture>
@@ -1986,10 +1983,10 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
      loading="lazy">
 </figure></p>
 <p><figure class="no-js d-lg-block d-none"><picture>
-    <source type="image/avif" srcset="/variants/8b64d9deaa64e4f8-400.avif 400w, /variants/8b64d9deaa64e4f8-704.avif 704w, /variants/8b64d9deaa64e4f8-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-website-illustrations-compositions.webp" alt="OTF Website Illustrations Compositions"
+    <source type="image/avif" srcset="/variants/8b64d9deaa64e4f8-400.avif 400w, /variants/8b64d9deaa64e4f8-648.avif 648w, /variants/8b64d9deaa64e4f8-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-website-illustrations-compositions.webp" alt="OTF Website Illustrations Compositions"
      width="747" height="800"
      
-     srcset="/variants/8b64d9deaa64e4f8-400.webp 400w, /variants/8b64d9deaa64e4f8-704.webp 704w, /img/work/otf-website-illustrations-compositions.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/8b64d9deaa64e4f8-400.webp 400w, /variants/8b64d9deaa64e4f8-648.webp 648w, /img/work/otf-website-illustrations-compositions.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <figure class="no-js d-block d-lg-none"><img src="/img/work/otf-website-illustrations-compositions-mobile.svg" alt="OTF Website Illustrations Compositions"
@@ -2014,10 +2011,10 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
      fetchpriority="high">
 </figure>
 <figure class="no-js d-lg-block d-none"><picture>
-    <source type="image/avif" srcset="/variants/5d6d70fa3f5fc9c9-400.avif 400w, /variants/5d6d70fa3f5fc9c9-704.avif 704w, /variants/5d6d70fa3f5fc9c9-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/saferjourno-brand.webp" alt="SaferJourno Brand"
+    <source type="image/avif" srcset="/variants/5d6d70fa3f5fc9c9-400.avif 400w, /variants/5d6d70fa3f5fc9c9-648.avif 648w, /variants/5d6d70fa3f5fc9c9-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/saferjourno-brand.webp" alt="SaferJourno Brand"
      width="747" height="241"
      
-     srcset="/variants/5d6d70fa3f5fc9c9-400.webp 400w, /variants/5d6d70fa3f5fc9c9-704.webp 704w, /img/work/saferjourno-brand.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/5d6d70fa3f5fc9c9-400.webp 400w, /variants/5d6d70fa3f5fc9c9-648.webp 648w, /img/work/saferjourno-brand.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <p><figure class="with-js d-block d-lg-none"><img src="/img/work/saferjourno-brand-mobile.svg" alt="SaferJourno Brand"
@@ -2043,10 +2040,10 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/d79046660eb651a2-400.avif 400w, /variants/d79046660eb651a2-704.avif 704w, /variants/d79046660eb651a2-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/saferjourno-logo.webp" alt="SaferJourno Logo"
+    <source type="image/avif" srcset="/variants/d79046660eb651a2-400.avif 400w, /variants/d79046660eb651a2-648.avif 648w, /variants/d79046660eb651a2-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/saferjourno-logo.webp" alt="SaferJourno Logo"
      width="747" height="297"
      
-     srcset="/variants/d79046660eb651a2-400.webp 400w, /variants/d79046660eb651a2-704.webp 704w, /img/work/saferjourno-logo.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/d79046660eb651a2-400.webp 400w, /variants/d79046660eb651a2-648.webp 648w, /img/work/saferjourno-logo.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="visual-guidelines">Visual Guidelines</h2>
@@ -2057,10 +2054,10 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
      style="color: #FBBF24;"
 >Visual Identity Guidelines</a></strong></p>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/7f7571d5a8eb62f8-400.avif 400w, /variants/7f7571d5a8eb62f8-704.avif 704w, /variants/7f7571d5a8eb62f8-741.avif 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/saferjourno-brand-book.webp" alt="SaferJourno Brand Book"
+    <source type="image/avif" srcset="/variants/7f7571d5a8eb62f8-400.avif 400w, /variants/7f7571d5a8eb62f8-648.avif 648w, /variants/7f7571d5a8eb62f8-741.avif 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/saferjourno-brand-book.webp" alt="SaferJourno Brand Book"
      width="741" height="348"
      
-     srcset="/variants/7f7571d5a8eb62f8-400.webp 400w, /variants/7f7571d5a8eb62f8-704.webp 704w, /img/work/saferjourno-brand-book.webp 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/7f7571d5a8eb62f8-400.webp 400w, /variants/7f7571d5a8eb62f8-648.webp 648w, /img/work/saferjourno-brand-book.webp 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <h2 id="the-guide-for-trainers-and-journalists">The Guide for Trainers and Journalists</h2>
@@ -2069,10 +2066,10 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
 <h2 id="prioritizing-accessibility">Prioritizing Accessibility</h2>
 <p>Web reports are better than PDFs for many reasons, especially when it comes to being user-friendly and accessible. Ura Design worked with Internews SaferJourno to move their guides from static PDFs to interactive web pages. This switch makes it easier for everyone, including people with disabilities, to access and understand the content. With web reports, the information can adapt to any screen and can be read by tools for the visually impaired. This means more people can use and benefit from Internews SaferJourno&rsquo;s resources. Making things accessible is essential for reaching everyone effectively.</p>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/104dc06e890f814f-400.avif 400w, /variants/104dc06e890f814f-704.avif 704w, /variants/104dc06e890f814f-741.avif 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/saferjourno-screenshot.webp" alt="SaferJourno Website Screenshot"
+    <source type="image/avif" srcset="/variants/104dc06e890f814f-400.avif 400w, /variants/104dc06e890f814f-648.avif 648w, /variants/104dc06e890f814f-741.avif 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/saferjourno-screenshot.webp" alt="SaferJourno Website Screenshot"
      width="741" height="456"
      
-     srcset="/variants/104dc06e890f814f-400.webp 400w, /variants/104dc06e890f814f-704.webp 704w, /img/work/saferjourno-screenshot.webp 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/104dc06e890f814f-400.webp 400w, /variants/104dc06e890f814f-648.webp 648w, /img/work/saferjourno-screenshot.webp 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <h2 id="features">Features</h2>
@@ -2087,10 +2084,10 @@ With this feature, users can optimize their reading experience by collapsing the
 </li>
 </ul>
 <p><figure class="d-lg-block d-none"><picture>
-    <source type="image/avif" srcset="/variants/68398ad4de73c450-400.avif 400w, /variants/68398ad4de73c450-704.avif 704w, /variants/68398ad4de73c450-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/saferjourno-features.webp" alt="SaferJourno Features"
+    <source type="image/avif" srcset="/variants/68398ad4de73c450-400.avif 400w, /variants/68398ad4de73c450-648.avif 648w, /variants/68398ad4de73c450-747.avif 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/saferjourno-features.webp" alt="SaferJourno Features"
      width="747" height="198"
      
-     srcset="/variants/68398ad4de73c450-400.webp 400w, /variants/68398ad4de73c450-704.webp 704w, /img/work/saferjourno-features.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/68398ad4de73c450-400.webp 400w, /variants/68398ad4de73c450-648.webp 648w, /img/work/saferjourno-features.webp 747w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <figure class="d-block d-lg-none"><picture>
@@ -2162,10 +2159,10 @@ With this feature, users can optimize their reading experience by collapsing the
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/b95d5c6738f0d0be-400.avif 400w, /variants/b95d5c6738f0d0be-704.avif 704w, /variants/b95d5c6738f0d0be-741.avif 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-annual-report-cover.webp" alt="OTF Annual Report Cover"
+    <source type="image/avif" srcset="/variants/b95d5c6738f0d0be-400.avif 400w, /variants/b95d5c6738f0d0be-648.avif 648w, /variants/b95d5c6738f0d0be-741.avif 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-annual-report-cover.webp" alt="OTF Annual Report Cover"
      width="741" height="714"
      
-     srcset="/variants/b95d5c6738f0d0be-400.webp 400w, /variants/b95d5c6738f0d0be-704.webp 704w, /img/work/otf-annual-report-cover.webp 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/b95d5c6738f0d0be-400.webp 400w, /variants/b95d5c6738f0d0be-648.webp 648w, /img/work/otf-annual-report-cover.webp 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="mosaic-of-pixels-the-otf-design-blueprint">Mosaic of Pixels: The OTF Design Blueprint</h2>
@@ -2183,33 +2180,33 @@ With this feature, users can optimize their reading experience by collapsing the
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/a83bed626b0617e0-400.avif 400w, /variants/a83bed626b0617e0-704.avif 704w, /variants/a83bed626b0617e0-741.avif 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-annual-report-pattern.webp" alt="OTF Annual Report Pattern"
+    <source type="image/avif" srcset="/variants/a83bed626b0617e0-400.avif 400w, /variants/a83bed626b0617e0-648.avif 648w, /variants/a83bed626b0617e0-741.avif 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-annual-report-pattern.webp" alt="OTF Annual Report Pattern"
      width="741" height="138"
      
-     srcset="/variants/a83bed626b0617e0-400.webp 400w, /variants/a83bed626b0617e0-704.webp 704w, /img/work/otf-annual-report-pattern.webp 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/a83bed626b0617e0-400.webp 400w, /variants/a83bed626b0617e0-648.webp 648w, /img/work/otf-annual-report-pattern.webp 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="layout-design">Layout Design</h2>
 <p>Our focus for the layout was user-centric: to offer intuitive navigation and crystal-clear presentation. By adopting a structured, grid-based format, we guaranteed that the rich content was organized, inviting, and easy for readers to absorb. Each section is curated to guide the reader through the significance of every highlighted project.</p>
 <p><figure class="with-js on-light"><picture>
-    <source type="image/avif" srcset="/variants/41cc427bc1ab8dc9-400.avif 400w, /variants/41cc427bc1ab8dc9-704.avif 704w, /variants/41cc427bc1ab8dc9-741.avif 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-annual-report-layout-design.webp" alt="OTF Annual Report Layout Design"
+    <source type="image/avif" srcset="/variants/41cc427bc1ab8dc9-400.avif 400w, /variants/41cc427bc1ab8dc9-648.avif 648w, /variants/41cc427bc1ab8dc9-741.avif 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-annual-report-layout-design.webp" alt="OTF Annual Report Layout Design"
      width="741" height="513"
      
-     srcset="/variants/41cc427bc1ab8dc9-400.webp 400w, /variants/41cc427bc1ab8dc9-704.webp 704w, /img/work/otf-annual-report-layout-design.webp 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/41cc427bc1ab8dc9-400.webp 400w, /variants/41cc427bc1ab8dc9-648.webp 648w, /img/work/otf-annual-report-layout-design.webp 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <figure class="with-js on-dark"><picture>
-    <source type="image/avif" srcset="/variants/1599c3be8e7a058b-400.avif 400w, /variants/1599c3be8e7a058b-704.avif 704w, /variants/1599c3be8e7a058b-741.avif 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-annual-report-layout-design-dark.webp" alt="OTF Annual Report Layout Design"
+    <source type="image/avif" srcset="/variants/1599c3be8e7a058b-400.avif 400w, /variants/1599c3be8e7a058b-648.avif 648w, /variants/1599c3be8e7a058b-741.avif 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-annual-report-layout-design-dark.webp" alt="OTF Annual Report Layout Design"
      width="741" height="513"
      
-     srcset="/variants/1599c3be8e7a058b-400.webp 400w, /variants/1599c3be8e7a058b-704.webp 704w, /img/work/otf-annual-report-layout-design-dark.webp 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/1599c3be8e7a058b-400.webp 400w, /variants/1599c3be8e7a058b-648.webp 648w, /img/work/otf-annual-report-layout-design-dark.webp 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/41cc427bc1ab8dc9-400.avif 400w, /variants/41cc427bc1ab8dc9-704.avif 704w, /variants/41cc427bc1ab8dc9-741.avif 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-annual-report-layout-design.webp" alt="OTF Annual Report Layout Design"
+    <source type="image/avif" srcset="/variants/41cc427bc1ab8dc9-400.avif 400w, /variants/41cc427bc1ab8dc9-648.avif 648w, /variants/41cc427bc1ab8dc9-741.avif 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/otf-annual-report-layout-design.webp" alt="OTF Annual Report Layout Design"
      width="741" height="513"
      
-     srcset="/variants/41cc427bc1ab8dc9-400.webp 400w, /variants/41cc427bc1ab8dc9-704.webp 704w, /img/work/otf-annual-report-layout-design.webp 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/41cc427bc1ab8dc9-400.webp 400w, /variants/41cc427bc1ab8dc9-648.webp 648w, /img/work/otf-annual-report-layout-design.webp 741w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="prioritizing-accessibility">Prioritizing Accessibility</h2>
@@ -2266,10 +2263,10 @@ With this feature, users can optimize their reading experience by collapsing the
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/a25605ea13c30848-400.avif 400w, /variants/a25605ea13c30848-704.avif 704w, /variants/a25605ea13c30848-793.avif 793w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/demoweek-colors.webp" alt="Demo Week color palette"
+    <source type="image/avif" srcset="/variants/a25605ea13c30848-400.avif 400w, /variants/a25605ea13c30848-648.avif 648w, /variants/a25605ea13c30848-793.avif 793w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/demoweek-colors.webp" alt="Demo Week color palette"
      width="793" height="228"
      
-     srcset="/variants/a25605ea13c30848-400.webp 400w, /variants/a25605ea13c30848-704.webp 704w, /img/work/demoweek-colors.webp 793w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/a25605ea13c30848-400.webp 400w, /variants/a25605ea13c30848-648.webp 648w, /img/work/demoweek-colors.webp 793w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <p>Moreover, we recognized that accessibility is crucial for creating an inclusive user experience. To ensure that our stylistic choices were aligned with accessibility best practices, we chose a dark style that provided a high level of contrast and made the colors feel like neon lights across the site.</p>
@@ -2510,10 +2507,10 @@ We hope that this will be the first step in refreshing Briar’s GUI and with mo
      fetchpriority="high">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/d35c3a04c5ad3304-400.avif 400w, /variants/d35c3a04c5ad3304-704.avif 704w, /variants/d35c3a04c5ad3304-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/totem-brand.webp" alt="Totem branding moodboard"
+    <source type="image/avif" srcset="/variants/d35c3a04c5ad3304-400.avif 400w, /variants/d35c3a04c5ad3304-648.avif 648w, /variants/d35c3a04c5ad3304-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/totem-brand.webp" alt="Totem branding moodboard"
      width="750" height="354"
      
-     srcset="/variants/d35c3a04c5ad3304-400.webp 400w, /variants/d35c3a04c5ad3304-704.webp 704w, /img/work/totem-brand.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/d35c3a04c5ad3304-400.webp 400w, /variants/d35c3a04c5ad3304-648.webp 648w, /img/work/totem-brand.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="same-old-turtle-new-shell">Same old turtle, new shell</h2>
@@ -2593,10 +2590,10 @@ style="color: #FFFFFF;"
      fetchpriority="high">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/00364169c6cd44a1-400.avif 400w, /variants/00364169c6cd44a1-704.avif 704w, /variants/00364169c6cd44a1-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/stackspin-cover.webp" alt="Stackspin Logo cover image"
+    <source type="image/avif" srcset="/variants/00364169c6cd44a1-400.avif 400w, /variants/00364169c6cd44a1-648.avif 648w, /variants/00364169c6cd44a1-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/stackspin-cover.webp" alt="Stackspin Logo cover image"
      width="751" height="352"
      
-     srcset="/variants/00364169c6cd44a1-400.webp 400w, /variants/00364169c6cd44a1-704.webp 704w, /img/work/stackspin-cover.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/00364169c6cd44a1-400.webp 400w, /variants/00364169c6cd44a1-648.webp 648w, /img/work/stackspin-cover.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="s-as-stack--s-as-spin">S as Stack / S as Spin,</h2>
@@ -2608,10 +2605,10 @@ style="color: #FFFFFF;"
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/b11476b9e3d31e92-400.avif 400w, /variants/b11476b9e3d31e92-704.avif 704w, /variants/b11476b9e3d31e92-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/stackspin-icon.webp" alt="Stackspin logo composition"
+    <source type="image/avif" srcset="/variants/b11476b9e3d31e92-400.avif 400w, /variants/b11476b9e3d31e92-648.avif 648w, /variants/b11476b9e3d31e92-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/stackspin-icon.webp" alt="Stackspin logo composition"
      width="751" height="509"
      
-     srcset="/variants/b11476b9e3d31e92-400.webp 400w, /variants/b11476b9e3d31e92-704.webp 704w, /img/work/stackspin-icon.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/b11476b9e3d31e92-400.webp 400w, /variants/b11476b9e3d31e92-648.webp 648w, /img/work/stackspin-icon.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="typography-and-colors">Typography and Colors</h2>
@@ -2622,10 +2619,10 @@ style="color: #FFFFFF;"
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/86fe3eb0a1dc56c0-400.avif 400w, /variants/86fe3eb0a1dc56c0-695.avif 695w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/stackspin-typography.webp" alt="Typeface preview (Space Grotesk &amp; Inter)"
+    <source type="image/avif" srcset="/variants/86fe3eb0a1dc56c0-400.avif 400w, /variants/86fe3eb0a1dc56c0-648.avif 648w, /variants/86fe3eb0a1dc56c0-695.avif 695w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/stackspin-typography.webp" alt="Typeface preview (Space Grotesk &amp; Inter)"
      width="695" height="314"
      
-     srcset="/variants/86fe3eb0a1dc56c0-400.webp 400w, /img/work/stackspin-typography.webp 695w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/86fe3eb0a1dc56c0-400.webp 400w, /variants/86fe3eb0a1dc56c0-648.webp 648w, /img/work/stackspin-typography.webp 695w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <p><figure class="with-js"><img src="/img/work/stackspin-colors.svg" alt="Color palette preview (teal)"
@@ -2635,10 +2632,10 @@ style="color: #FFFFFF;"
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/60268c4c69fffae6-400.avif 400w, /variants/60268c4c69fffae6-704.avif 704w, /variants/60268c4c69fffae6-757.avif 757w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/stackspin-colors.webp" alt="Color palette preview (teal)"
+    <source type="image/avif" srcset="/variants/60268c4c69fffae6-400.avif 400w, /variants/60268c4c69fffae6-648.avif 648w, /variants/60268c4c69fffae6-757.avif 757w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/stackspin-colors.webp" alt="Color palette preview (teal)"
      width="757" height="75"
      
-     srcset="/variants/60268c4c69fffae6-400.webp 400w, /variants/60268c4c69fffae6-704.webp 704w, /img/work/stackspin-colors.webp 757w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/60268c4c69fffae6-400.webp 400w, /variants/60268c4c69fffae6-648.webp 648w, /img/work/stackspin-colors.webp 757w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="brand-book">Brand Book</h2>
@@ -2672,10 +2669,10 @@ style="color: #FFFFFF;"
      fetchpriority="high">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/84f31c5db374869a-400.avif 400w, /variants/84f31c5db374869a-704.avif 704w, /variants/84f31c5db374869a-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/calyxos-flower.webp" alt="CalyxOS illustration preview"
+    <source type="image/avif" srcset="/variants/84f31c5db374869a-400.avif 400w, /variants/84f31c5db374869a-648.avif 648w, /variants/84f31c5db374869a-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/calyxos-flower.webp" alt="CalyxOS illustration preview"
      width="751" height="623"
      
-     srcset="/variants/84f31c5db374869a-400.webp 400w, /variants/84f31c5db374869a-704.webp 704w, /img/work/calyxos-flower.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/84f31c5db374869a-400.webp 400w, /variants/84f31c5db374869a-648.webp 648w, /img/work/calyxos-flower.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="illustrations">Illustrations</h2>
@@ -2687,20 +2684,20 @@ style="color: #FFFFFF;"
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/4a84e31ba9e5c60c-400.avif 400w, /variants/4a84e31ba9e5c60c-704.avif 704w, /variants/4a84e31ba9e5c60c-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/calyxos-illustrations.webp" alt="CalyxOS overview of 5 illustrations on dark mode"
+    <source type="image/avif" srcset="/variants/4a84e31ba9e5c60c-400.avif 400w, /variants/4a84e31ba9e5c60c-648.avif 648w, /variants/4a84e31ba9e5c60c-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/calyxos-illustrations.webp" alt="CalyxOS overview of 5 illustrations on dark mode"
      width="751" height="509"
      
-     srcset="/variants/4a84e31ba9e5c60c-400.webp 400w, /variants/4a84e31ba9e5c60c-704.webp 704w, /img/work/calyxos-illustrations.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/4a84e31ba9e5c60c-400.webp 400w, /variants/4a84e31ba9e5c60c-648.webp 648w, /img/work/calyxos-illustrations.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="wallpapers">Wallpapers</h2>
 <p>During our visual explorations for the default wallpapers which ship with CalyxOS, we decided that as opinionated as CalyxOS can be, as unopionated its default wallpapers should be. In this way we encourage users to customize their phone further. Using an extended set of colors based on CalyxOS we created a set of flexible and abstract wallpapers based on the Calyx thunder icon.</p>
 <p>Due to the low contrast among the wallpaper colours, they offer splendid contrast levels with icons and text on the screen, while preserving the Calyx visual style.</p>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/71302ab5fd05bf87-400.avif 400w, /variants/71302ab5fd05bf87-704.avif 704w, /variants/71302ab5fd05bf87-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/calyxos-wallpapers.webp" alt="Mockups of phones with CalyxOS wallpapers"
+    <source type="image/avif" srcset="/variants/71302ab5fd05bf87-400.avif 400w, /variants/71302ab5fd05bf87-648.avif 648w, /variants/71302ab5fd05bf87-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/calyxos-wallpapers.webp" alt="Mockups of phones with CalyxOS wallpapers"
      width="751" height="331"
      
-     srcset="/variants/71302ab5fd05bf87-400.webp 400w, /variants/71302ab5fd05bf87-704.webp 704w, /img/work/calyxos-wallpapers.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/71302ab5fd05bf87-400.webp 400w, /variants/71302ab5fd05bf87-648.webp 648w, /img/work/calyxos-wallpapers.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <h2 id="accessibility-audit">Accessibility Audit</h2>
@@ -2708,10 +2705,10 @@ style="color: #FFFFFF;"
 <p>As part of our accessibility audit we reviewed various apps shipped by default in CalyxOS, including Datura Firewall, OpenKeychain as well as CalyxVPN. During our audit we tested accessibility via wireless keyboards and screenreader (Talkback on Android).</p>
 <p>Common accessibility errors discovered were missing alt= tags as well as inconsistent focus orders. We summarized our findings in a FigJam whiteboard project which we relayed to the CalyxOS lead developer.</p>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/c3a65351e8ebb482-400.avif 400w, /variants/c3a65351e8ebb482-704.avif 704w, /variants/c3a65351e8ebb482-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/calyxos-audit.webp" alt="CalyxOS Datura Firewall and OpenKeychain screenshots"
+    <source type="image/avif" srcset="/variants/c3a65351e8ebb482-400.avif 400w, /variants/c3a65351e8ebb482-648.avif 648w, /variants/c3a65351e8ebb482-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/calyxos-audit.webp" alt="CalyxOS Datura Firewall and OpenKeychain screenshots"
      width="751" height="672"
      
-     srcset="/variants/c3a65351e8ebb482-400.webp 400w, /variants/c3a65351e8ebb482-704.webp 704w, /img/work/calyxos-audit.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/c3a65351e8ebb482-400.webp 400w, /variants/c3a65351e8ebb482-648.webp 648w, /img/work/calyxos-audit.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <p>Many of the buttons were labeled as &ldquo;unleveled button&rdquo;. For screenreader users this creates an enormous accessibility issue which can be easily mitigated by adding a concise description to the interactive element.</p>
@@ -2730,10 +2727,10 @@ style="color: #FFFFFF;"
 <hr>
 <p>The visual identity design for ADAPT consisted in creating a modern and vivid look for the program and it’s community. We created the entire brand design, implementing the style in each deliverable, providing a guideline manual to ensure that the identity of ADAPT is displayed correctly in their future activity.</p>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/c6d8880f3612fd28-400.avif 400w, /variants/c6d8880f3612fd28-704.avif 704w, /variants/c6d8880f3612fd28-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/adapt-brand.webp" alt="Adapt branding moodboard"
+    <source type="image/avif" srcset="/variants/c6d8880f3612fd28-400.avif 400w, /variants/c6d8880f3612fd28-648.avif 648w, /variants/c6d8880f3612fd28-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/adapt-brand.webp" alt="Adapt branding moodboard"
      width="751" height="832"
      
-     srcset="/variants/c6d8880f3612fd28-400.webp 400w, /variants/c6d8880f3612fd28-704.webp 704w, /img/work/adapt-brand.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/c6d8880f3612fd28-400.webp 400w, /variants/c6d8880f3612fd28-648.webp 648w, /img/work/adapt-brand.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      fetchpriority="high"></picture>
 </figure>
 <h2 id="adapting-the-logo">“Adapting” the logo</h2>
@@ -2741,30 +2738,30 @@ style="color: #FFFFFF;"
 <p>The logo aims to be minimal, monochrome, and flexible.</p>
 <p>The glyph is made of rectangular shapes, which metaphorically are willing to adapt depending on the circumstances, filling the empty spaces.</p>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/b93f30b7f554163c-400.avif 400w, /variants/b93f30b7f554163c-704.avif 704w, /variants/b93f30b7f554163c-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/adapt-logo.webp" alt="Adapt logo composition"
+    <source type="image/avif" srcset="/variants/b93f30b7f554163c-400.avif 400w, /variants/b93f30b7f554163c-648.avif 648w, /variants/b93f30b7f554163c-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/adapt-logo.webp" alt="Adapt logo composition"
      width="750" height="349"
      
-     srcset="/variants/b93f30b7f554163c-400.webp 400w, /variants/b93f30b7f554163c-704.webp 704w, /img/work/adapt-logo.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/b93f30b7f554163c-400.webp 400w, /variants/b93f30b7f554163c-648.webp 648w, /img/work/adapt-logo.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <h2 id="generative-art">Generative art</h2>
 <p>The abstract supportive graphics of ADAPT&rsquo;s visual identity are created using Tinkersynth, an experimental art project that lets users create generative art.</p>
 <p>With the right color palette, each graphic visualizes one tagline ADAPT wants to express. Graphics with organic curves add life and vibration and the more geometrical ones give the right amount of sharpness to the messages.</p>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/7f1c9b8785c70e08-400.avif 400w, /variants/7f1c9b8785c70e08-704.avif 704w, /variants/7f1c9b8785c70e08-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/adapt-art.webp" alt="Generative art mockup"
+    <source type="image/avif" srcset="/variants/7f1c9b8785c70e08-400.avif 400w, /variants/7f1c9b8785c70e08-648.avif 648w, /variants/7f1c9b8785c70e08-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/adapt-art.webp" alt="Generative art mockup"
      width="750" height="588"
      
-     srcset="/variants/7f1c9b8785c70e08-400.webp 400w, /variants/7f1c9b8785c70e08-704.webp 704w, /img/work/adapt-art.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/7f1c9b8785c70e08-400.webp 400w, /variants/7f1c9b8785c70e08-648.webp 648w, /img/work/adapt-art.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <h2 id="too-many-colors">Too many colors?</h2>
 <p>While experimenting with the colors and providing different options, we decided to offer a variety of color combinations and move away from a single color palette representing the brand.</p>
 <p>Playing with the contrast and the tones, we provided two palettes for the dark mode and two for the light mode. The fifth one is a mixed palette to be used only on white background as the primary color palette for Internews’ ADAPT.</p>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/7c0c4e213d3dcc33-400.avif 400w, /variants/7c0c4e213d3dcc33-704.avif 704w, /variants/7c0c4e213d3dcc33-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/adapt-typography.webp" alt="Typography and color combination preview"
+    <source type="image/avif" srcset="/variants/7c0c4e213d3dcc33-400.avif 400w, /variants/7c0c4e213d3dcc33-648.avif 648w, /variants/7c0c4e213d3dcc33-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/adapt-typography.webp" alt="Typography and color combination preview"
      width="751" height="1238"
      
-     srcset="/variants/7c0c4e213d3dcc33-400.webp 400w, /variants/7c0c4e213d3dcc33-704.webp 704w, /img/work/adapt-typography.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/7c0c4e213d3dcc33-400.webp 400w, /variants/7c0c4e213d3dcc33-648.webp 648w, /img/work/adapt-typography.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <h2 id="brand-book">Brand Book</h2>
@@ -2806,10 +2803,10 @@ style="color: #FFFFFF;"
      fetchpriority="high">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/00520e85458e4402-400.avif 400w, /variants/00520e85458e4402-704.avif 704w, /variants/00520e85458e4402-752.avif 752w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/optima-brand.webp" alt="Optima brand preview"
+    <source type="image/avif" srcset="/variants/00520e85458e4402-400.avif 400w, /variants/00520e85458e4402-648.avif 648w, /variants/00520e85458e4402-752.avif 752w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/optima-brand.webp" alt="Optima brand preview"
      width="752" height="757"
      
-     srcset="/variants/00520e85458e4402-400.webp 400w, /variants/00520e85458e4402-704.webp 704w, /img/work/optima-brand.webp 752w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/00520e85458e4402-400.webp 400w, /variants/00520e85458e4402-648.webp 648w, /img/work/optima-brand.webp 752w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="about-the-logo">About the Logo</h2>
@@ -2821,10 +2818,10 @@ style="color: #FFFFFF;"
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/cc52bdf741533a0e-400.avif 400w, /variants/cc52bdf741533a0e-704.avif 704w, /variants/cc52bdf741533a0e-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/optima-text.webp" alt="Optima logo composition"
+    <source type="image/avif" srcset="/variants/cc52bdf741533a0e-400.avif 400w, /variants/cc52bdf741533a0e-648.avif 648w, /variants/cc52bdf741533a0e-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/optima-text.webp" alt="Optima logo composition"
      width="750" height="383"
      
-     srcset="/variants/cc52bdf741533a0e-400.webp 400w, /variants/cc52bdf741533a0e-704.webp 704w, /img/work/optima-text.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/cc52bdf741533a0e-400.webp 400w, /variants/cc52bdf741533a0e-648.webp 648w, /img/work/optima-text.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="visual-style">Visual Style</h2>
@@ -2838,10 +2835,10 @@ style="color: #FFFFFF;"
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/5959cc01fe926631-400.avif 400w, /variants/5959cc01fe926631-704.avif 704w, /variants/5959cc01fe926631-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/optima-icons.webp" alt="Optima brand elements preview"
+    <source type="image/avif" srcset="/variants/5959cc01fe926631-400.avif 400w, /variants/5959cc01fe926631-648.avif 648w, /variants/5959cc01fe926631-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/optima-icons.webp" alt="Optima brand elements preview"
      width="751" height="87"
      
-     srcset="/variants/5959cc01fe926631-400.webp 400w, /variants/5959cc01fe926631-704.webp 704w, /img/work/optima-icons.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/5959cc01fe926631-400.webp 400w, /variants/5959cc01fe926631-648.webp 648w, /img/work/optima-icons.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="independent-slogan">Independent Slogan</h2>
@@ -2855,10 +2852,10 @@ style="color: #FFFFFF;"
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/baff9d388e33d5b3-400.avif 400w, /variants/baff9d388e33d5b3-704.avif 704w, /variants/baff9d388e33d5b3-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/optima-slogan.webp" alt="Optima brand elements &lsquo;Defending the Internet with Data&rsquo;"
+    <source type="image/avif" srcset="/variants/baff9d388e33d5b3-400.avif 400w, /variants/baff9d388e33d5b3-648.avif 648w, /variants/baff9d388e33d5b3-751.avif 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/optima-slogan.webp" alt="Optima brand elements &lsquo;Defending the Internet with Data&rsquo;"
      width="751" height="201"
      
-     srcset="/variants/baff9d388e33d5b3-400.webp 400w, /variants/baff9d388e33d5b3-704.webp 704w, /img/work/optima-slogan.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/baff9d388e33d5b3-400.webp 400w, /variants/baff9d388e33d5b3-648.webp 648w, /img/work/optima-slogan.webp 751w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="brand-book">Brand Book</h2>
@@ -2875,10 +2872,10 @@ style="color: #FFFFFF;"
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/b619e2620278cea0-400.avif 400w, /variants/b619e2620278cea0-704.avif 704w, /variants/b619e2620278cea0-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/optima-typography.webp" alt="Optima Typeface and color palette preview"
+    <source type="image/avif" srcset="/variants/b619e2620278cea0-400.avif 400w, /variants/b619e2620278cea0-648.avif 648w, /variants/b619e2620278cea0-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/optima-typography.webp" alt="Optima Typeface and color palette preview"
      width="750" height="763"
      
-     srcset="/variants/b619e2620278cea0-400.webp 400w, /variants/b619e2620278cea0-704.webp 704w, /img/work/optima-typography.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/b619e2620278cea0-400.webp 400w, /variants/b619e2620278cea0-648.webp 648w, /img/work/optima-typography.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="needs-assessment-report">Needs Assessment Report</h2>
@@ -2914,10 +2911,10 @@ style="color: #FFFFFF;"
      fetchpriority="high">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/b19e86e4ce65d1c1-400.avif 400w, /variants/b19e86e4ce65d1c1-704.avif 704w, /variants/b19e86e4ce65d1c1-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/oxidize-brand.webp" alt="Oxidize logo composition"
+    <source type="image/avif" srcset="/variants/b19e86e4ce65d1c1-400.avif 400w, /variants/b19e86e4ce65d1c1-648.avif 648w, /variants/b19e86e4ce65d1c1-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/oxidize-brand.webp" alt="Oxidize logo composition"
      width="750" height="491"
      
-     srcset="/variants/b19e86e4ce65d1c1-400.webp 400w, /variants/b19e86e4ce65d1c1-704.webp 704w, /img/work/oxidize-brand.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/b19e86e4ce65d1c1-400.webp 400w, /variants/b19e86e4ce65d1c1-648.webp 648w, /img/work/oxidize-brand.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="words-to-graphics">Words to graphics</h2>
@@ -2939,10 +2936,10 @@ style="color: #FFFFFF;"
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/7b63e8150e70bc46-400.avif 400w, /variants/7b63e8150e70bc46-704.avif 704w, /variants/7b63e8150e70bc46-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/oxidize-pattern.webp" alt="Oxidize branding overview"
+    <source type="image/avif" srcset="/variants/7b63e8150e70bc46-400.avif 400w, /variants/7b63e8150e70bc46-648.avif 648w, /variants/7b63e8150e70bc46-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/oxidize-pattern.webp" alt="Oxidize branding overview"
      width="750" height="195"
      
-     srcset="/variants/7b63e8150e70bc46-400.webp 400w, /variants/7b63e8150e70bc46-704.webp 704w, /img/work/oxidize-pattern.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/7b63e8150e70bc46-400.webp 400w, /variants/7b63e8150e70bc46-648.webp 648w, /img/work/oxidize-pattern.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="wordmark-in-binary">Wordmark in binary</h2>
@@ -2954,19 +2951,19 @@ style="color: #FFFFFF;"
      loading="lazy">
 </figure>
 <figure class="no-js"><picture>
-    <source type="image/avif" srcset="/variants/15cdd86cb287c086-400.avif 400w, /variants/15cdd86cb287c086-704.avif 704w, /variants/15cdd86cb287c086-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/oxidize-watermark.webp" alt="Oxidize logo wordmark preview"
+    <source type="image/avif" srcset="/variants/15cdd86cb287c086-400.avif 400w, /variants/15cdd86cb287c086-648.avif 648w, /variants/15cdd86cb287c086-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/oxidize-watermark.webp" alt="Oxidize logo wordmark preview"
      width="750" height="101"
      
-     srcset="/variants/15cdd86cb287c086-400.webp 400w, /variants/15cdd86cb287c086-704.webp 704w, /img/work/oxidize-watermark.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/15cdd86cb287c086-400.webp 400w, /variants/15cdd86cb287c086-648.webp 648w, /img/work/oxidize-watermark.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure></p>
 <h2 id="consistency">Consistency</h2>
 <p>After setting the visual identity, everything else was done step-by-step. With variations of the logo shapes and the primary colors of the brand, the print deliverables were designed, including T-shirts, Badges, Posters, Stickers, etc.</p>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/ed1d540ed9dcdfc6-400.avif 400w, /variants/ed1d540ed9dcdfc6-704.avif 704w, /variants/ed1d540ed9dcdfc6-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/oxidize-swag.webp" alt="Oxidize print mockups (Tshirt, badge, poster)"
+    <source type="image/avif" srcset="/variants/ed1d540ed9dcdfc6-400.avif 400w, /variants/ed1d540ed9dcdfc6-648.avif 648w, /variants/ed1d540ed9dcdfc6-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/oxidize-swag.webp" alt="Oxidize print mockups (Tshirt, badge, poster)"
      width="750" height="1292"
      
-     srcset="/variants/ed1d540ed9dcdfc6-400.webp 400w, /variants/ed1d540ed9dcdfc6-704.webp 704w, /img/work/oxidize-swag.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/ed1d540ed9dcdfc6-400.webp 400w, /variants/ed1d540ed9dcdfc6-648.webp 648w, /img/work/oxidize-swag.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <h2 id="how-we-helped">How we helped</h2>
@@ -2997,10 +2994,10 @@ The survey included 12 questions, a mix of open and closed questions. We shared 
 <p>After completing the research phase, we started shaping the design. We decided to take an iterative approach. First, we did tentative design mockups and then tested them with participants’ matching profiles with users extracted from persona development.</p>
 <h3 id="original">Original</h3>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/141529a9e67a7647-223.avif 223w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/httpse-old.webp" alt="HTTPSE Old Interface"
+    <source type="image/avif" srcset="/variants/141529a9e67a7647-192.avif 192w, /variants/141529a9e67a7647-223.avif 223w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/httpse-old.webp" alt="HTTPSE Old Interface"
      width="223" height="419"
      
-     srcset="/img/blog/httpse-old.webp 223w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/141529a9e67a7647-192.webp 192w, /img/blog/httpse-old.webp 223w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      fetchpriority="high"></picture>
 </figure>
 <h3 id="iteration">Iteration</h3>
@@ -3013,10 +3010,10 @@ The survey included 12 questions, a mix of open and closed questions. We shared 
 </figure>
 <h3 id="iteration-2--3">Iteration 2 &amp; 3</h3>
 <p><figure><picture>
-    <source type="image/avif" srcset="/variants/c9b6e6a8d87c0720-319.avif 319w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/httpse-iteration2.webp" alt="HTTPSE New Interface"
+    <source type="image/avif" srcset="/variants/c9b6e6a8d87c0720-192.avif 192w, /variants/c9b6e6a8d87c0720-319.avif 319w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/httpse-iteration2.webp" alt="HTTPSE New Interface"
      width="319" height="346"
      
-     srcset="/img/blog/httpse-iteration2.webp 319w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/c9b6e6a8d87c0720-192.webp 192w, /img/blog/httpse-iteration2.webp 319w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <figure><picture>
@@ -3216,10 +3213,10 @@ We had a chance to get to know all fellows and their projects better, which help
 <h2 id="improving-user-flows">Improving user flows</h2>
 <p>We have worked on improving the user experience for many features of Thunderbird, starting with the preferences view redesign and continuing with an overall assessment of the security features, the most critical of them being OpenPGP encryption. Throughout the way, we utilized various user research methods to make sure we bring the users&rsquo; voice to inform our designs and shared our findings with the broader community.</p>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/cb9933a084638199-400.avif 400w, /variants/cb9933a084638199-704.avif 704w, /variants/cb9933a084638199-774.avif 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-mockup.webp" alt="Privacy &amp; Security tab view in Thunderbird Settings"
+    <source type="image/avif" srcset="/variants/cb9933a084638199-400.avif 400w, /variants/cb9933a084638199-648.avif 648w, /variants/cb9933a084638199-774.avif 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-mockup.webp" alt="Privacy &amp; Security tab view in Thunderbird Settings"
      width="774" height="566"
      
-     srcset="/variants/cb9933a084638199-400.webp 400w, /variants/cb9933a084638199-704.webp 704w, /img/work/thunderbird-mockup.webp 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/cb9933a084638199-400.webp 400w, /variants/cb9933a084638199-648.webp 648w, /img/work/thunderbird-mockup.webp 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <h2 id="rethinking-encryption">Rethinking encryption</h2>
@@ -3232,10 +3229,10 @@ Account Settings/End-To-End Encryption, covering the entire user journey:</p>
 <li>Security/encryption for email</li>
 </ul>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/c3092d1f585e6740-400.avif 400w, /variants/c3092d1f585e6740-704.avif 704w, /variants/c3092d1f585e6740-774.avif 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-encryption.webp" alt="Redesigned OpenPGP setup wizard in Thunderbird"
+    <source type="image/avif" srcset="/variants/c3092d1f585e6740-400.avif 400w, /variants/c3092d1f585e6740-648.avif 648w, /variants/c3092d1f585e6740-774.avif 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-encryption.webp" alt="Redesigned OpenPGP setup wizard in Thunderbird"
      width="774" height="764"
      
-     srcset="/variants/c3092d1f585e6740-400.webp 400w, /variants/c3092d1f585e6740-704.webp 704w, /img/work/thunderbird-encryption.webp 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/c3092d1f585e6740-400.webp 400w, /variants/c3092d1f585e6740-648.webp 648w, /img/work/thunderbird-encryption.webp 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <h2 id="how-we-helped">How we helped</h2>
@@ -3243,10 +3240,10 @@ Account Settings/End-To-End Encryption, covering the entire user journey:</p>
 <p>We then offered insights and recommendations for quick improvements.
 In addition, during this research phase, we discovered that encryption was challenging to understand for novice users. That led us to continue our research with this particular segment in mind, to find optimal solutions for simplifying the encryption process. To help with this, we designed an onboarding system that guides new users to enable and use encryption in their daily workflow.</p>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/4d4c6afc2babf6d2-400.avif 400w, /variants/4d4c6afc2babf6d2-704.avif 704w, /variants/4d4c6afc2babf6d2-775.avif 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-help.webp" alt="Set Up Encryption wizard Thunderbird"
+    <source type="image/avif" srcset="/variants/4d4c6afc2babf6d2-400.avif 400w, /variants/4d4c6afc2babf6d2-648.avif 648w, /variants/4d4c6afc2babf6d2-775.avif 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-help.webp" alt="Set Up Encryption wizard Thunderbird"
      width="775" height="535"
      
-     srcset="/variants/4d4c6afc2babf6d2-400.webp 400w, /variants/4d4c6afc2babf6d2-704.webp 704w, /img/work/thunderbird-help.webp 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/4d4c6afc2babf6d2-400.webp 400w, /variants/4d4c6afc2babf6d2-648.webp 648w, /img/work/thunderbird-help.webp 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 <h2 id="encryption-onboarding">Encryption Onboarding</h2>
@@ -3255,10 +3252,10 @@ We identified common themes and patterns missing from the proposed designs and g
 <p>We talked directly to novice Thunderbird users and non-users to validate our design proposals. The main focus relies on non-users of different backgrounds(students, IT professionals, &ldquo;Non-technical&rdquo; users) and new enterprise users.</p>
 <p>These were semi-structured interviews in combination with formal usability testing to find out how the onboarding fits the overall Thunderbird experience and uncover usability flaws of our previously suggested prototypes.</p>
 <figure><picture>
-    <source type="image/avif" srcset="/variants/e1374caa2c4b3948-400.avif 400w, /variants/e1374caa2c4b3948-704.avif 704w, /variants/e1374caa2c4b3948-775.avif 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-onboarding.webp" alt="Import an Existing key view in Thunderbird"
+    <source type="image/avif" srcset="/variants/e1374caa2c4b3948-400.avif 400w, /variants/e1374caa2c4b3948-648.avif 648w, /variants/e1374caa2c4b3948-775.avif 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-onboarding.webp" alt="Import an Existing key view in Thunderbird"
      width="775" height="578"
      
-     srcset="/variants/e1374caa2c4b3948-400.webp 400w, /variants/e1374caa2c4b3948-704.webp 704w, /img/work/thunderbird-onboarding.webp 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/e1374caa2c4b3948-400.webp 400w, /variants/e1374caa2c4b3948-648.webp 648w, /img/work/thunderbird-onboarding.webp 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </figure>
 ]]></content:encoded></item><item><title>SecureDrop Style Guide</title><link>https://old.ura.design/en/blog/securedrop-styleguide/</link><pubDate>Tue, 25 Dec 2018 12:00:00 +0200</pubDate><guid>https://old.ura.design/en/blog/securedrop-styleguide/</guid><description>&lt;p&gt;Our next project, in the series of funding from OpenTechFund, is SecureDrop. SecureDrop is an open source whistleblower submission system that media organizations can install to securely accept documents from anonymous sources.&lt;/p&gt;
@@ -3312,10 +3309,10 @@ target="_blank" rel="noopener noreferrer"
     
 >Patreon</a> to help fund the time we help Open Source projects. It was very little but the thought that people would support us kept us fueled. During that time we were also approached by I2P for helping them with updating their website and some branding. We resided to simplify the logo to something which would offer more flexibility and be already an improvement of the former logo. Some months later we also helped with a logo for the I2P Summer Dev Initative.</p>
 <p><picture>
-    <source type="image/avif" srcset="/variants/9fc85242a505b37f-400.avif 400w, /variants/9fc85242a505b37f-704.avif 704w, /variants/9fc85242a505b37f-770.avif 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/9fc85242a505b37f-770.webp" alt="I2P New Logo"
+    <source type="image/avif" srcset="/variants/9fc85242a505b37f-400.avif 400w, /variants/9fc85242a505b37f-648.avif 648w, /variants/9fc85242a505b37f-770.avif 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/9fc85242a505b37f-770.webp" alt="I2P New Logo"
      width="770" height="350"
      
-     srcset="/variants/9fc85242a505b37f-400.webp 400w, /variants/9fc85242a505b37f-704.webp 704w, /variants/9fc85242a505b37f-770.webp 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/9fc85242a505b37f-400.webp 400w, /variants/9fc85242a505b37f-648.webp 648w, /variants/9fc85242a505b37f-770.webp 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      fetchpriority="high"></picture>
 </p>
 <p>During this process we were brought closer with the <a href="https://geti2p.net"
@@ -3717,10 +3714,10 @@ target="_blank" rel="noopener noreferrer"
     
 >You can read the final Thunderbid Usability Study here</a>.</p>
 <p><picture>
-    <source type="image/avif" srcset="/variants/e1374caa2c4b3948-400.avif 400w, /variants/e1374caa2c4b3948-704.avif 704w, /variants/e1374caa2c4b3948-775.avif 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-onboarding.webp" alt="Thunderbird onboarding"
+    <source type="image/avif" srcset="/variants/e1374caa2c4b3948-400.avif 400w, /variants/e1374caa2c4b3948-648.avif 648w, /variants/e1374caa2c4b3948-775.avif 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-onboarding.webp" alt="Thunderbird onboarding"
      width="775" height="578"
      
-     srcset="/variants/e1374caa2c4b3948-400.webp 400w, /variants/e1374caa2c4b3948-704.webp 704w, /img/work/thunderbird-onboarding.webp 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/e1374caa2c4b3948-400.webp 400w, /variants/e1374caa2c4b3948-648.webp 648w, /img/work/thunderbird-onboarding.webp 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </p>
 <h2 id="style-guide">Style Guide</h2>
@@ -3739,10 +3736,10 @@ target="_blank" rel="noopener noreferrer"
     
 >Identihub page</a> where you can easily access the Thunderbird assets.</p>
 <p><picture>
-    <source type="image/avif" srcset="/variants/cb9933a084638199-400.avif 400w, /variants/cb9933a084638199-704.avif 704w, /variants/cb9933a084638199-774.avif 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-mockup.webp" alt="Thunderbird interface mockup"
+    <source type="image/avif" srcset="/variants/cb9933a084638199-400.avif 400w, /variants/cb9933a084638199-648.avif 648w, /variants/cb9933a084638199-774.avif 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-mockup.webp" alt="Thunderbird interface mockup"
      width="774" height="566"
      
-     srcset="/variants/cb9933a084638199-400.webp 400w, /variants/cb9933a084638199-704.webp 704w, /img/work/thunderbird-mockup.webp 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     srcset="/variants/cb9933a084638199-400.webp 400w, /variants/cb9933a084638199-648.webp 648w, /img/work/thunderbird-mockup.webp 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
      loading="lazy"></picture>
 </p>
 <h2 id="more-to-come">More to come</h2>
