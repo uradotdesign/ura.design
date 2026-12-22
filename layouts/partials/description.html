@@ -1,0 +1,18 @@
+{{ $text := .Params.subtitle }}
+{{ if .IsHome }}
+  {{ $text = i18n "homeSubtitle" }}
+{{ else if eq .Kind "term" }}
+  {{ $text = printf "%s %s." (i18n "topicIntro") (partial "category.html" .) }}
+{{ else if eq .Kind "taxonomy" }}
+  {{ $text = i18n "topicsDescription" }}
+{{ else if eq .Kind "404" }}
+  {{ $text = i18n "404DescriptionNoJS" }}
+{{ else if eq .Section "blog" }}
+  {{ if .IsPage }}{{ $text = .Summary }}{{ else }}{{ $text = i18n "blogIntro" }}{{ end }}
+{{ else if eq .Section "work" }}
+  {{ $text = .Summary }}
+{{ else if .IsPage }}
+  {{ $key := index (dict "contact" "contactTeam" "about" "aboutSubtitle" "probono" "otfSubtitle" "research" "researchSubtitle" "404" "404DescriptionNoJS" "menu" "menuIntro" "imprint" "imprintIntro") .File.ContentBaseName }}
+  {{ with $key }}{{ $text = i18n . }}{{ end }}
+{{ end }}
+{{ return (or .Description $text (i18n "homeSubtitle") | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate 160) }}

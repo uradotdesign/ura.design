@@ -1,0 +1,9 @@
+{{ with hugo.Data.company }}
+<address>
+  {{ .name }}<br>
+  {{ if not $.invoice }}c/o {{ .careOf }}<br>{{ end }}
+  {{ .street }}<br>
+  {{ .city }}<br>
+  {{ if eq site.Language.Lang "de" }}Deutschland{{ else }}Germany{{ end }}
+</address>
+{{ end }}

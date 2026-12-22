@@ -11,7 +11,7 @@
                     <p class="mb-4 svg-bg">{{ partial "fontawesome.html" . }}</p>
                     {{ end }}
 
-                    <p class="client-title">{{ .Page.Params.title }}</p>
+                    <p class="client-title">{{ .Title }}</p>
                     <p class="mb-0 color-gray-600">{{ .Content | markdownify }}<p>
                 </div>
                 {{ end }}
@@ -24,13 +24,13 @@
             <div class="row py-3 px-2 px-xl-5 mx-xl-5">
                 <div class="col-lg-9 col-12">
 
-                    <h1 class="color-blue-800 fw-normal">{{ i18n "otfHelpTitle" }}</h1>
+                    <h2 class="h1 color-blue-800 fw-normal">{{ i18n "otfHelpTitle" }}</h2>
                     <p class="mb-5 color-gray-600">{{ i18n "otfHelpDescription" }}</p>
 
                     {{ range (where .Site.RegularPages "Type" "otfhelp") }}
                     <div class="row otfhelp justify-content-start py-4">
                         <div class="col-xxl-5 col-xl-5 col-lg-5 col-12 mb-3 mb-lg-0">
-                            <h3 class="mb-0">{{ .Page.Params.title }}</h3>
+                            <h3 class="mb-0">{{ .Title }}</h3>
                         </div>
 
                         <div class="col-xxl-7 col-xl-7 col-lg-7 col-12">
@@ -47,7 +47,7 @@
         <div class="container">
             <div class="row px-2 px-xl-5 mx-xl-5">
                 <div class="col-lg-9 col-12">
-                    <h1 class="color-blue-800 fw-normal">{{ i18n "otfPastProjects" }}</h1>
+                    <h2 class="h1 color-blue-800 fw-normal">{{ i18n "otfPastProjects" }}</h2>
                     <p class="mb-5 color-gray-600">{{ i18n "otfPastProjectsDescription" }}</p>
                 </div>
             </div>
@@ -55,15 +55,14 @@
                 {{ range first 3 (where (where .Site.RegularPages "Type" "work") "Params.lab" "=" true) }}
                 <div class="col-xl-4 col-lg-12 col-12 pb-xl-0 pb-4 d-flex flex-column work">
                     <a class="zoom-wrapper" href="{{ .Permalink }}" aria-label="{{ .Title }} case study">
-                        <img class="img-fluid w-100 with-js" src="{{ .Site.BaseURL }}/img/work/{{- with .Params.images }}{{ index . 1 }}{{ end -}}.svg" alt="">
-                        <img class="img-fluid w-100 no-js" src="{{ .Site.BaseURL }}/img/work/{{- with .Params.images }}{{ index . 1 }}{{ end -}}.webp" alt="">
+                        <img class="img-fluid w-100" src="{{ index .Params.images 0 | relURL }}" width="640" height="360" loading="lazy" alt="">
                     </a>
                     <a class="title mt-3 mb-0" href="{{ .Permalink }}">{{ .Title }}</a>
                     <p class="mb-0">
                         {{ range $i, $e := .Params.categories -}}
                             {{- if $i -}}, {{ end -}}
                             {{ $value := substr (replace $e " " "") 0 }}
-                            <a class="category" href="{{ "/categories/" | absLangURL }}{{ . | urlize }}" aria-label="{{ i18n "workTagged" }} {{ i18n . }}">{{ i18n $value }}</a>
+                            <a class="category" href="{{ "/categories/" | absLangURL }}{{ . | urlize }}">{{ i18n $value }}</a>
                         {{- end -}}
                     </p>
                 </div>
@@ -77,7 +76,7 @@
             <div class="row px-2 px-xl-5 mx-xl-5">
                 <div class="col-lg-9 col-12 pt-2 pb-5">
 
-                    <h1 class="color-blue-800 fw-normal mt-5">{{ i18n "otfSupportedBy" }}</h1>
+                    <h2 class="h1 color-blue-800 fw-normal mt-5">{{ i18n "otfSupportedBy" }}</h2>
                     <p class="mb-5 color-gray-600">{{ i18n "otfSupportedByDescription" }}</p>
 
                     {{ range (where .Site.RegularPages "Type" "labs") }}
@@ -94,7 +93,7 @@
                     </div>
                     {{ end }}
 
-                    <h1 class="color-blue-800 fw-normal pt-5 my-3">{{ i18n "otfRequestSupport" }}</h1>
+                    <h2 class="h1 color-blue-800 fw-normal pt-5 my-3">{{ i18n "otfRequestSupport" }}</h2>
                     <p class="mb-4 color-gray-600">{{ i18n "otfRequestSupportDescription" }}</p>
                     <a class="link-arrow" href="mailto:hello@ura.design">hello@ura.design{{ partial "fontawesome.html" "solid/arrow-right" }}</a>
                 </div>

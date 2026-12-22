@@ -15,14 +15,14 @@ During early January (7-11) Elio and Anxhelo from our team participated as mento
 This was the first time Underexposed took place in the form of a residency. Fellows from around the world spent one week with designers and developers focused to work on their projects, and help others with theirs. Together, the cohort used the residency as a place to ask questions, work on prototypes and circulate feedback quickly. Over the course of the week we had sessions about user research, design systems, prototyping, and wireframing Fellows also had  an opportunity to share their work with the public, specifically at the final presentations at the Mozilla Berlin offices
 
 
-### Monday (7 January)
+## Monday (7 January)
 
 The first day started with an introduction by Simply Secure over at the [WikiBär](https://www.openstreetmap.org/node/4842883021). [Georgia Bullen](https://twitter.com/georgiamoon), the Simply Secure Executive Director, quickly introduced the gist of the week.
 We had a chance to get to know all fellows and their projects better, which helped us have a better grasp of their needs and motivations.
 
 ![Sticky notes schedule photo](/img/blog/underexposed-schedule.webp)
 
-### Tuesday (8 January)
+## Tuesday (8 January)
 
 Our first session covered the basics of [Prototyping](https://en.wikipedia.org/wiki/Prototype). Participants began with pen and paper prototyping, something we are great fans of doing when having the privilege to be in the same room with people. Afterall, this approach has a lower entry level barrier than any design software, allowing everyone to move quickly and scrap ideas before investing a significant amount of time.
 
@@ -32,13 +32,13 @@ Unfortunately, this process is often bypassed by users as it's (according to the
 
 We helped the projects there by creating prototypes on paper, discussing UX problems and possible solutions for them, then digitally creating mockups using [Figma](https://www.figma.com), a proprietary design collaboration tool.
 
-### Wednesday (9 January)
+## Wednesday (9 January)
 
 Wednesday was one of the busiest days of the event. We got up early, ate breakfast and joined the others at the venue. We separated into two groups, one upstairs and one downstairs and worked on our personal projects or with others.
 
 [Cade](https://shiba.computer/), a designer from Germany, gave a very interesting talk on [Weaponized Design](https://shiba.computer/essay/on-weaponised-design/), a process that allows for harm of users within the defined bounds of a designed system. You can read his essay in the link above.
 
-### Friday (11 January)
+## Friday (11 January)
 
 Elio's presentation was on Friday, about [Style Guides](https://en.wikipedia.org/wiki/Style_guide) and the process of working in the open. He explained our latest projects, how we worked with [SecureDrop](https://ura.design/projects/securedrop), [I2P](https://ura.design/projects/i2p), [Reproducible Builds](https://ura.design/projects/reproducible-builds), [Thunderbird](https://ura.design/projects/thunderbird) etc.
 

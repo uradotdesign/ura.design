@@ -1,5 +1,5 @@
 {{ range . -}}
 {{ $name := .name }}
 {{ $path := printf "%s" $name | printf "%s%s" "brands/" }}
-<a href="{{ .url }}" target="_blank" rel="noopener {{ if eq .name "mastodon" }}me{{ else }}{{ end }}" title="{{ .name | humanize }}" aria-label="Ura Design on {{ .name | humanize }}">{{ partial "fontawesome.html" $path }}</a>
+<a class="social-link" href="{{ .url }}" target="_blank" rel="noopener me" title="{{ .label }}" aria-label="Ura Design on {{ .label }}">{{ partial "fontawesome.html" $path }}</a>
 {{- end -}}

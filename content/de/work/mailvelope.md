@@ -2,7 +2,7 @@
 layout = "work/single"
 theme = "light"
 background = "#CAEBDD"
-accent = "#E30048"
+accent = "#B00038"
 text = "#354236"
 title = "Mailvelope UX & UI Improvements"
 summary = "We made it easier to set up Mailvelope in Nextcloud Mail and send encrypted emails."
@@ -11,13 +11,13 @@ images = ["img/work/mailvelope.webp", "mailvelope"]
 tags = []
 categories = ["Accessibility", "UX Research", "Interaction Design"]
 [links]
-    "Usability study" = "#"
+
     "UI Recommendations" = "https://www.figma.com/design/pQ2Gyc9vlAs41aG8xRWJkr/Mailvelope-x-Nextcloud%3A-UI-Redesign?node-id=0-1&t=UFkc9n8RKB8iFK3Q-1"
 +++
 
-{{< figure class="with-js on-light" src="/img/work/mailvelope-cover.svg" alt="Mailvelope" >}}
+{{< figure class="with-js on-light" src="/img/work/mailvelope-cover.svg" width="747" height="287" alt="Mailvelope" >}}
 {{< figure class="with-js on-dark" src="/img/work/mailvelope-cover-dark.svg" alt="Mailvelope" >}}
-{{< figure class="no-js" src="/img/work/mailvelope-cover.webp" alt="Mailvelope" >}}
+{{< figure class="no-js" src="/img/work/mailvelope-cover.svg" width="747" height="287" alt="Mailvelope" >}}
 
 ## About Mailvelope
 
@@ -37,8 +37,8 @@ We wanted to make sure Mailvelope’s integration with Nextcloud matched the sim
 
 **Addressing usability pain points** by improving clarity of instructions, feedback, and user trust.
 
-{{< figure class="with-js" src="/img/work/mailvelope-key-server.svg" alt="Mailvelope Key Server" >}}
-{{< figure class="no-js" src="/img/work/mailvelope-key-server.webp" alt="Mailvelope Key Server" >}}
+{{< figure class="with-js" src="/img/work/mailvelope-key-server.svg" width="571" height="315" alt="Mailvelope Key Server" >}}
+{{< figure class="no-js" src="/img/work/mailvelope-key-server.svg" width="571" height="315" alt="Mailvelope Key Server" >}}
 
 ## Key Insights
 

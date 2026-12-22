@@ -8,61 +8,31 @@
 
                     <h2>{{ i18n "expertise" }}</h2>
 
-                    <div class="tab pb-4" role="tablist" aria-multiselectable="true">
-                        {{ range (where .Site.RegularPages "Type" "services") }}
-                        <button type="button" role="tab" class="tablinkservice" aria-controls="{{ .Page.Params.id }}"
-                            onclick="service(event, '{{ .Page.Params.id }}')" {{ if eq .Page.Params.weight 1
-                            }}id="firstopen" aria-selected="true" {{ else }}aria-selected="false" {{ end }}>{{
-                            .Page.Params.title }}</button>
+                    <div class="tab pb-4" role="group" aria-label="{{ i18n "expertise" }}">
+                        {{ range $i, $service := where site.RegularPages "Type" "services" }}
+                        <button type="button" class="tablinkservice{{ if not $i }} active{{ end }}"
+                                aria-controls="{{ .Params.id }}" aria-pressed="{{ eq $i 0 }}">{{ .Title }}</button>
                         {{ end }}
                     </div>
-
                 </div>
 
-                <div class="offset-xl-1 col-xl-8 offset-lg-1 col-lg-7 col-12 pt-lg-5 pt-0 d-none d-lg-block">
-                    {{ range (where .Site.RegularPages "Type" "services") }}
-                    <div id="{{ .Page.Params.id }}" class="tabcontentservice">
-                        <p>{{ .Content | markdownify }}</p>
-                            <a class="see-more mt-3" href="{{ "/categories/" | absLangURL }}{{ .Page.Params.id }}">{{ i18n "seeOur" }} {{ .Page.Params.title }} {{ i18n "work" }} {{ partial "fontawesome.html" "solid/arrow-right" }}</a>
+                <div class="offset-xl-1 col-xl-8 offset-lg-1 col-lg-7 col-12 pt-lg-5 pt-0 d-none d-lg-block with-js">
+                    {{ range $i, $service := where site.RegularPages "Type" "services" }}
+                    <div id="{{ .Params.id }}" class="tabcontentservice" {{ if $i }}hidden{{ end }}>
+                        {{ .Content }}
+                        <a class="see-more mt-3" href="{{ "/categories/" | relLangURL }}{{ .Params.id }}/">{{ i18n "seeOur" }} {{ .Title }} {{ i18n "work" }} {{ partial "fontawesome.html" "solid/arrow-right" }}</a>
                     </div>
                     {{ end }}
-                    <script>
-                        document.getElementById("firstopen").click();
-
-                        function service(evt, type) {
-                            // Declare all variables
-                            var i, tabcontentservice, tablinkservice;
-
-                            // Get all elements with class="tabcontentservice" and hide them
-                            tabcontentservice = document.getElementsByClassName("tabcontentservice");
-                            for (i = 0; i < tabcontentservice.length; i++) {
-                                tabcontentservice[i].style.display = "none";
-                            }
-
-                            // Get all elements with class="tablinkservice" and remove the class "active"
-                            tablinkservice = document.getElementsByClassName("tablinkservice");
-                            for (i = 0; i < tablinkservice.length; i++) {
-                                tablinkservice[i].className = tablinkservice[i].className.replace(" active", "");
-                                tablinkservice[i].setAttribute("aria-selected", "false");
-                            }
-
-                            // Show the current tab, and add an "active" class to the button that opened the tab
-                            document.getElementById(type).style.display = "block";
-                            evt.currentTarget.className += " active";
-                            evt.currentTarget.setAttribute("aria-selected", "true");
-                        }
-                    </script>
                 </div>
 
                 <div id="expertise" class="col-12 pt-5 d-block d-lg-none">
                     <h2 class="mb-5">{{ i18n "expertise" }}</h2>
                     {{ range (where .Site.RegularPages "Type" "services") }}
                     <details>
-                        <summary>{{ .Page.Params.title }} {{ partial "fontawesome.html" "solid/chevron-down" }}</summary>
-                        <p class="mb-0">{{ .Content }}
-                        <p>
+                        <summary>{{ .Title }} {{ partial "fontawesome.html" "solid/chevron-down" }}</summary>
+                        {{ .Content }}
                             <a class="see-more w-100 justify-content-center my-3"
-                                href="{{ "/categories/" | absLangURL }}{{ .Page.Params.id }}">See our {{ .Page.Params.title }} Work</a>
+                                href="{{ "/categories/" | absLangURL }}{{ .Page.Params.id }}/">{{ i18n "seeOur" }} {{ .Title }} {{ i18n "work" }}</a>
                     </details>
                     {{ end }}
                 </div>

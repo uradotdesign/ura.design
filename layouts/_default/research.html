@@ -12,35 +12,35 @@
             <div class="row">
                 <div class="col-xl-4 col-lg-4 col-md-6 col-12 mb-4">
                     <div class="research-card">
-                        <h4 class="fw-bolder">Support Open Source</h4>
+                        <h3 class="fw-bolder h4">Support Open Source</h3>
                         <p>Contribute to projects that prioritise transparency and user privacy.</p>
                         <p>{{ partial "fontawesome.html" "thin/handshake-angle" }}</p>
                     </div>
                 </div>
                 <div class="col-xl-4 col-lg-4 col-md-6 col-12 mb-4">
                     <div class="research-card">
-                        <h4 class="fw-bolder">Time Commitment</h4>
+                        <h3 class="fw-bolder h4">Time Commitment</h3>
                         <p>Each session typically lasts 20-40 minutes. You can choose the sessions that fit your schedule.</p>
                         <p>{{ partial "fontawesome.html" "thin/timer" }}</p>
                     </div>
                 </div>
                 <div class="col-xl-4 col-lg-4 col-md-6 col-12 mb-4">
                     <div class="research-card">
-                        <h4 class="fw-bolder">Tasks</h4>
+                        <h3 class="fw-bolder h4">Tasks</h3>
                         <p>Participate in usability tests, try out new features before they’re released, and share your feedback through surveys or interviews.</p>
                         <p>{{ partial "fontawesome.html" "thin/block-question" }}</p>
                     </div>
                 </div>
                 <div class="col-xl-6 col-lg-6 col-md-6 col-12 mb-4">
                     <div class="research-card">
-                        <h4 class="fw-bolder">Your Impact</h4>
+                        <h3 class="fw-bolder h4">Your Impact</h3>
                         <p>Your insights will directly influence the development of open-source projects, making them more user-friendly for everyone.</p>
                         <p>{{ partial "fontawesome.html" "thin/leaf-heart" }}</p>
                     </div>
                 </div>
                 <div class="col-xl-6 col-lg-6 col-md-6 col-12 mb-4">
                     <div class="research-card">
-                        <h4 class="fw-bolder">Incentives</h4>
+                        <h3 class="fw-bolder h4">Incentives</h3>
                         <p>In appreciation of your time, you may receive gift cards, early access to new features, or other rewards.</p>
                         <p>{{ partial "fontawesome.html" "thin/treasure-chest" }}</p>
                     </div>
@@ -61,15 +61,14 @@
                 {{ range first 3 (where (where .Site.RegularPages "Type" "work") "Params.lab" "=" true) }}
                 <div class="col-xl-4 col-lg-12 col-12 pb-xl-0 pb-4 d-flex flex-column work">
                     <a class="zoom-wrapper" href="{{ .Permalink }}" aria-label="{{ .Title }} case study">
-                        <img class="img-fluid w-100 with-js" src="{{ .Site.BaseURL }}/img/work/{{- with .Params.images }}{{ index . 1 }}{{ end -}}.svg" alt="">
-                        <img class="img-fluid w-100 no-js" src="{{ .Site.BaseURL }}/img/work/{{- with .Params.images }}{{ index . 1 }}{{ end -}}.webp" alt="">
+                        <img class="img-fluid w-100" src="{{ index .Params.images 0 | relURL }}" width="640" height="360" loading="lazy" alt="">
                     </a>
                     <a class="title mt-3 mb-0" href="{{ .Permalink }}">{{ .Title }}</a>
                     <p class="mb-0">
                         {{ range $i, $e := .Params.categories -}}
                             {{- if $i -}}, {{ end -}}
                             {{ $value := substr (replace $e " " "") 0 }}
-                            <a class="category" href="{{ "/categories/" | absLangURL }}{{ . | urlize }}" aria-label="{{ i18n "workTagged" }} {{ i18n . }}">{{ i18n $value }}</a>
+                            <a class="category" href="{{ "/categories/" | absLangURL }}{{ . | urlize }}">{{ i18n $value }}</a>
                         {{- end -}}
                     </p>
                 </div>
@@ -90,7 +89,7 @@
                 <div class="col-xl-6 col-lg-6 col-12 mb-4 mb-lg-0">
                     <div class="row align-items-center">
                         <div class="col-xxl-4 col-xl-12 col-12">
-                            <img class="img-fluid pb-3" src="/img/researchers/Anja.png" alt="Anja Xhakani">
+                            <img loading="lazy" width="240" height="240" class="img-fluid pb-3" src="/img/researchers/Anja.png" alt="Anja Xhakani">
                         </div>
                         <div class="col-xxl-8 col-xl-12 col-12">
                             <h3 class="mb-2">Anja Xhakani</h3>
@@ -101,7 +100,7 @@
                 <div class="col-xl-6 col-lg-6 col-12">
                     <div class="row align-items-center">
                         <div class="col-xxl-4 col-xl-12 col-12">
-                            <img class="img-fluid pb-3" src="/img/researchers/Chris.png" alt="Christopher Hunter">
+                            <img loading="lazy" width="240" height="240" class="img-fluid pb-3" src="/img/researchers/Chris.png" alt="Christopher Hunter">
                         </div>
                         <div class="col-xxl-8 col-xl-12 col-12">
                             <h3 class="mb-2">Christopher Hunter</h3>

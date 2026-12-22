@@ -1,4 +1,4 @@
-<span class="inline-svg">
+<span class="inline-svg" aria-hidden="true">
     {{ $fname:=print "assets/icons/" . ".svg" }}
     {{- $svg := readFile $fname -}}
     {{- $commentStrippedSvg := replaceRE "<!--[^>]*-->" "" $svg -}}

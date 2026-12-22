@@ -1,0 +1,23 @@
+<ul class="navbar-nav gap-lg-3">
+  {{ range site.Menus.main }}
+    {{ $path := .URL | relLangURL }}
+    <li class="nav-item">
+      <a class="nav-link{{ if hasPrefix $.RelPermalink $path }} active{{ end }}"
+         {{ if eq $.RelPermalink $path }}aria-current="page"{{ end }} href="{{ $path }}">{{ .Name }}</a>
+    </li>
+  {{ end }}
+</ul>
+{{ if .IsTranslated }}
+  <ul class="navbar-nav flex-row gap-2 ms-lg-4 align-items-center">
+    {{ range .AllTranslations }}
+      <li class="nav-item">
+        {{ if eq .Language.Lang $.Language.Lang }}
+          <span class="nav-link language active text-uppercase" lang="{{ .Language.Lang }}">{{ .Language.Lang }}</span>
+        {{ else }}
+          <a class="nav-link language text-uppercase" lang="{{ .Language.Lang }}" hreflang="{{ .Language.Lang }}"
+             href="{{ .RelPermalink }}" title="{{ .Language.Label }}">{{ .Language.Lang }}</a>
+        {{ end }}
+      </li>
+    {{ end }}
+  </ul>
+{{ end }}

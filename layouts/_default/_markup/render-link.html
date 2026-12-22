@@ -1,4 +1,4 @@
-<a href={{ .Destination | safeURL }}
+<a href="{{ .Destination }}"
     {{ if strings.HasPrefix .Destination "mailto" -}} target="_blank" {{end}}
     {{ if strings.HasPrefix .Destination "http" -}} target="_blank" rel="noopener noreferrer" {{- end }}
     {{ if .Page.Params.accent }} style="color: {{ .Page.Params.accent }};"{{ end }}

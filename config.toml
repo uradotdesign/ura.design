@@ -2,10 +2,8 @@ baseURL = "https://old.ura.design"
 title = "Ura Design"
 
 defaultContentLanguage = "en"
-languageCode = "en-us"
 defaultContentLanguageInSubdir = true
 
-rssLimit  = 300
 copyright = "Some rights reserved. Unless otherwise noted, content on this page is under a Creative Commons license."
 
 archetypeDir = "archetypes"
@@ -16,26 +14,39 @@ publishDir   = "public"
 
 buildDrafts  = false
 buildFuture  = false
-buildExpored = false
-canonifyURLs = true
+buildExpired = false
+canonifyURLs = false
 
 enableRobotsTXT = true
-enableGitInfo   = true
 enableEmoji     = true
 enableMissingTranslationPlaceholders = true
-disableRSS     = false
-disableSitemap = false
-disable404     = false
 disableHugoGeneratorInject = true
 
-pluralizeListTitles = false
+# Keep supporting records available to templates without publishing standalone pages.
+[[cascade]]
+  [cascade.target]
+    path = "/{authors,filters,labs,opentechfund,otfhelp,services,testimonials,source,postfilters}/**"
+  [cascade.build]
+    render = "never"
+[[cascade]]
+  [cascade.target]
+    path = "/{authors,filters,labs,opentechfund,otfhelp,services,testimonials,source,postfilters}"
+  [cascade.build]
+    render = "never"
+[[cascade]]
+  [cascade.target]
+    path = "/{menu,404}"
+  [cascade.sitemap]
+    disable = true
+[[cascade]]
+  [cascade.target]
+    path = "/clients/**"
+    kind = "page"
+  [cascade.build]
+    render = "never"
 
 [permalinks]
   blog = "/blog/:filename/"
-
-#[author]
-#  name = "Ura Design"
-#  email = "hello@ura.design"
 
 [markup]
   [markup.goldmark]
@@ -47,58 +58,31 @@ pluralizeListTitles = false
 
 [taxonomies]
   category = "categories"
-  author   = "authors"
 
 [params]
-  dateform        = "Jan 2, 2006"
-  dateformShort   = "Jan 2"
-  dateformNum     = "2006-01-02"
-  dateformNumTime = "2006-01-02 15:04"
-
-  # Metadata mostly used in document's head
-  description = "Ura is a digital studio which focuses on visual communication solutions tailored for Open Source and Internet Freedom projects."
-  keywords = "design, ux, ui, public, developer, privacy, security, foss, floss"
-  images = ["img/default.png"]
-
-  # Prefix of link to the git commit detail page. GitInfo must be enabled.
-  gitUrl = "https://github.com/uradotdesign/ura.design/commit/"
-
-  # Set disableReadOtherPosts to true in order to hide the links to other posts.
   disableReadOtherPosts = false
-
-  # Integrate Javascript files or stylesheets by adding the url to the external assets or by
-  # linking local files with their path relative to the static folder, e.g. "css/styles.css"
-  customCSS = []
-  customJS  = []
-
-  justifyContent = false
-  contentTypeName = "blog"
 
   # Colors for favicons
   [params.favicon.color]
     mask = "#1F78D1"
     msapplication = "#1F78D1"
 
-  # Social icons
-  [[params.social]]
-    name = "github"
-    url  = "https://github.com/uradotdesign"
-
-  [[params.social]]
-    name = "instagram"
-    url  = "https://instagram.com/uradotdesign"
-  
   [[params.social]]
     name = "linkedin"
-    url  = "https://www.linkedin.com/company/ura/"
-  
+    label = "LinkedIn"
+    url = "https://www.linkedin.com/company/uradotdesign/"
   [[params.social]]
-    name = "mastodon"
-    url  = "https://mastodon.online/@uradotdesign"
+    name = "instagram"
+    label = "Instagram"
+    url = "https://www.instagram.com/uradotdesign"
+  [[params.social]]
+    name = "bluesky"
+    label = "Bluesky"
+    url = "https://bsky.app/profile/uradotdesign"
 
 [languages]
   [languages.en]
-    languageName = "English"
+    label = "English"
     contentDir = "content/en"
     weight    = 1
     copyright = 'Some rights reserved. Unless otherwise noted, content on this page is under a <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener" title="License"> Creative Commons license</a>.'
@@ -135,16 +119,16 @@ pluralizeListTitles = false
   [[languages.en.menu.footer]]
     identifier = "privacy-policy"
     name       = "Privacy Policy"
-    url        = "/privacy"
+    url        = "/privacy/"
     weight     = "2"
   [[languages.en.menu.footer]]
     identifier = "imprint"
     name       = "Imprint"
-    url        = "/imprint"
+    url        = "/imprint/"
     weight     = "3"
 
   [languages.de]
-    languageName = "Deutsch"
+    label = "Deutsch"
     contentDir = "content/de"
     weight    = 2
     copyright = 'Einige Rechte vorbehalten. Sofern nicht anders angegeben, steht der Inhalt dieser Seite unter einer <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener" title="License"> Creative-Commons-Lizenz</a>.'
@@ -181,12 +165,12 @@ pluralizeListTitles = false
   [[languages.de.menu.footer]]
     identifier = "datenschutz"
     name       = "Datenschutz"
-    url        = "/privacy"
+    url        = "/privacy/"
     weight     = "2"
   [[languages.de.menu.footer]]
     identifier = "impressum"
     name       = "Impressum"
-    url        = "/imprint"
+    url        = "/imprint/"
     weight     = "3"
 
 [privacy]
@@ -204,3 +188,21 @@ pluralizeListTitles = false
   [privacy.youtube]
     disable = false
     privacyEnhanced = true
+
+[module]
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "static/img"
+    target = "assets/img"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "node_modules/@fontsource-variable/inter/files"
+    target = "static/fonts/subsets"
+    files = ["*-standard-normal.woff2", "*-standard-italic.woff2"]
+  [[module.mounts]]
+    source = "node_modules/@fontsource-variable/inter/LICENSE"
+    target = "static/fonts/subsets/LICENSE.txt"

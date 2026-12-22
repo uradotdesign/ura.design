@@ -3,7 +3,7 @@ featured = true
 layout = "work/single"
 theme = "light"
 background = "#FAFAFA"
-accent = "#DF320C"
+accent = "#C02C0C"
 text = "#141414"
 title = "Reset Tech: Visual Identity Refresh"
 summary = "We refreshed Reset Tech’s visual identity by leading collaborative workshops, establishing clear guidelines, and creating illustrations for digital platforms, print, and accessible data visualizations. The result is a progressive identity that connects with diverse audiences."
@@ -66,7 +66,7 @@ Instead of a one size fits all approach, Reset Tech’s new visual system became
 
 {{< figure class="with-js on-light" src="/img/work/reset-tech-approach.svg" alt="Reset Tech approach" >}}
 {{< figure class="with-js on-dark" src="/img/work/reset-tech-approach-dark.svg" alt="Reset Tech approach" >}}
-{{< figure class="no-js" src="/img/work/reset-tech-approach.webp" alt="Reset Tech approach" >}}
+{{< figure class="no-js" src="/img/work/reset-tech-approach.svg" alt="Reset Tech approach" >}}
 
 ## Guidelines & Application
 

@@ -1,0 +1,9 @@
+{{ $work := eq .Section "work" }}
+<div class="tab with-js d-flex flex-wrap gap-2 mb-4" id="{{ cond $work "work" "posts" }}-filter" role="group" aria-label="{{ .Title }}">
+  <button type="button" class="button-filter selected" data-filter="" aria-pressed="true">
+    {{ i18n (cond $work "allWorks" "allPosts") }}
+  </button>
+  {{ range where site.RegularPages "Type" (cond $work "filters" "postfilters") }}
+    <button type="button" class="button-filter" data-filter="{{ .Params.id }}" aria-pressed="false">{{ .Title }}</button>
+  {{ end }}
+</div>

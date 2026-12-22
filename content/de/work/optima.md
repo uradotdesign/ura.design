@@ -1,7 +1,7 @@
 +++
 layout = "work/single"
 theme = "dark"
-background = "#1A7C83"
+background = "#15616A"
 accent = "#FFD2F9"
 text = "#FFFFFF"
 title = "Internews’ OPTIMA"
@@ -27,16 +27,16 @@ The visual design for Internews’ OPTIMA aims to create a modern, approachable,
 
 ## About the Logo
 
-As part of the logo, the rectangles represent censorship, while the divided OPTIMA stands for the obstacles in communication. The logo of Internews' OPTIMA aims to represent the idea of being able to communicate and understand through distance, division, and censorship. 
+As part of the logo, the rectangles represent censorship, while the divided OPTIMA stands for the obstacles in communication. The logo of Internews' OPTIMA aims to represent the idea of being able to communicate and understand through distance, division, and censorship.
 
 {{< figure class="with-js" src="/img/work/optima-text.svg" alt="Optima logo composition" >}}
 {{< figure class="no-js" src="/img/work/optima-text.webp" alt="Optima logo composition" >}}
 
 ## Visual Style
 
-Internews’ OPTIMA needed a visual style that would be approachable and empowering. 
+Internews’ OPTIMA needed a visual style that would be approachable and empowering.
 
-We designed the visual components in a modular way in order to compliment the energetic dynamic we want to communicate. A little bit glitchy, yet not naive. The graphics of this visual identity will be an abstract combination of geometric shapes and other stylized icons, which help in illustrating a specific concept. 
+We designed the visual components in a modular way in order to compliment the energetic dynamic we want to communicate. A little bit glitchy, yet not naive. The graphics of this visual identity will be an abstract combination of geometric shapes and other stylized icons, which help in illustrating a specific concept.
 
 The illustrations set is flexible and open for changes. Any icon can be added, as long as it is designed in this specific style.
 
@@ -45,9 +45,9 @@ The illustrations set is flexible and open for changes. Any icon can be added, a
 
 ## Independent Slogan
 
-DEFENDING THE INTERNET WITH DATA is OPTIMA’s tagline. 
+DEFENDING THE INTERNET WITH DATA is OPTIMA’s tagline.
 
-It stands in the middle of the two graphic styles, creating a bridge between the logo and the supportive illustrations. 
+It stands in the middle of the two graphic styles, creating a bridge between the logo and the supportive illustrations.
 
 There is no constraint regarding the logo and slogan relationship. The slogan is independent. It may be shown with the logo or just part of the illustrated artworks.
 
@@ -65,7 +65,7 @@ Link: [Internews’ OPTIMA - Brand Book](https://www.figma.com/proto/sf5rhrK9a6t
 
 ## Needs Assessment Report
 
-The Needs Assessment Report “BUILDING CAPACITY FOR INTERNET SHUTDOWN ADVOCACY” , authored by Laura Schwartz-Henderson, was one of the deliverables designed after setting the tone. 
+The Needs Assessment Report “BUILDING CAPACITY FOR INTERNET SHUTDOWN ADVOCACY” , authored by Laura Schwartz-Henderson, was one of the deliverables designed after setting the tone.
 
 The report was redesigned with a new layout based on the recently designed visual identity, adding more diversity to the visual style.
 

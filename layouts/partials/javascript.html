@@ -1,9 +1,12 @@
-{{ $bootstrap := resources.Get "js/bootstrap.bundle.min.js" }}
-{{ $secureJS := slice $bootstrap | resources.Concat "bundle.js" | resources.Minify | resources.Fingerprint "sha256" }}
-<script src="{{ $secureJS.RelPermalink }}" integrity="{{ $secureJS.Data.Integrity }}"></script>
-
-{{ range $val := $.Site.Params.customJS }}
-{{ if gt (len $val) 0 }}
-<script src="{{ $val }}"></script>
+{{ if or (eq .Type "about") (eq .Type "clients") }}
+  {{ $carousel := resources.Get "js/carousel.js" | js.Build (dict "minify" true) | fingerprint }}
+  <script defer src="{{ $carousel.RelPermalink }}" integrity="{{ $carousel.Data.Integrity }}"></script>
 {{ end }}
+{{ if .HasShortcode "ba-slider" }}
+  {{ $slider := resources.Get "js/before-after-slider.js" | minify | fingerprint }}
+  <script defer src="{{ $slider.RelPermalink }}" integrity="{{ $slider.Data.Integrity }}"></script>
+{{ end }}
+{{ if .HasShortcode "lottie" }}
+  {{ $player := resources.Get "js/lottie-player.js" | minify | fingerprint }}
+  <script defer src="{{ $player.RelPermalink }}" integrity="{{ $player.Data.Integrity }}"></script>
 {{ end }}

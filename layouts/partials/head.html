@@ -1,70 +1,75 @@
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-<meta charset="UTF-8" />
-<meta name="author"
-  content="{{ if .Params.author }}{{ .Params.author }}{{ else }}{{ range .Site.Author }}{{ . }} {{ end }}{{ end }}" />
-<meta name="description"
-  content="{{ if .Site.Params.description }}{{ .Site.Params.description }}{{ else if .Page.Params.description }}{{ .Page.Params.description }}{{ else }}{{ .Description | default ( .Summary | plainify | truncate 100 ) }}{{ end }}" />
-<meta name="keywords"
-  content="{{ .Site.Params.keywords }}{{ if .Params.tags }}{{ range .Params.tags }}, {{ . }}{{ end }}{{ end }}" />
-<meta name="robots" content="noodp" />
-<meta name="theme-color" content="{{ if .Params.background }}{{ .Params.background }}{{ else }}#1F78D1{{ end }}" />
-<link rel="canonical" href="{{ .Permalink }}" />
-
-{{ if .IsTranslated }}
-	{{ range .Translations }}
-	<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}" title="{{ .Language.LanguageName }}">
-	{{ end }}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{ $title := partial "title.html" . }}
+{{ $description := partial "description.html" . }}
+{{ $article := and .IsPage (eq .Section "blog") }}
+{{ $image := "img/default.png" }}
+{{ if $article }}
+  {{ with .Params.image }}{{ $image = . }}{{ end }}
+{{ else if and .IsPage (eq .Section "work") }}
+  {{ with .Params.images }}{{ $image = index . 0 }}{{ end }}
 {{ end }}
-
-{{ block "title" . }}
-<title>
-  {{ if .IsHome }} {{ $.Site.Title }} {{ else }} {{ .Title }} :: {{ $.Site.Title }} {{ end }}
-</title>
+{{ $preview := resources.Get (strings.TrimPrefix "/" $image) }}
+{{ $image = $image | absURL }}
+{{ $alt := cond (or $article (and .IsPage (eq .Section "work"))) .Title "Ura Design" }}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $description }}">
+<meta name="theme-color" content="{{ .Params.background | default "#1b69b6" }}">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+{{ if or (eq .Kind "404") (in (slice "not-found" "menu") .Layout) }}
+  <meta name="robots" content="noindex,follow">
+{{ else }}
+  <link rel="canonical" href="{{ .Permalink }}">
+  {{ range .AllTranslations }}
+    <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+    {{ if eq .Language.Lang "en" }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">{{ end }}
+  {{ end }}
 {{ end }}
-
-<!-- CSS -->
-{{ $options := (dict "targetPath" "main.css" "outputStyle" "compressed" "enableSourceMap" true) }} 
-{{ $style := resources.Get "scss/main.scss" | css.Sass $options }}
-
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:type" content="{{ cond $article "article" "website" }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:image" content="{{ $image }}">
+<meta property="og:image:alt" content="{{ $alt }}">
+<meta property="og:image:width" content="{{ $preview.Width }}">
+<meta property="og:image:height" content="{{ $preview.Height }}">
+<meta property="og:image:type" content="{{ $preview.MediaType.Type }}">
+<meta property="og:locale" content="{{ cond (eq .Language.Lang "de") "de_DE" "en_US" }}">
+{{ range .Translations }}
+  <meta property="og:locale:alternate" content="{{ cond (eq .Language.Lang "de") "de_DE" "en_US" }}">
+{{ end }}
+{{ if $article }}
+  <meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+  {{ range .Params.categories }}<meta property="article:section" content="{{ . }}">{{ end }}
+  {{ range .Params.authors }}
+    {{ with site.GetPage (printf "/authors/%s" (. | urlize)) }}<meta name="author" content="{{ .Params.name }}">{{ end }}
+  {{ end }}
+{{ end }}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $description }}">
+<meta name="twitter:image" content="{{ $image }}">
+<meta name="twitter:image:alt" content="{{ $alt }}">
+{{ with .OutputFormats.Get "rss" }}
+  <link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ $title }}">
+{{ end }}
+<link rel="preload" as="font" href="/fonts/subsets/inter-latin-standard-normal.woff2" type="font/woff2" crossorigin>
+{{ $style := resources.Get "main.css" | fingerprint }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}">
+{{ partial "favicons.html" . }}
+<script>
+  // Reserve space for enhanced controls before the browser lays out the page.
+  document.documentElement.classList.add("js");
+  document.addEventListener("error", event => {
+    if (event.target.id === "site-script") document.documentElement.classList.remove("js");
+  }, true);
+  try {
+    if (localStorage.getItem("data-theme") === "dark") document.documentElement.dataset.theme = "dark";
+  } catch {}
+</script>
+{{ $script := resources.Get "js/site.js" | minify | fingerprint }}
+<script defer id="site-script" src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
 {{ if hugo.IsProduction }}
-  {{ $style = $style | css.PostCSS | resources.Fingerprint "sha256" }}
-{{ end }}
-
-<link rel="stylesheet" href="{{ $style.RelPermalink }}" />
-
-{{ range $val := $.Site.Params.customCSS }} {{ if gt (len $val) 0 }}
-<link rel="stylesheet" type="text/css" href="{{ $val }}" integrity="{{ $style.Data.Integrity }}" />
-{{ end }} 
-{{ end }}
-
-{{ partial "noscript.html" . }}
-{{ partial "animation.html" . }}
-
-<!-- Icons -->
-{{- partial "favicons.html" . }} 
-{{- template "_internal/schema.html" . }}
-{{- template "_internal/opengraph.html" . }}
-{{- template "_internal/twitter_cards.html" . }}
-{{ range .Params.categories }}
-<meta property="article:section" content="{{ . }}" />
-{{ end }} 
-{{ if isset .Params "date" }}
-<meta property="article:published_time" content="{{ time .Date }}" />
-{{ end }}
-
-<!-- RSS -->
-{{ with .OutputFormats.Get "rss" -}} 
-{{ printf `<link rel="%s" type="%s" href="%s" title="%s"/>` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }} 
-{{ end -}}
-
-<!-- JSON Feed -->
-{{ if .OutputFormats.Get "json" }}
-<link href="{{ if .OutputFormats.Get "json" }}{{ .Site.BaseURL }}feed.json{{ end }}" rel="alternate" type="application/json" title="{{ .Site.Title }}" /> {{ end }}
-
-<!-- Plausible -->
 <script defer data-domain="ura.design" src="https://stats.ura.design/js/script.js"></script>
-
-<!-- Custom head tags -->
-{{- if templates.Exists "partials/extra-head.html" -}}
-{{ partial "extra-head.html" . }}
-{{- end }}
+{{ end }}

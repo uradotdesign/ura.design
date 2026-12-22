@@ -1,0 +1,7 @@
+{{ $label := .Title }}
+{{ if in (slice "culture" "projects" "news" "events") (.Data.Term | lower) }}
+  {{ with site.GetPage (printf "/postfilters/%s" (.Data.Term | lower)) }}{{ $label = .Title }}{{ end }}
+{{ else }}
+  {{ $label = i18n (replace .Title " " "") }}
+{{ end }}
+{{ return $label }}
