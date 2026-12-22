@@ -96,12 +96,11 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
 &lt;/div&gt;
 &lt;div class="col-lg-3 col-12 mt-lg-0 mt-4"&gt;
 &lt;p&gt;&lt;a href="https://old.ura.design/img/blog/ergi-interview.webp"
-&gt;
-&lt;img src="https://old.ura.design/img/blog/ergi-interview.webp" alt="Ergi" class=""
+&gt;&lt;picture&gt;
+&lt;source type="image/avif" srcset="https://old.ura.design/variants/65f5c066cb3a0b71-400.avif 400w, https://old.ura.design/variants/65f5c066cb3a0b71-704.avif 704w, https://old.ura.design/variants/65f5c066cb3a0b71-808.avif 808w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"&gt;&lt;img src="https://old.ura.design/img/blog/ergi-interview.webp" alt="Ergi"
 width="808" height="1171"
-srcset="https://old.ura.design/img/blog/ergi-interview_hu_28be406fdaa48653.webp 600w, https://old.ura.design/img/blog/ergi-interview.webp 808w"
-sizes="(max-width: 768px) 100vw, 800px"
-loading="lazy"&gt;
+srcset="https://old.ura.design/variants/65f5c066cb3a0b71-400.webp 400w, https://old.ura.design/variants/65f5c066cb3a0b71-704.webp 704w, https://old.ura.design/img/blog/ergi-interview.webp 808w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+fetchpriority="high"&gt;&lt;/picture&gt;
 &lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;/div&gt;</description><content:encoded><![CDATA[<div class="row">
@@ -113,22 +112,12 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
     
     
     
->
-
-
-<img src="/img/blog/ergi-interview.webp" alt="Ergi" class=""
-  
-    width="808" height="1171"
-    
-      
-      
-      
-      srcset="/img/blog/ergi-interview_hu_28be406fdaa48653.webp 600w, /img/blog/ergi-interview.webp 808w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+><picture>
+    <source type="image/avif" srcset="/variants/65f5c066cb3a0b71-400.avif 400w, /variants/65f5c066cb3a0b71-704.avif 704w, /variants/65f5c066cb3a0b71-808.avif 808w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/ergi-interview.webp" alt="Ergi"
+     width="808" height="1171"
+     
+     srcset="/variants/65f5c066cb3a0b71-400.webp 400w, /variants/65f5c066cb3a0b71-704.webp 704w, /img/blog/ergi-interview.webp 808w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     fetchpriority="high"></picture>
 </a></p>
 </div>
 </div>
@@ -185,11 +174,24 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
 &lt;p&gt;From our interactions, a recurring sentiment emerged: many clients expressed a preference for a more structured engagement with us. They desired a support contract model, where they could allocate a set monthly budget. In return, we’d reserve dedicated time for them consistently each month.&lt;/p&gt;</description><content:encoded><![CDATA[<p>Over our years immersed in the open source community, we’ve forged invaluable relationships. This spans both commercial and non-profit open source projects. Many of these collaborations entailed continuous projects that often involved paperwork and, for organizations, even procurement processes.</p>
 <p>From our interactions, a recurring sentiment emerged: many clients expressed a preference for a more structured engagement with us. They desired a support contract model, where they could allocate a set monthly budget. In return, we’d reserve dedicated time for them consistently each month.</p>
 <p>Navigating the digital landscape is no easy task, especially for organizations in the open source and non-profit sectors. These sectors have unique challenges that can sometimes feel overwhelming. With this understanding, we’re delighted to introduce Bridgebeam, a SaaS-like design subscription site powered by Ura.</p>
-<p><figure class="with-js on-light"><img src="/img/blog/bridgebeam-logo.svg" alt="Bridgebeam logo" loading="lazy">
+<p><figure class="with-js on-light"><img src="/img/blog/bridgebeam-logo.svg" alt="Bridgebeam logo"
+     width="402" height="113"
+     
+     
+     fetchpriority="high">
 </figure>
-<figure class="with-js on-dark"><img src="/img/blog/bridgebeam-logo-dark.svg" alt="Bridgebeam logo" loading="lazy">
+<figure class="with-js on-dark"><img src="/img/blog/bridgebeam-logo-dark.svg" alt="Bridgebeam logo"
+     width="401" height="113"
+     
+     
+     loading="lazy">
 </figure>
-<figure class="no-js"><img src="/img/blog/bridgebeam-logo.webp" alt="Bridgebeam logo" width="402" height="113" loading="lazy">
+<figure class="no-js"><picture>
+    <source type="image/avif" srcset="/variants/4b9e7b62562563b4-400.avif 400w, /variants/4b9e7b62562563b4-402.avif 402w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/bridgebeam-logo.webp" alt="Bridgebeam logo"
+     width="402" height="113"
+     
+     srcset="/variants/4b9e7b62562563b4-400.webp 400w, /img/blog/bridgebeam-logo.webp 402w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </figure></p>
 <h2 id="why-bridgebeam">Why Bridgebeam?</h2>
 <p><strong>Genuine Understanding</strong>: We&rsquo;ve specifically focused on the open source and non-profit sectors. We&rsquo;re not just here to make things pretty; we&rsquo;re here to understand and solve real problems.</p>
@@ -214,23 +216,50 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
 <p>As part of the Open Tech Fund Secure Usability and Accessibility Lab, we supported Briar with an illustration audit, redesigning a set of illustrations and iconography assets and documenting them for future usage across different platforms.</p>
 <h2 id="process">Process</h2>
 <p>We started by exploring several visual style directions for Briar’s Illustration System, basing the creative process on Briar’s brand identity and communicating with the project leads to better understand the needs and determine the best direction. After refreshing the UI color system, we proposed two main directions for the style of the illustrations, all scalable, having the possibility to create a consistent illustration system out of them.</p>
-<figure class="wide with-js"><img src="/img/blog/briar-illustration-phone.svg" alt="Briar phone illustration" loading="lazy">
+<p><figure class="wide with-js"><img src="/img/blog/briar-illustration-phone.svg" alt="Briar phone illustration"
+     width="1440" height="507"
+     
+     
+     fetchpriority="high">
 </figure>
-<figure class="wide no-js"><img src="/img/blog/briar-illustration-phone.webp" alt="Briar phone illustration" width="1440" height="507" loading="lazy">
-</figure>
+<figure class="wide no-js"><picture>
+    <source type="image/avif" srcset="/variants/8e4a4d242239361a-400.avif 400w, /variants/8e4a4d242239361a-704.avif 704w, /variants/8e4a4d242239361a-1080.avif 1080w, /variants/8e4a4d242239361a-1440.avif 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/briar-illustration-phone.webp" alt="Briar phone illustration"
+     width="1440" height="507"
+     
+     srcset="/variants/8e4a4d242239361a-400.webp 400w, /variants/8e4a4d242239361a-704.webp 704w, /variants/8e4a4d242239361a-1080.webp 1080w, /img/blog/briar-illustration-phone.webp 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
+</figure></p>
 <hr>
 <p>After presenting the visual styles and receiving feedback from the Briar team, we decided to keep elements from both and work on a new direction to replace the current Briar’s App illustrations. We recreated five of the current images for the third visual style using the updated color system and visual style.</p>
-<figure class="wide with-js"><img src="/img/blog/briar-illustrations.svg" alt="Briar device illustrations" loading="lazy">
+<p><figure class="wide with-js"><img src="/img/blog/briar-illustrations.svg" alt="Briar device illustrations"
+     width="1296" height="191"
+     
+     
+     loading="lazy">
 </figure>
-<figure class="wide no-js"><img src="/img/blog/briar-illustrations.webp" alt="Briar device illustrations" width="1296" height="191" loading="lazy">
-</figure>
+<figure class="wide no-js"><picture>
+    <source type="image/avif" srcset="/variants/94c0556db216c417-400.avif 400w, /variants/94c0556db216c417-704.avif 704w, /variants/94c0556db216c417-1080.avif 1080w, /variants/94c0556db216c417-1296.avif 1296w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/briar-illustrations.webp" alt="Briar device illustrations"
+     width="1296" height="191"
+     
+     srcset="/variants/94c0556db216c417-400.webp 400w, /variants/94c0556db216c417-704.webp 704w, /variants/94c0556db216c417-1080.webp 1080w, /img/blog/briar-illustrations.webp 1296w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
+</figure></p>
 <h2 id="illustration-system">Illustration System</h2>
 <p>After deciding on the visual direction, we built an Open source variant-based illustration system with over 368 unique elements, including variants for dark mode and light mode, offering a variety of possible combinations. This way, new illustrations can be created just by dragging &amp; dropping elements and playing with their variants on Figma while preserving the visual consistency.</p>
 <p>We are working to release these illustrations licensed under a Creative Commons license on Figma community as well.</p>
-<figure class="with-js"><img src="/img/blog/briar-illustration-components.svg" alt="Briar device illustrations" loading="lazy">
+<p><figure class="with-js"><img src="/img/blog/briar-illustration-components.svg" alt="Briar device illustrations"
+     width="770" height="504"
+     
+     
+     loading="lazy">
 </figure>
-<figure class="no-js"><img src="/img/blog/briar-illustration-components.webp" alt="Briar device illustrations" width="770" height="504" loading="lazy">
-</figure>
+<figure class="no-js"><picture>
+    <source type="image/avif" srcset="/variants/32b7a129c47599ff-400.avif 400w, /variants/32b7a129c47599ff-704.avif 704w, /variants/32b7a129c47599ff-770.avif 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/briar-illustration-components.webp" alt="Briar device illustrations"
+     width="770" height="504"
+     
+     srcset="/variants/32b7a129c47599ff-400.webp 400w, /variants/32b7a129c47599ff-704.webp 704w, /img/blog/briar-illustration-components.webp 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
+</figure></p>
 <h2 id="an-illustrious-future">An illustrious future</h2>
 <p>We have been working with Briar for over 4 years now. During this time we constantly added new features and designed new experiences. Over time a bit of design debt has been collected, mostly noticeable in the different style and incoherent usage of illustrations, iconography and UI elements. With this we are doing the first step of creating a system for illustrations coherent across the app as well as having the needed ingredients for new illustrations when new features are added in the future
 We hope that this will be the first step in refreshing Briar’s GUI and with more tweaks coming along in the future.</p>
@@ -260,16 +289,36 @@ The survey included 12 questions, a mix of open and closed questions. We shared 
 <h2 id="shaping-the-design">Shaping the design</h2>
 <p>After completing the research phase, we started shaping the design. We decided to take an iterative approach. First, we did tentative design mockups and then tested them with participants’ matching profiles with users extracted from persona development.</p>
 <h3 id="original">Original</h3>
-<figure><img src="/img/blog/httpse-old.webp" alt="HTTPSE Old Interface" width="223" height="419" loading="lazy">
+<figure><picture>
+    <source type="image/avif" srcset="/variants/141529a9e67a7647-223.avif 223w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/httpse-old.webp" alt="HTTPSE Old Interface"
+     width="223" height="419"
+     
+     srcset="/img/blog/httpse-old.webp 223w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     fetchpriority="high"></picture>
 </figure>
 <h3 id="iteration">Iteration</h3>
-<figure><img src="/img/blog/httpse-iteration.webp" alt="HTTPSE Iteration 1 Interface" width="478" height="460" loading="lazy">
+<figure><picture>
+    <source type="image/avif" srcset="/variants/de907ab1d470c183-400.avif 400w, /variants/de907ab1d470c183-478.avif 478w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/httpse-iteration.webp" alt="HTTPSE Iteration 1 Interface"
+     width="478" height="460"
+     
+     srcset="/variants/de907ab1d470c183-400.webp 400w, /img/blog/httpse-iteration.webp 478w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </figure>
 <h3 id="iteration-2--3">Iteration 2 &amp; 3</h3>
-<figure><img src="/img/blog/httpse-iteration2.webp" alt="HTTPSE New Interface" width="319" height="346" loading="lazy">
+<p><figure><picture>
+    <source type="image/avif" srcset="/variants/c9b6e6a8d87c0720-319.avif 319w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/httpse-iteration2.webp" alt="HTTPSE New Interface"
+     width="319" height="346"
+     
+     srcset="/img/blog/httpse-iteration2.webp 319w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </figure>
-<figure><img src="/img/blog/httpse-iteration3.webp" alt="HTTPSE New Interface" width="255" height="185" loading="lazy">
-</figure>
+<figure><picture>
+    <source type="image/avif" srcset="/variants/81c09169a79d4a29-255.avif 255w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/httpse-iteration3.webp" alt="HTTPSE New Interface"
+     width="255" height="185"
+     
+     srcset="/img/blog/httpse-iteration3.webp 255w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
+</figure></p>
 <h2 id="conclusion">Conclusion</h2>
 <p>Designing for a browser extension is quite challenging considering the limited space they offer but we managed to use the space wisely while being mindful to not overcrowd it.</p>
 ]]></content:encoded></item><item><title>Introducing Logobridge</title><link>https://old.ura.design/de/blog/introducing-logobridge/</link><pubDate>Tue, 07 May 2019 18:00:00 +0200</pubDate><guid>https://old.ura.design/de/blog/introducing-logobridge/</guid><description>&lt;p&gt;At Ura we have been constantly working with open source projects to get their branding up to speed. While we love working on fully fledged visual identities for projects, we are aware that some projects simply need a logo to get started and focus on the actual software features. This motivated us to build &lt;a href="https://logobridge.co"
@@ -285,22 +334,12 @@ target="_blank" rel="noopener noreferrer"
     target="_blank" rel="noopener noreferrer"
     
 >Logobridge</a></p>
-<p>
-
-
-<img src="/img/blog/logobridge.webp" alt="Logobridge" class=""
-  
-    width="1500" height="500"
-    
-      
-      
-      
-      srcset="/img/blog/logobridge_hu_3a8b2a0bdeedda9c.webp 600w, /img/blog/logobridge_hu_77b873e581383d75.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/09e07978d1a9b9ec-400.avif 400w, /variants/09e07978d1a9b9ec-704.avif 704w, /variants/09e07978d1a9b9ec-1080.avif 1080w, /variants/09e07978d1a9b9ec-1440.avif 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/09e07978d1a9b9ec-1440.webp" alt="Logobridge"
+     width="1500" height="500"
+     
+     srcset="/variants/09e07978d1a9b9ec-400.webp 400w, /variants/09e07978d1a9b9ec-704.webp 704w, /variants/09e07978d1a9b9ec-1080.webp 1080w, /variants/09e07978d1a9b9ec-1440.webp 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     fetchpriority="high"></picture>
 </p>
 <p>All logos are available in their glyph form and you can tweak or adapt them to your needs, as their <a href="https://creativecommons.org/share-your-work/public-domain/cc0/"
     
@@ -311,22 +350,12 @@ target="_blank" rel="noopener noreferrer"
     target="_blank" rel="noopener noreferrer"
     
 >Open Source Design collective</a>, going towards community outreach and fostering design initiatives in open source.</p>
-<p>
-
-
-<img src="/img/blog/logobridge-scrot.webp" alt="Logobridge Logos" class=""
-  
-    width="772" height="531"
-    
-      
-      
-      
-      srcset="/img/blog/logobridge-scrot_hu_8758dc64720d14f6.webp 600w, /img/blog/logobridge-scrot.webp 772w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/84abea50a9d1e39b-400.avif 400w, /variants/84abea50a9d1e39b-704.avif 704w, /variants/84abea50a9d1e39b-772.avif 772w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/logobridge-scrot.webp" alt="Logobridge Logos"
+     width="772" height="531"
+     
+     srcset="/variants/84abea50a9d1e39b-400.webp 400w, /variants/84abea50a9d1e39b-704.webp 704w, /img/blog/logobridge-scrot.webp 772w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 <p>We hope to add new logos every month and grow the collection of public domain logos. With the amount of unappreciated logo drafts we have lying on our hard drives, we don&rsquo;t think that&rsquo;s going to be hard to pull through. We worked on Logobridge since 2016 but never got it off the ground properly like now. We hope that it will prove more useful to people now. Logobridge is also available in <a href="https://logobridge.co/de"
     
@@ -352,12 +381,11 @@ target="_blank" rel="noopener noreferrer"
 &gt;Underexposed&lt;/a&gt; event organized by &lt;a href="https://simplysecure.org/"
 target="_blank" rel="noopener noreferrer"
 &gt;Simply Secure&lt;/a&gt; in Berlin, Germany.&lt;/p&gt;
-&lt;p&gt;
-&lt;img src="https://old.ura.design/img/blog/underexposed.webp" alt="Underexposed Logo" class=""
+&lt;p&gt;&lt;picture&gt;
+&lt;source type="image/avif" srcset="https://old.ura.design/variants/6a767506f9052e5d-400.avif 400w, https://old.ura.design/variants/6a767506f9052e5d-704.avif 704w, https://old.ura.design/variants/6a767506f9052e5d-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"&gt;&lt;img src="https://old.ura.design/img/blog/underexposed.webp" alt="Underexposed Logo"
 width="750" height="120"
-srcset="https://old.ura.design/img/blog/underexposed_hu_a3517928b5ca3a29.webp 600w, https://old.ura.design/img/blog/underexposed.webp 750w"
-sizes="(max-width: 768px) 100vw, 800px"
-loading="lazy"&gt;
+srcset="https://old.ura.design/variants/6a767506f9052e5d-400.webp 400w, https://old.ura.design/variants/6a767506f9052e5d-704.webp 704w, https://old.ura.design/img/blog/underexposed.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+fetchpriority="high"&gt;&lt;/picture&gt;
 &lt;/p&gt;
 &lt;p&gt;&lt;a href="https://simplysecure.org/underexposed/"
 target="_blank" rel="noopener noreferrer"
@@ -370,22 +398,12 @@ target="_blank" rel="noopener noreferrer"
     target="_blank" rel="noopener noreferrer"
     
 >Simply Secure</a> in Berlin, Germany.</p>
-<p>
-
-
-<img src="/img/blog/underexposed.webp" alt="Underexposed Logo" class=""
-  
-    width="750" height="120"
-    
-      
-      
-      
-      srcset="/img/blog/underexposed_hu_a3517928b5ca3a29.webp 600w, /img/blog/underexposed.webp 750w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/6a767506f9052e5d-400.avif 400w, /variants/6a767506f9052e5d-704.avif 704w, /variants/6a767506f9052e5d-750.avif 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/underexposed.webp" alt="Underexposed Logo"
+     width="750" height="120"
+     
+     srcset="/variants/6a767506f9052e5d-400.webp 400w, /variants/6a767506f9052e5d-704.webp 704w, /img/blog/underexposed.webp 750w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     fetchpriority="high"></picture>
 </p>
 <p><a href="https://simplysecure.org/underexposed/"
     
@@ -404,22 +422,12 @@ target="_blank" rel="noopener noreferrer"
     
 >Georgia Bullen</a>, the Simply Secure Executive Director, quickly introduced the gist of the week.
 We had a chance to get to know all fellows and their projects better, which helped us have a better grasp of their needs and motivations.</p>
-<p>
-
-
-<img src="/img/blog/underexposed-schedule.webp" alt="Sticky notes schedule photo" class=""
-  
-    width="2000" height="1423"
-    
-      
-      
-      
-      srcset="/img/blog/underexposed-schedule_hu_b3600413b8bebd86.webp 600w, /img/blog/underexposed-schedule_hu_d642908c5caf5d46.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/0aa88b19d09b39ee-400.avif 400w, /variants/0aa88b19d09b39ee-704.avif 704w, /variants/0aa88b19d09b39ee-1080.avif 1080w, /variants/0aa88b19d09b39ee-1440.avif 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/0aa88b19d09b39ee-1440.webp" alt="Sticky notes schedule photo"
+     width="2000" height="1423"
+     
+     srcset="/variants/0aa88b19d09b39ee-400.webp 400w, /variants/0aa88b19d09b39ee-704.webp 704w, /variants/0aa88b19d09b39ee-1080.webp 1080w, /variants/0aa88b19d09b39ee-1440.webp 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 <h2 id="tuesday-8-january">Tuesday (8 January)</h2>
 <p>Our first session covered the basics of <a href="https://en.wikipedia.org/wiki/Prototype"
@@ -472,22 +480,12 @@ We had a chance to get to know all fellows and their projects better, which help
     target="_blank" rel="noopener noreferrer"
     
 >Mozilla Offices</a> in Berlin. Many people had registered for the event and the fellows presented one by one their projects and conclusions. We were happy that our mockups were present in their slides and hope that the process continues to turn them into reality soon.</p>
-<p>
-
-
-<img src="/img/blog/underexposed-presentations.webp" alt="Sarah Fox presenting at the Mozilla Offices in front of the audience" class=""
-  
-    width="1600" height="1050"
-    
-      
-      
-      
-      srcset="/img/blog/underexposed-presentations_hu_5a80d9082e04f4ee.webp 600w, /img/blog/underexposed-presentations_hu_8ac389a77c41960c.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/31fafa228fe5d372-400.avif 400w, /variants/31fafa228fe5d372-704.avif 704w, /variants/31fafa228fe5d372-1080.avif 1080w, /variants/31fafa228fe5d372-1440.avif 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/31fafa228fe5d372-1440.webp" alt="Sarah Fox presenting at the Mozilla Offices in front of the audience"
+     width="1600" height="1050"
+     
+     srcset="/variants/31fafa228fe5d372-400.webp 400w, /variants/31fafa228fe5d372-704.webp 704w, /variants/31fafa228fe5d372-1080.webp 1080w, /variants/31fafa228fe5d372-1440.webp 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 <p>After the presentations, we got to discuss with each other and then head over for drinks somewhere close the venue.</p>
 <p>We would like to thank the entire Simply Secure team; Georgia, Ame, Eileen and Molly for being there and organizing a fantastic event. We had a really awesome time and hope to see you all again soon.</p>
@@ -497,32 +495,18 @@ We had a chance to get to know all fellows and their projects better, which help
     
 >Attribution-NonCommercial-ShareAlike 4.0 International</a>).</p>
 ]]></content:encoded></item><item><title>SecureDrop Style Guide</title><link>https://old.ura.design/de/blog/securedrop-styleguide/</link><pubDate>Tue, 25 Dec 2018 12:00:00 +0200</pubDate><guid>https://old.ura.design/de/blog/securedrop-styleguide/</guid><description>&lt;p&gt;Our next project, in the series of funding from OpenTechFund, is SecureDrop. SecureDrop is an open source whistleblower submission system that media organizations can install to securely accept documents from anonymous sources.&lt;/p&gt;
-&lt;p&gt;
-&lt;img src="https://old.ura.design/img/blog/securedrop-thumbnail.webp" alt="SecureDrop" class=""
+&lt;p&gt;&lt;picture&gt;
+&lt;source type="image/avif" srcset="https://old.ura.design/variants/07e797211864628b-400.avif 400w, https://old.ura.design/variants/07e797211864628b-704.avif 704w, https://old.ura.design/variants/07e797211864628b-1000.avif 1000w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"&gt;&lt;img src="https://old.ura.design/img/blog/securedrop-thumbnail.webp" alt="SecureDrop"
 width="1000" height="750"
-srcset="https://old.ura.design/img/blog/securedrop-thumbnail_hu_d75b1388afd41e13.webp 600w, https://old.ura.design/img/blog/securedrop-thumbnail.webp 1000w"
-sizes="(max-width: 768px) 100vw, 800px"
-loading="lazy"&gt;
-&lt;/p&gt;
-&lt;p&gt;During this process we were brought closer with the &lt;a href="https://securedrop.org"
-target="_blank" rel="noopener noreferrer"
-&gt;Project&lt;/a&gt;, getting to know the developers and designers behind it that help create a secure system for whistleblowers. The work we conducted with SecureDrop was part of the OTF Usability Lab, as have been previous ones before.&lt;/p&gt;</description><content:encoded><![CDATA[<p>Our next project, in the series of funding from OpenTechFund, is SecureDrop. SecureDrop is an open source whistleblower submission system that media organizations can install to securely accept documents from anonymous sources.</p>
-<p>
-
-
-<img src="/img/blog/securedrop-thumbnail.webp" alt="SecureDrop" class=""
-  
-    width="1000" height="750"
-    
-      
-      
-      
-      srcset="/img/blog/securedrop-thumbnail_hu_d75b1388afd41e13.webp 600w, /img/blog/securedrop-thumbnail.webp 1000w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+srcset="https://old.ura.design/variants/07e797211864628b-400.webp 400w, https://old.ura.design/variants/07e797211864628b-704.webp 704w, https://old.ura.design/img/blog/securedrop-thumbnail.webp 1000w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+fetchpriority="high"&gt;&lt;/picture&gt;
+&lt;/p&gt;</description><content:encoded><![CDATA[<p>Our next project, in the series of funding from OpenTechFund, is SecureDrop. SecureDrop is an open source whistleblower submission system that media organizations can install to securely accept documents from anonymous sources.</p>
+<p><picture>
+    <source type="image/avif" srcset="/variants/07e797211864628b-400.avif 400w, /variants/07e797211864628b-704.avif 704w, /variants/07e797211864628b-1000.avif 1000w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/securedrop-thumbnail.webp" alt="SecureDrop"
+     width="1000" height="750"
+     
+     srcset="/variants/07e797211864628b-400.webp 400w, /variants/07e797211864628b-704.webp 704w, /img/blog/securedrop-thumbnail.webp 1000w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     fetchpriority="high"></picture>
 </p>
 <p>During this process we were brought closer with the <a href="https://securedrop.org"
     
@@ -560,22 +544,12 @@ target="_blank" rel="noopener noreferrer"
     target="_blank" rel="noopener noreferrer"
     
 >Patreon</a> to help fund the time we help Open Source projects. It was very little but the thought that people would support us kept us fueled. During that time we were also approached by I2P for helping them with updating their website and some branding. We resided to simplify the logo to something which would offer more flexibility and be already an improvement of the former logo. Some months later we also helped with a logo for the I2P Summer Dev Initative.</p>
-<p>
-
-
-<img src="/img/work/i2p_logo.png" alt="I2P New Logo" class=""
-  
-    width="770" height="350"
-    
-      
-      
-      
-      srcset="/img/work/i2p_logo_hu_e55462682fcd738b.webp 600w, /img/work/i2p_logo.png 770w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/9fc85242a505b37f-400.avif 400w, /variants/9fc85242a505b37f-704.avif 704w, /variants/9fc85242a505b37f-770.avif 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/9fc85242a505b37f-770.webp" alt="I2P New Logo"
+     width="770" height="350"
+     
+     srcset="/variants/9fc85242a505b37f-400.webp 400w, /variants/9fc85242a505b37f-704.webp 704w, /variants/9fc85242a505b37f-770.webp 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     fetchpriority="high"></picture>
 </p>
 <p>During this process we were brought closer with the <a href="https://geti2p.net"
     
@@ -596,22 +570,12 @@ target="_blank" rel="noopener noreferrer"
 <h2 id="style-guide">Style Guide</h2>
 <p>As part of this project, we also created an interactive style guide for the I2P project, similar to our past works as part of the Usability Lab. The style guide contains all the necessary elements and assets that make up the I2P brand, categorized in different sections, such as the logo, colors, typography, icons; furthermore components that can be used when designing systems related to I2P and a standalone section about the language used when writing documents/articles/reports on the I2P project.</p>
 <p>Considering the fact that we work with projects related to privacy and security, the style guide also adapts to these rules. The website itself works without problems in the Tor Browser high security settings mode (with JavaScript disabled), meaning the user experience will be the same no matter the browser and its settings.</p>
-<p>
-
-
-<img src="/img/work/i2p_image_1.png" alt="Style Guide website" class=""
-  
-    width="1016" height="312"
-    
-      
-      
-      
-      srcset="/img/work/i2p_image_1_hu_ba3c963c16effbb2.webp 600w, /img/work/i2p_image_1.png 1016w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/44d4be38e8f3c384-400.avif 400w, /variants/44d4be38e8f3c384-704.avif 704w, /variants/44d4be38e8f3c384-1016.avif 1016w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/44d4be38e8f3c384-1016.webp" alt="Style Guide website"
+     width="1016" height="312"
+     
+     srcset="/variants/44d4be38e8f3c384-400.webp 400w, /variants/44d4be38e8f3c384-704.webp 704w, /variants/44d4be38e8f3c384-1016.webp 1016w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 <p>You can see a <a href="https://uradotdesign.github.io/i2p-styleguide"
     
@@ -648,22 +612,12 @@ target="_blank" rel="noopener noreferrer"
     target="_blank" rel="noopener noreferrer"
     
 >job board</a>, puts on events, provides resources, and presents talks targeted at developers and designers interested in working and designing in Open Source.</p>
-<p>
-
-
-<img src="/img/blog/osd-logo.webp" alt="Open Source Design logo" class=""
-  
-    width="760" height="100"
-    
-      
-      
-      
-      srcset="/img/blog/osd-logo_hu_246e3bfa21fb7094.webp 600w, /img/blog/osd-logo.webp 760w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/48a9246de31b4e77-400.avif 400w, /variants/48a9246de31b4e77-704.avif 704w, /variants/48a9246de31b4e77-760.avif 760w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/osd-logo.webp" alt="Open Source Design logo"
+     width="760" height="100"
+     
+     srcset="/variants/48a9246de31b4e77-400.webp 400w, /variants/48a9246de31b4e77-704.webp 704w, /img/blog/osd-logo.webp 760w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     fetchpriority="high"></picture>
 </p>
 <p>Open Source Design Summit itself is an annual event where designers, developers and more join to discuss and work towards internal and external Open Source Design related topics. This includes how to improve our involvement in various projects, improve feedback processes, and work in the open</p>
 <p>Together with the Open Source Design community, we at <a href="https://ura.design/en/"
@@ -721,22 +675,12 @@ In the following months, we coordinated our efforts through monthly calls and <a
     
 >Kosovo</a>.</p>
 <p>During the rather informal gaterhing we spontaneously put up a circle of chairs in the area outside. Did we mention that the weather was fantastic? We even ended up doing many sessions out in the open.</p>
-<p>
-
-
-<img src="/img/blog/osd-agenda-sat.webp" alt="Saturday agenda" class=""
-  
-    width="1280" height="853"
-    
-      
-      
-      
-      srcset="/img/blog/osd-agenda-sat_hu_f0ea71ceda92b876.webp 600w, /img/blog/osd-agenda-sat_hu_744f8a42f2a23c87.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/628244f77497e935-400.avif 400w, /variants/628244f77497e935-704.avif 704w, /variants/628244f77497e935-1080.avif 1080w, /variants/628244f77497e935-1280.avif 1280w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/osd-agenda-sat.webp" alt="Saturday agenda"
+     width="1280" height="853"
+     
+     srcset="/variants/628244f77497e935-400.webp 400w, /variants/628244f77497e935-704.webp 704w, /variants/628244f77497e935-1080.webp 1080w, /img/blog/osd-agenda-sat.webp 1280w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 <p>After a round of introductions, we began brainstorming the schedule for the next 2 days, something which has worked well for us in the past edition as well.</p>
 <h3 id="november-3rd-first-meeting-day">November 3rd (First Meeting Day)</h3>
@@ -765,44 +709,24 @@ In the following months, we coordinated our efforts through monthly calls and <a
     
     target="_blank" rel="noopener noreferrer"
     
->
-
-
-<img src="/img/blog/osd-david-tereza.webp" alt="David and Tereza talk" class=""
-  
-    width="1280" height="853"
-    
-      
-      
-      
-      srcset="/img/blog/osd-david-tereza_hu_41fcb45334c2244e.webp 600w, /img/blog/osd-david-tereza_hu_ba9d97e556fc5678.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+><picture>
+    <source type="image/avif" srcset="/variants/6d2abd9b16f2b67a-400.avif 400w, /variants/6d2abd9b16f2b67a-704.avif 704w, /variants/6d2abd9b16f2b67a-1080.avif 1080w, /variants/6d2abd9b16f2b67a-1280.avif 1280w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/osd-david-tereza.webp" alt="David and Tereza talk"
+     width="1280" height="853"
+     
+     srcset="/variants/6d2abd9b16f2b67a-400.webp 400w, /variants/6d2abd9b16f2b67a-704.webp 704w, /variants/6d2abd9b16f2b67a-1080.webp 1080w, /img/blog/osd-david-tereza.webp 1280w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </a></p>
 <p>Next up we had a very interesting and involving workshop about Cut, Copy &amp; Paste from <a href="https://cameralibre.cc"
     
     target="_blank" rel="noopener noreferrer"
     
 >Sam</a>. The workshop was there to teach beginners about the concept of git as a version control system (as designers usually have to work with git too, which is a showstopper for many at first).</p>
-<p>
-
-
-<img src="/img/blog/osd-sam-workshop.webp" alt="Sam’s workshop" class=""
-  
-    width="1280" height="853"
-    
-      
-      
-      
-      srcset="/img/blog/osd-sam-workshop_hu_108b1fd93f48a336.webp 600w, /img/blog/osd-sam-workshop_hu_c1bdaa211ba305bb.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/e1e5ae9724ea8da8-400.avif 400w, /variants/e1e5ae9724ea8da8-704.avif 704w, /variants/e1e5ae9724ea8da8-1080.avif 1080w, /variants/e1e5ae9724ea8da8-1280.avif 1280w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/osd-sam-workshop.webp" alt="Sam’s workshop"
+     width="1280" height="853"
+     
+     srcset="/variants/e1e5ae9724ea8da8-400.webp 400w, /variants/e1e5ae9724ea8da8-704.webp 704w, /variants/e1e5ae9724ea8da8-1080.webp 1080w, /img/blog/osd-sam-workshop.webp 1280w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 <p>After the workshop, there was lunch at 1 PM and the sessions restarted at 2 PM. In the next sessions, we talked about finalizing our <a href="https://en.wikipedia.org/wiki/Manifesto"
     
@@ -814,22 +738,12 @@ In the following months, we coordinated our efforts through monthly calls and <a
     
 >at our Discourse forum</a> and we think we finally have a ready-to-go version that will be published soon on the website.</p>
 <p>The following topic was about our upcoming events and where should Open Source Design focus on more, a nice discussion that happened outside, in the warm weather (really, Albania is warm even in November).</p>
-<p>
-
-
-<img src="/img/blog/osd-events.webp" alt="Discussing about events" class=""
-  
-    width="1280" height="853"
-    
-      
-      
-      
-      srcset="/img/blog/osd-events_hu_61333ab9293d53bc.webp 600w, /img/blog/osd-events_hu_ca6e82536a08455.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/f541a4ed224c3fb3-400.avif 400w, /variants/f541a4ed224c3fb3-704.avif 704w, /variants/f541a4ed224c3fb3-1080.avif 1080w, /variants/f541a4ed224c3fb3-1280.avif 1280w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/osd-events.webp" alt="Discussing about events"
+     width="1280" height="853"
+     
+     srcset="/variants/f541a4ed224c3fb3-400.webp 400w, /variants/f541a4ed224c3fb3-704.webp 704w, /variants/f541a4ed224c3fb3-1080.webp 1080w, /img/blog/osd-events.webp 1280w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 <p>The next topic was a sharing round where we shared our knowledge and skills. <a href="https://twitter.com/RenataGegaj"
     
@@ -846,40 +760,20 @@ In the following months, we coordinated our efforts through monthly calls and <a
 >I2P</a>. Later, Sam shared some info about the issue of Diffing SVG-s and how difficult it is to process it correctly and with consistent results, because each software tries to do it in their own way.</p>
 <h3 id="november-4th-last-meeting-day">November 4th (Last Meeting Day)</h3>
 <p>The last day started a bit later, which is expected of a Sunday morning
-
-
-
-<img src="/img/blog/osd-agenda-sun.webp" alt="Last day agenda" class=""
-  
-    width="1280" height="960"
-    
-      
-      
-      
-      srcset="/img/blog/osd-agenda-sun_hu_7a6777081bb017dd.webp 600w, /img/blog/osd-agenda-sun_hu_c14516f86077bb00.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<picture>
+    <source type="image/avif" srcset="/variants/7c8c88e5abffe191-400.avif 400w, /variants/7c8c88e5abffe191-704.avif 704w, /variants/7c8c88e5abffe191-1080.avif 1080w, /variants/7c8c88e5abffe191-1280.avif 1280w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/osd-agenda-sun.webp" alt="Last day agenda"
+     width="1280" height="960"
+     
+     srcset="/variants/7c8c88e5abffe191-400.webp 400w, /variants/7c8c88e5abffe191-704.webp 704w, /variants/7c8c88e5abffe191-1080.webp 1080w, /img/blog/osd-agenda-sun.webp 1280w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 <p>We firstly discussed about the Summit itself and how we could build upon community building intiatives (via local meetups for example). Afterwards we split into two groups, where one worked on the new draft of the Manifesto while the other one discussed about the State of Open Source Design tools.</p>
-<p>
-
-
-<img src="/img/blog/osd-whiteboard-sun.webp" alt="Whiteboard" class=""
-  
-    width="1280" height="960"
-    
-      
-      
-      
-      srcset="/img/blog/osd-whiteboard-sun_hu_a5d0e62337b202ab.webp 600w, /img/blog/osd-whiteboard-sun_hu_5989a97636632c13.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/1997734c88a37a31-400.avif 400w, /variants/1997734c88a37a31-704.avif 704w, /variants/1997734c88a37a31-1080.avif 1080w, /variants/1997734c88a37a31-1280.avif 1280w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/osd-whiteboard-sun.webp" alt="Whiteboard"
+     width="1280" height="960"
+     
+     srcset="/variants/1997734c88a37a31-400.webp 400w, /variants/1997734c88a37a31-704.webp 704w, /variants/1997734c88a37a31-1080.webp 1080w, /img/blog/osd-whiteboard-sun.webp 1280w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 <p>We continued talking about ways to build up a budget that Open Source Design can use to extend its activity, changes we would be doing in the Open Source Design website, such as a new theme, the structure of the organisation, the platforms we would use, the politics we would follow, <a href="https://www.wordaz.com/adbusting.html"
     
@@ -891,22 +785,12 @@ In the following months, we coordinated our efforts through monthly calls and <a
     
     target="_blank" rel="noopener noreferrer"
     
->
-
-
-<img src="/img/blog/osd-group-photo.webp" alt="OSD Summit group photo" class=""
-  
-    width="1280" height="612"
-    
-      
-      
-      
-      srcset="/img/blog/osd-group-photo_hu_1e528bcff6ddbe08.webp 600w, /img/blog/osd-group-photo_hu_7483430863af9cf1.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+><picture>
+    <source type="image/avif" srcset="/variants/2d7778c1104ed8da-400.avif 400w, /variants/2d7778c1104ed8da-704.avif 704w, /variants/2d7778c1104ed8da-1080.avif 1080w, /variants/2d7778c1104ed8da-1280.avif 1280w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/osd-group-photo.webp" alt="OSD Summit group photo"
+     width="1280" height="612"
+     
+     srcset="/variants/2d7778c1104ed8da-400.webp 400w, /variants/2d7778c1104ed8da-704.webp 704w, /variants/2d7778c1104ed8da-1080.webp 1080w, /img/blog/osd-group-photo.webp 1280w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </a></p>
 <p>Thanks to the support from <a href="https://stickermule.com"
     
@@ -973,22 +857,12 @@ target="_blank" rel="noopener noreferrer"
     
 >clock tower</a>, a local element from Tirana, and an element of LibreOffice brand. The most difficult and interesting part of the whole creative process was finding a balance between those two elements.</p>
 <p>Let&rsquo;s start it with the logo. For this year conference, we sketched a monoline icon of the clock tower of the city, inside a hexagonal frame as the logo. The clock tower is one of the most popular and most recognizable symbols of Tirana. It is a part of old buildings ensemble of the city center, and it belongs to the city since the beginning of the 19th century.</p>
-<p>
-
-
-<img src="/img/blog/post_libocon_logo.webp" alt="LibOCon Main Logo" class=""
-  
-    width="800" height="300"
-    
-      
-      
-      
-      srcset="/img/blog/post_libocon_logo_hu_42d00c832b68a51b.webp 600w, /img/blog/post_libocon_logo.webp 800w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/9567bd36ef29be95-400.avif 400w, /variants/9567bd36ef29be95-704.avif 704w, /variants/9567bd36ef29be95-800.avif 800w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/post_libocon_logo.webp" alt="LibOCon Main Logo"
+     width="800" height="300"
+     
+     srcset="/variants/9567bd36ef29be95-400.webp 400w, /variants/9567bd36ef29be95-704.webp 704w, /img/blog/post_libocon_logo.webp 800w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     fetchpriority="high"></picture>
 </p>
 <p>For the logotype, we used <a href="https://www.fontsquirrel.com/fonts/zilla-slab"
     
@@ -1000,22 +874,12 @@ target="_blank" rel="noopener noreferrer"
     
 >Aaron Draplin</a> style. We also picked the LibreOffice green and composed it with black and white, to keep the connection with the umbrella brand clear. The [template for the] logo is also easily adapted to next conferences: <em>we can change the city, the year below and replace Tirana clock tower with a certain symbol from the host city</em>.</p>
 <p>Stamps are always closely connected with a certain place and manifest a big event for that place. The idea of the stamp tower came after a brainstorm “how to make an event big”. We see the LibOCon with the importance of a big event not only for the LibreOffice community but even for the city of Tirana. We are working at the local level to make LibreOffice accessible and useful for everyone who works in the public sector. LibOCon 2018 is a big opportunity to show off the benefits of LibreOffice to the actors we are working with.</p>
-<p>
-
-
-<img src="/img/blog/libocon_poster_totebag.webp" alt="LibOCon Poster" class=""
-  
-    width="1574" height="885"
-    
-      
-      
-      
-      srcset="/img/blog/libocon_poster_totebag_hu_8ee29f468424508.webp 600w, /img/blog/libocon_poster_totebag_hu_20143855c2a25c7c.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/71af53fec7af4954-400.avif 400w, /variants/71af53fec7af4954-704.avif 704w, /variants/71af53fec7af4954-1080.avif 1080w, /variants/71af53fec7af4954-1440.avif 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/71af53fec7af4954-1440.webp" alt="LibOCon Poster"
+     width="1574" height="885"
+     
+     srcset="/variants/71af53fec7af4954-400.webp 400w, /variants/71af53fec7af4954-704.webp 704w, /variants/71af53fec7af4954-1080.webp 1080w, /variants/71af53fec7af4954-1440.webp 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 <p>The dates and the venue of the conference are composed in a seal, as they stay for real in postcards. The stamp with the clock tower, the seal of the venue and posters vintage texture make the participants feel like they’re a postcard, as a souvenir from Tirana. The green color of the brand guidelines makes the poster easily identifiable for the community.</p>
 <h2 id="onwards">Onwards</h2>
@@ -1062,16 +926,12 @@ target="_blank" rel="noopener noreferrer"
     
     
 >Usability Lab</a>.</p>
-<p>
-
-
-<img src="/img/work/thunderbird-icon.webp" alt="Thunderbird Revamped Logo" class=""
-  
-    width="425" height="414"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/b4f133f034dfa5df-400.avif 400w, /variants/b4f133f034dfa5df-425.avif 425w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-icon.webp" alt="Thunderbird Revamped Logo"
+     width="425" height="414"
+     
+     srcset="/variants/b4f133f034dfa5df-400.webp 400w, /img/work/thunderbird-icon.webp 425w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     fetchpriority="high"></picture>
 </p>
 <h2 id="new-logo">New Logo</h2>
 <p>After the Firefox logo was revamped in 2017, a Thunderbird contributor filed a <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1404648"
@@ -1089,22 +949,12 @@ target="_blank" rel="noopener noreferrer"
     target="_blank" rel="noopener noreferrer"
     
 >You can read the final Thunderbid Usability Study here</a>.</p>
-<p>
-
-
-<img src="/img/work/thunderbird-onboarding.webp" alt="Thunderbird onboarding" class=""
-  
-    width="775" height="578"
-    
-      
-      
-      
-      srcset="/img/work/thunderbird-onboarding_hu_bbc7410213c146ca.webp 600w, /img/work/thunderbird-onboarding.webp 775w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/e1374caa2c4b3948-400.avif 400w, /variants/e1374caa2c4b3948-704.avif 704w, /variants/e1374caa2c4b3948-775.avif 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-onboarding.webp" alt="Thunderbird onboarding"
+     width="775" height="578"
+     
+     srcset="/variants/e1374caa2c4b3948-400.webp 400w, /variants/e1374caa2c4b3948-704.webp 704w, /img/work/thunderbird-onboarding.webp 775w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 <h2 id="style-guide">Style Guide</h2>
 <p>We talk a lot about style guides as you might have noticed. In fact, recently we wrote an article about why they are so important. Thunderbird is no exception. We developed a full <a href="https://thunderbird.ura.design"
@@ -1121,22 +971,12 @@ target="_blank" rel="noopener noreferrer"
     target="_blank" rel="noopener noreferrer"
     
 >Identihub page</a> where you can easily access the Thunderbird assets.</p>
-<p>
-
-
-<img src="/img/work/thunderbird-mockup.webp" alt="Thunderbird interface mockup" class=""
-  
-    width="774" height="566"
-    
-      
-      
-      
-      srcset="/img/work/thunderbird-mockup_hu_45fcbfdd284beaa3.webp 600w, /img/work/thunderbird-mockup.webp 774w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/cb9933a084638199-400.avif 400w, /variants/cb9933a084638199-704.avif 704w, /variants/cb9933a084638199-774.avif 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/work/thunderbird-mockup.webp" alt="Thunderbird interface mockup"
+     width="774" height="566"
+     
+     srcset="/variants/cb9933a084638199-400.webp 400w, /variants/cb9933a084638199-704.webp 704w, /img/work/thunderbird-mockup.webp 774w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 <h2 id="more-to-come">More to come</h2>
 <p>Furthermore, we are helping with the <a href="https://github.com/thundernest/thunderbird-website/issues/31"
@@ -1178,22 +1018,12 @@ target="_blank" rel="noopener noreferrer"
     target="_blank" rel="noopener noreferrer"
     
 >Figma</a> is gaining popularity, being praised by its focus on unified design systems accessible by all members of a project without reinventing components. Figma emphasized the need for consistency and streamlined the design process by integrating it within a powerful design system. It&rsquo;s one of the primary reasons designers are so excited about it.</p>
-<p>
-
-
-<img src="/img/blog/IconGridBlurry.webp" alt="Icon Grid Display" class=""
-  
-    width="1000" height="452"
-    
-      
-      
-      
-      srcset="/img/blog/IconGridBlurry_hu_e5c9d48c54a3373d.webp 600w, /img/blog/IconGridBlurry.webp 1000w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/c092b2fee08b251a-400.avif 400w, /variants/c092b2fee08b251a-704.avif 704w, /variants/c092b2fee08b251a-1000.avif 1000w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/IconGridBlurry.webp" alt="Icon Grid Display"
+     width="1000" height="452"
+     
+     srcset="/variants/c092b2fee08b251a-400.webp 400w, /variants/c092b2fee08b251a-704.webp 704w, /img/blog/IconGridBlurry.webp 1000w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     fetchpriority="high"></picture>
 </p>
 <p>At the end of the day, style guides serve as a playbook for software creators. They go beyond the debate whether design decisions are justified or not, as long as it&rsquo;s covered within it. They are a single source of truth to help create consistently well designed experiences familiar to the user. It might not be a silver-bullet solution in the short run, but it immensely helps everyone involved be on the same page.</p>
 <h2 id="examples">Examples</h2>
@@ -1225,16 +1055,12 @@ target="_blank" rel="noopener noreferrer"
 &gt;Open Tech Fund&amp;rsquo;s Usability Lab&lt;/a&gt;, providing Usability and Design Services to Internet Freedom projects. If you missed the news, head over to the &lt;a href="https://ura.design/en/blog/ura-now-part-open-tech-funds-usability-lab"
 target="_blank" rel="noopener noreferrer"
 &gt;announcement on our blog.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;
-&lt;img src="https://old.ura.design/img/blog/rb_header.webp" alt="Reproducible Builds Logo" class=""
+&lt;p&gt;&lt;picture&gt;
+&lt;source type="image/avif" srcset="https://old.ura.design/variants/8cd32c1e81cddfb7-400.avif 400w, https://old.ura.design/variants/8cd32c1e81cddfb7-704.avif 704w, https://old.ura.design/variants/8cd32c1e81cddfb7-770.avif 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"&gt;&lt;img src="https://old.ura.design/img/blog/rb_header.webp" alt="Reproducible Builds Logo"
 width="770" height="350"
-srcset="https://old.ura.design/img/blog/rb_header_hu_6ee27f07e2e196d5.webp 600w, https://old.ura.design/img/blog/rb_header.webp 770w"
-sizes="(max-width: 768px) 100vw, 800px"
-loading="lazy"&gt;
-&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://reproducible-builds.org"
-target="_blank" rel="noopener noreferrer"
-&gt;Reproducible Builds&lt;/a&gt; has been the first project we supported as part of the Usability Lab. Reproducible Builds represents a set of software development practices that create an independently-verifiable path from source code to the binary code used by computers.&lt;/p&gt;</description><content:encoded><![CDATA[<p>Earlier this year, we announced our involvement with <a href="http://opentech.fund/lab/usability-lab"
+srcset="https://old.ura.design/variants/8cd32c1e81cddfb7-400.webp 400w, https://old.ura.design/variants/8cd32c1e81cddfb7-704.webp 704w, https://old.ura.design/img/blog/rb_header.webp 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+fetchpriority="high"&gt;&lt;/picture&gt;
+&lt;/p&gt;</description><content:encoded><![CDATA[<p>Earlier this year, we announced our involvement with <a href="http://opentech.fund/lab/usability-lab"
     
     target="_blank" rel="noopener noreferrer"
     
@@ -1243,22 +1069,12 @@ target="_blank" rel="noopener noreferrer"
     target="_blank" rel="noopener noreferrer"
     
 >announcement on our blog.</a></p>
-<p>
-
-
-<img src="/img/blog/rb_header.webp" alt="Reproducible Builds Logo" class=""
-  
-    width="770" height="350"
-    
-      
-      
-      
-      srcset="/img/blog/rb_header_hu_6ee27f07e2e196d5.webp 600w, /img/blog/rb_header.webp 770w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/8cd32c1e81cddfb7-400.avif 400w, /variants/8cd32c1e81cddfb7-704.avif 704w, /variants/8cd32c1e81cddfb7-770.avif 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/rb_header.webp" alt="Reproducible Builds Logo"
+     width="770" height="350"
+     
+     srcset="/variants/8cd32c1e81cddfb7-400.webp 400w, /variants/8cd32c1e81cddfb7-704.webp 704w, /img/blog/rb_header.webp 770w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     fetchpriority="high"></picture>
 </p>
 <p><a href="https://reproducible-builds.org"
     
@@ -1276,22 +1092,12 @@ target="_blank" rel="noopener noreferrer"
     target="_blank" rel="noopener noreferrer"
     
 >Tor style guide</a> we helped set the foundations for in 2016.</p>
-<p>
-
-
-<img src="/img/blog/RB_image_1.webp" alt="Colors Section" class=""
-  
-    width="1134" height="617"
-    
-      
-      
-      
-      srcset="/img/blog/RB_image_1_hu_df321a62bc6d5138.webp 600w, /img/blog/RB_image_1.webp 1134w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/a77a96a072266168-400.avif 400w, /variants/a77a96a072266168-704.avif 704w, /variants/a77a96a072266168-1080.avif 1080w, /variants/a77a96a072266168-1134.avif 1134w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/RB_image_1.webp" alt="Colors Section"
+     width="1134" height="617"
+     
+     srcset="/variants/a77a96a072266168-400.webp 400w, /variants/a77a96a072266168-704.webp 704w, /variants/a77a96a072266168-1080.webp 1080w, /img/blog/RB_image_1.webp 1134w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 <p>The style guide itself features visuals, assets and components ready to be used in Reproducible Builds projects. Additionally, the style guide is free of any 3rd party trackers (including Google Fonts), external libraries and works also with JavaScript disabled / Tor High Security Mode. We even made sure that the style guide is responsive and should work fine on all resolutions.</p>
 <p>The style guide is now migrated to <a href="https://salsa.debian.org/reproducible-builds/reproducible-styleguide"
@@ -1318,12 +1124,11 @@ target="_blank" rel="noopener noreferrer"
 ]]></content:encoded></item><item><title>Ura is now part of Open Tech Fund’s Usability Lab</title><link>https://old.ura.design/de/blog/ura-now-part-open-tech-funds-usability-lab/</link><pubDate>Mon, 12 Mar 2018 12:00:00 +0200</pubDate><guid>https://old.ura.design/de/blog/ura-now-part-open-tech-funds-usability-lab/</guid><description>&lt;p&gt;Starting now, Ura will be providing Usability and Design Services to Internet Freedom projects as part of &lt;a href="https://www.opentech.fund/lab/usability-lab"
 target="_blank" rel="noopener noreferrer"
 &gt;Open Tech Fund’s Usability Lab&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;
-&lt;img src="https://old.ura.design/img/blog/OTF.webp" alt="OTF logo" class=""
+&lt;p&gt;&lt;picture&gt;
+&lt;source type="image/avif" srcset="https://old.ura.design/variants/9133bde681c92c7c-400.avif 400w, https://old.ura.design/variants/9133bde681c92c7c-704.avif 704w, https://old.ura.design/variants/9133bde681c92c7c-1080.avif 1080w, https://old.ura.design/variants/9133bde681c92c7c-1084.avif 1084w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"&gt;&lt;img src="https://old.ura.design/img/blog/OTF.webp" alt="OTF logo"
 width="1084" height="245"
-srcset="https://old.ura.design/img/blog/OTF_hu_71c1a7b0b2f703b8.webp 600w, https://old.ura.design/img/blog/OTF.webp 1084w"
-sizes="(max-width: 768px) 100vw, 800px"
-loading="lazy"&gt;
+srcset="https://old.ura.design/variants/9133bde681c92c7c-400.webp 400w, https://old.ura.design/variants/9133bde681c92c7c-704.webp 704w, https://old.ura.design/variants/9133bde681c92c7c-1080.webp 1080w, https://old.ura.design/img/blog/OTF.webp 1084w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+fetchpriority="high"&gt;&lt;/picture&gt;
 &lt;/p&gt;
 &lt;p&gt;The &lt;a href="https://www.opentech.fund/lab/usability-lab"
 target="_blank" rel="noopener noreferrer"
@@ -1333,22 +1138,12 @@ Unfortunately, few of these software­ development teams have the capacity or ex
     target="_blank" rel="noopener noreferrer"
     
 >Open Tech Fund’s Usability Lab</a>.</p>
-<p>
-
-
-<img src="/img/blog/OTF.webp" alt="OTF logo" class=""
-  
-    width="1084" height="245"
-    
-      
-      
-      
-      srcset="/img/blog/OTF_hu_71c1a7b0b2f703b8.webp 600w, /img/blog/OTF.webp 1084w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/9133bde681c92c7c-400.avif 400w, /variants/9133bde681c92c7c-704.avif 704w, /variants/9133bde681c92c7c-1080.avif 1080w, /variants/9133bde681c92c7c-1084.avif 1084w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/OTF.webp" alt="OTF logo"
+     width="1084" height="245"
+     
+     srcset="/variants/9133bde681c92c7c-400.webp 400w, /variants/9133bde681c92c7c-704.webp 704w, /variants/9133bde681c92c7c-1080.webp 1080w, /img/blog/OTF.webp 1084w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     fetchpriority="high"></picture>
 </p>
 <p>The <a href="https://www.opentech.fund/lab/usability-lab"
     
@@ -1391,22 +1186,12 @@ target="_blank" rel="noopener noreferrer"
     target="_blank" rel="noopener noreferrer"
     
 >Open Source Design community</a>. While being an utopian idea in the beginning, it has become clear to us that bringing Open Source values to Design and vice versa requires more of a culture shift than anything else. Having this mantra in mind, we tried to apply these principles in all communities we were part of. While Ura has a global audience, we care about our roots as well, which are in Tirana, Albania. We were happy to bring young designers in town more information about Open Source Design and the efforts the community is putting into improving Free Software/ Open Source projects.</p>
-<p>
-
-
-<img src="/img/blog/Inkscape-Workshop-1.webp" alt="Inkscape workshop at Open Labs in Tirana" class=""
-  
-    width="5000" height="3338"
-    
-      
-      
-      
-      srcset="/img/blog/Inkscape-Workshop-1_hu_3fd8cd394828837d.webp 600w, /img/blog/Inkscape-Workshop-1_hu_769cce83766c531b.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/260323f7c0458252-400.avif 400w, /variants/260323f7c0458252-704.avif 704w, /variants/260323f7c0458252-1080.avif 1080w, /variants/260323f7c0458252-1440.avif 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/260323f7c0458252-1440.webp" alt="Inkscape workshop at Open Labs in Tirana"
+     width="5000" height="3338"
+     
+     srcset="/variants/260323f7c0458252-400.webp 400w, /variants/260323f7c0458252-704.webp 704w, /variants/260323f7c0458252-1080.webp 1080w, /variants/260323f7c0458252-1440.webp 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     fetchpriority="high"></picture>
  <em>During the workshop</em></p>
 <p>Consequently, we organized another <a href="https://discourse.opensourcedesign.net/t/tirana-albania/573/1"
     
@@ -1417,22 +1202,12 @@ target="_blank" rel="noopener noreferrer"
     target="_blank" rel="noopener noreferrer"
     
 >Open Labs Hackerspace</a>, this time with a deep dive into Inkscape. While there have been a few designers who worked with Adobe tools, everyone was new to Inkscape, so we went all the way from explaining basic tools, to designing a poster and making it production ready. The attendees were free to pick a main topic for their poster and design it themselves. Towards the end things were becoming interesting as people debated on colors, typography and other design rules.</p>
-<p>
-
-
-<img src="/img/blog/Inkscape-Workshop-2.webp" alt="Inkscape workshop at Open Labs in Tirana" class=""
-  
-    width="5000" height="3338"
-    
-      
-      
-      
-      srcset="/img/blog/Inkscape-Workshop-2_hu_5b230fa87e758849.webp 600w, /img/blog/Inkscape-Workshop-2_hu_b6bc432acc1495b8.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/48eec5d07eb43b20-400.avif 400w, /variants/48eec5d07eb43b20-704.avif 704w, /variants/48eec5d07eb43b20-1080.avif 1080w, /variants/48eec5d07eb43b20-1440.avif 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/48eec5d07eb43b20-1440.webp" alt="Inkscape workshop at Open Labs in Tirana"
+     width="5000" height="3338"
+     
+     srcset="/variants/48eec5d07eb43b20-400.webp 400w, /variants/48eec5d07eb43b20-704.webp 704w, /variants/48eec5d07eb43b20-1080.webp 1080w, /variants/48eec5d07eb43b20-1440.webp 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 
 <em>During the workshop</em></p>
 <p>The workshop was great fun and we learnt new things as well! Who said that giving workshops does not teach you something too? We are looking forward to host another workshop soon.</p>
@@ -1441,73 +1216,33 @@ target="_blank" rel="noopener noreferrer"
     target="_blank" rel="noopener noreferrer"
     
 >CC BY SA 4.0</a> Andis Rado</p>
-<p>
-
-
-<img src="/img/blog/Inkscape-Workshop-3.webp" alt="Inkscape workshop at Open Labs in Tirana" class=""
-  
-    width="5000" height="3338"
-    
-      
-      
-      
-      srcset="/img/blog/Inkscape-Workshop-3_hu_99f1d953a8378f21.webp 600w, /img/blog/Inkscape-Workshop-3_hu_c50e191f8ed3bb7.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/ed387ae52072102f-400.avif 400w, /variants/ed387ae52072102f-704.avif 704w, /variants/ed387ae52072102f-1080.avif 1080w, /variants/ed387ae52072102f-1440.avif 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/ed387ae52072102f-1440.webp" alt="Inkscape workshop at Open Labs in Tirana"
+     width="5000" height="3338"
+     
+     srcset="/variants/ed387ae52072102f-400.webp 400w, /variants/ed387ae52072102f-704.webp 704w, /variants/ed387ae52072102f-1080.webp 1080w, /variants/ed387ae52072102f-1440.webp 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
-<p>
-
-
-<img src="/img/blog/Inkscape-Workshop-4.webp" alt="Inkscape workshop at Open Labs in Tirana" class=""
-  
-    width="5000" height="3338"
-    
-      
-      
-      
-      srcset="/img/blog/Inkscape-Workshop-4_hu_8cf124453d2bfafc.webp 600w, /img/blog/Inkscape-Workshop-4_hu_a883c94c3b71cd70.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/77b518d8c5241d80-400.avif 400w, /variants/77b518d8c5241d80-704.avif 704w, /variants/77b518d8c5241d80-1080.avif 1080w, /variants/77b518d8c5241d80-1440.avif 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/77b518d8c5241d80-1440.webp" alt="Inkscape workshop at Open Labs in Tirana"
+     width="5000" height="3338"
+     
+     srcset="/variants/77b518d8c5241d80-400.webp 400w, /variants/77b518d8c5241d80-704.webp 704w, /variants/77b518d8c5241d80-1080.webp 1080w, /variants/77b518d8c5241d80-1440.webp 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
-<p>
-
-
-<img src="/img/blog/Inkscape-Workshop-5.webp" alt="Inkscape workshop at Open Labs in Tirana" class=""
-  
-    width="5000" height="3338"
-    
-      
-      
-      
-      srcset="/img/blog/Inkscape-Workshop-5_hu_6508a1c6382439d8.webp 600w, /img/blog/Inkscape-Workshop-5_hu_9852838dad9523d.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/7b7799b591e7cf51-400.avif 400w, /variants/7b7799b591e7cf51-704.avif 704w, /variants/7b7799b591e7cf51-1080.avif 1080w, /variants/7b7799b591e7cf51-1440.avif 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/7b7799b591e7cf51-1440.webp" alt="Inkscape workshop at Open Labs in Tirana"
+     width="5000" height="3338"
+     
+     srcset="/variants/7b7799b591e7cf51-400.webp 400w, /variants/7b7799b591e7cf51-704.webp 704w, /variants/7b7799b591e7cf51-1080.webp 1080w, /variants/7b7799b591e7cf51-1440.webp 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
-<p>
-
-
-<img src="/img/blog/Inkscape-Workshop-6.webp" alt="Inkscape workshop at Open Labs in Tirana" class=""
-  
-    width="5000" height="3338"
-    
-      
-      
-      
-      srcset="/img/blog/Inkscape-Workshop-6_hu_254aabebc9db00ad.webp 600w, /img/blog/Inkscape-Workshop-6_hu_7d81201fd158d164.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/1ea4814cf39d955e-400.avif 400w, /variants/1ea4814cf39d955e-704.avif 704w, /variants/1ea4814cf39d955e-1080.avif 1080w, /variants/1ea4814cf39d955e-1440.avif 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/1ea4814cf39d955e-1440.webp" alt="Inkscape workshop at Open Labs in Tirana"
+     width="5000" height="3338"
+     
+     srcset="/variants/1ea4814cf39d955e-400.webp 400w, /variants/1ea4814cf39d955e-704.webp 704w, /variants/1ea4814cf39d955e-1080.webp 1080w, /variants/1ea4814cf39d955e-1440.webp 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 ]]></content:encoded></item><item><title>Ura at FOSDEM 2018</title><link>https://old.ura.design/de/blog/ura-fosdem-2018/</link><pubDate>Fri, 09 Feb 2018 12:00:00 +0200</pubDate><guid>https://old.ura.design/de/blog/ura-fosdem-2018/</guid><description>&lt;p&gt;During last weekend the Ura team traveled to Brussels, Belgium to attend &lt;a href="https://fosdem.org/2018/"
 target="_blank" rel="noopener noreferrer"
@@ -1516,22 +1251,12 @@ target="_blank" rel="noopener noreferrer"
     target="_blank" rel="noopener noreferrer"
     
 >FOSDEM</a>. We had the chance to be present at one of the largest conferences in Europe (and probably the largest Free Software/ Open Source one). Just like at CCC, we strive to be at events which promote collaborative projects and initiatives. In addition to that, three members of the team were there as Mozilla Tech Speakers. It can be said that many of us wear various hats at the same time.</p>
-<p>
-
-
-<img src="/img/blog/OSD.webp" alt="OSD booth at FOSDEM" class=""
-  
-    width="4096" height="2304"
-    
-      
-      
-      
-      srcset="/img/blog/OSD_hu_9f650c10ff04a0ea.webp 600w, /img/blog/OSD_hu_94d0a476ff3aa232.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/e2312f1ee941bf14-400.avif 400w, /variants/e2312f1ee941bf14-704.avif 704w, /variants/e2312f1ee941bf14-1080.avif 1080w, /variants/e2312f1ee941bf14-1440.avif 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/e2312f1ee941bf14-1440.webp" alt="OSD booth at FOSDEM"
+     width="4096" height="2304"
+     
+     srcset="/variants/e2312f1ee941bf14-400.webp 400w, /variants/e2312f1ee941bf14-704.webp 704w, /variants/e2312f1ee941bf14-1080.webp 1080w, /variants/e2312f1ee941bf14-1440.webp 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     fetchpriority="high"></picture>
 
 <em>Open Source Design infobooth – By Mariana Balla (Creative Commons – Attribution-ShareAlike 4.0 International)</em></p>
 <p>As part of the <a href="https://opensourcedesign.net/"
@@ -1540,22 +1265,12 @@ target="_blank" rel="noopener noreferrer"
     
 >Open Source Design community</a>, you could find us at the respective infobooth on both days. Members of our team were at the both along with other fellow designers. Together, we emphasized the importance of usability and user centered design in Open Source Projects. At the “Design Clinic” session, attendees could come to us and showcase us their project. By doing so, designers could advise them on the improvements their design would benefit from.</p>
 <p>At the Open Source Design booth, apart talking about our Design philosophy, we also had the chance to tell people about the way we operate and why we are focused on Free and Open Source Software, We were also happy to introduce “Logobridge” our side-project which helps us contribute back to the community as a whole.</p>
-<p>
-
-
-<img src="/img/blog/Elio-FOSDEM2018.webp" alt="Elio during his presentation at FOSDEM 2018" class=""
-  
-    width="4096" height="2304"
-    
-      
-      
-      
-      srcset="/img/blog/Elio-FOSDEM2018_hu_fb69c34f7716bda7.webp 600w, /img/blog/Elio-FOSDEM2018_hu_4dd561efa6e3947b.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/87e1bec66e9cea99-400.avif 400w, /variants/87e1bec66e9cea99-704.avif 704w, /variants/87e1bec66e9cea99-1080.avif 1080w, /variants/87e1bec66e9cea99-1440.avif 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/87e1bec66e9cea99-1440.webp" alt="Elio during his presentation at FOSDEM 2018"
+     width="4096" height="2304"
+     
+     srcset="/variants/87e1bec66e9cea99-400.webp 400w, /variants/87e1bec66e9cea99-704.webp 704w, /variants/87e1bec66e9cea99-1080.webp 1080w, /variants/87e1bec66e9cea99-1440.webp 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 
 <em>During the presentation – By Mariana Balla (Creative Commons – Attribution-ShareAlike 4.0 International)</em></p>
 <p>On the 2nd day, Elio, the founder of Ura presented <a href="https://identihub.co/"
@@ -1568,22 +1283,12 @@ target="_blank" rel="noopener noreferrer"
     
 >demo</a> of the latest version we are launching. During his presentation all attendees had the chance to watch in real time how they could host their visual assets and how to use some of its features, like format conversion of a certain file. Elio emphasized the importance of SVG as the “middleman” between developers and designers and how exciting it can be if in the future we would be able to have a similar version control powered by Git which would be tailored for designers and developers alike.</p>
 <p>Further the attendees were introduced to more technical details of the project. Identihub development and discussion happen on GitHub and contributions from everyone are welcomed. Having said that, everyone who is willing to contribute to the project can do so by either contributing with patches, reporting bugs, suggesting usability improvements or creating mockups. Last but not least you can support the Identihub development financially by signing up for a monthly contribution at our dedicated Patreon.</p>
-<p>
-
-
-<img src="/img/blog/Elio-Identihub.webp" alt="Elio during his presentation about Identihub" class=""
-  
-    width="4096" height="2304"
-    
-      
-      
-      
-      srcset="/img/blog/Elio-Identihub_hu_8425090a6298c05d.webp 600w, /img/blog/Elio-Identihub_hu_94b0aef39cfe628f.webp 1200w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/6adcb2f37223a6e0-400.avif 400w, /variants/6adcb2f37223a6e0-704.avif 704w, /variants/6adcb2f37223a6e0-1080.avif 1080w, /variants/6adcb2f37223a6e0-1440.avif 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/variants/6adcb2f37223a6e0-1440.webp" alt="Elio during his presentation about Identihub"
+     width="4096" height="2304"
+     
+     srcset="/variants/6adcb2f37223a6e0-400.webp 400w, /variants/6adcb2f37223a6e0-704.webp 704w, /variants/6adcb2f37223a6e0-1080.webp 1080w, /variants/6adcb2f37223a6e0-1440.webp 1440w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 
 <em>During the presentation – By Mariana Balla (Creative Commons – Attribution-ShareAlike 4.0 International)</em></p>
 <p>The feedback we received was great! Among others, we are happy to have gone the AGPL route as it ensures full Free Software freedom throughout the journey of Identihub. Unfortunately there were a few technical problems with Elio’s talk recording so we will update you once we have updates.</p>
@@ -1604,22 +1309,12 @@ With this in mind it was clear that that we definitely need to educate the new g
     target="_blank" rel="noopener noreferrer"
     
 >Open Labs hackerspace in Tirana</a>, home of the open source community in Albania.</p>
-<p>
-
-
-<img src="/img/blog/workshop-1.webp" alt="workshop" class=""
-  
-    width="768" height="387"
-    
-      
-      
-      
-      srcset="/img/blog/workshop-1_hu_9d7c9e74602bbd47.webp 600w, /img/blog/workshop-1.webp 768w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/614823e83eafe202-400.avif 400w, /variants/614823e83eafe202-704.avif 704w, /variants/614823e83eafe202-768.avif 768w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/workshop-1.webp" alt="workshop"
+     width="768" height="387"
+     
+     srcset="/variants/614823e83eafe202-400.webp 400w, /variants/614823e83eafe202-704.webp 704w, /img/blog/workshop-1.webp 768w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     fetchpriority="high"></picture>
 </p>
 <p>A room full of young designers was the best first positive feedback from the initiative. Youngsters are the best audience for us since we hope to find the next designer(s) in the room that will work based on the open source design ethics and not the way the proprietary market imposes. During the presentation the participants had the opportunity to:</p>
 <ul>
@@ -1628,22 +1323,12 @@ With this in mind it was clear that that we definitely need to educate the new g
 <li>ways to use GIMP and Inkscape, two of the most used free open source design tools, in an effective and productive way;</li>
 <li>preparation of print-ready files using open source tools.</li>
 </ul>
-<p>
-
-
-<img src="/img/blog/workshop-2.webp" alt="workshop" class=""
-  
-    width="768" height="512"
-    
-      
-      
-      
-      srcset="/img/blog/workshop-2_hu_d1dceefa25941062.webp 600w, /img/blog/workshop-2.webp 768w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/c86b354f2568d4d1-400.avif 400w, /variants/c86b354f2568d4d1-704.avif 704w, /variants/c86b354f2568d4d1-768.avif 768w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/workshop-2.webp" alt="workshop"
+     width="768" height="512"
+     
+     srcset="/variants/c86b354f2568d4d1-400.webp 400w, /variants/c86b354f2568d4d1-704.webp 704w, /img/blog/workshop-2.webp 768w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 <p>In conclusion: it was a great first step in educating the next generation of visual designers about the values designing in the open. We definitely need more of your <a href="https://www.patreon.com/ura"
     
@@ -1651,39 +1336,19 @@ With this in mind it was clear that that we definitely need to educate the new g
     
 >support though Patreon</a> to host even more workshops not only in Albania, but also other countries.<br>
 Interested in the next events? Follow us on Twitter.</p>
-<p>
-
-
-<img src="/img/blog/workshop-3.webp" alt="workshop" class=""
-  
-    width="980" height="653"
-    
-      
-      
-      
-      srcset="/img/blog/workshop-3_hu_7c94b19a0328bc97.webp 600w, /img/blog/workshop-3.webp 980w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/fe8827487048e0d8-400.avif 400w, /variants/fe8827487048e0d8-704.avif 704w, /variants/fe8827487048e0d8-980.avif 980w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/workshop-3.webp" alt="workshop"
+     width="980" height="653"
+     
+     srcset="/variants/fe8827487048e0d8-400.webp 400w, /variants/fe8827487048e0d8-704.webp 704w, /img/blog/workshop-3.webp 980w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
-<p>
-
-
-<img src="/img/blog/workshop-5.webp" alt="workshop" class=""
-  
-    width="980" height="750"
-    
-      
-      
-      
-      srcset="/img/blog/workshop-5_hu_5869e82f8a6d5b12.webp 600w, /img/blog/workshop-5.webp 980w"
-      sizes="(max-width: 768px) 100vw, 800px"
-    
-  
-  loading="lazy">
-
+<p><picture>
+    <source type="image/avif" srcset="/variants/51cfbc3cc1a24790-400.avif 400w, /variants/51cfbc3cc1a24790-704.avif 704w, /variants/51cfbc3cc1a24790-980.avif 980w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"><img src="/img/blog/workshop-5.webp" alt="workshop"
+     width="980" height="750"
+     
+     srcset="/variants/51cfbc3cc1a24790-400.webp 400w, /variants/51cfbc3cc1a24790-704.webp 704w, /img/blog/workshop-5.webp 980w" sizes="(max-width: 767px) calc(100vw - 48px), (max-width: 991px) 672px, (max-width: 1199px) 536px, (max-width: 1399px) 641px, 746px"
+     loading="lazy"></picture>
 </p>
 <p><em>Photos: <a href="http://andisrado.com"
     
