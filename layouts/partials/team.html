@@ -7,7 +7,7 @@
             <div class="col-xl-4 col-lg-6 col-12">
                 <div class="row mb-3 mb-lg-5">
                     <div class="col-xxl-5 col-xl-12 col-5">
-                        <img width="160" height="160" loading="lazy" class="img-fluid pb-3" src="/img/authors/{{ .Page.Params.image }}" alt="">
+                        {{ partial "responsive-image.html" (dict "src" (print "img/authors/" .Params.image) "class" "img-fluid pb-3" "width" 160 "height" 160 "sizes" "160px") }}
                     </div>
                     <div class="col-xxl-7 col-xl-12 col-7 circle-icons">
                         <h3 class="h4 mb-1">{{ .Page.Params.name }}</h3>
@@ -36,7 +36,7 @@
             <div class="col-xl-4 col-lg-6 col-12">
                 <div class="row mb-3 mb-lg-5">
                     <div class="col-xxl-5 col-xl-12 col-5">
-                        <img width="160" height="160" loading="lazy" class="img-fluid pb-3" src="/img/authors/{{ .Page.Params.image }}" alt="">
+                        {{ partial "responsive-image.html" (dict "src" (print "img/authors/" .Params.image) "class" "img-fluid pb-3" "width" 160 "height" 160 "sizes" "160px") }}
                     </div>
                     <div class="col-xxl-7 col-xl-12 col-7 circle-icons">
                         <h3 class="h4 mb-1">{{ .Page.Params.name }}</h3>

@@ -44,6 +44,7 @@ for (const file of files) {
   }
   check(title && title === meta.get("og:title") && title === meta.get("twitter:title"), "title mismatch");
   const description = meta.get("description");
+  check(!/(?:srcset|fetchpriority|loading)=/i.test(description), "image markup in page description");
   check(description && description === meta.get("og:description") && description === meta.get("twitter:description"), "description mismatch");
   check(meta.get("og:type") && meta.get("og:locale") && meta.get("twitter:card"), "incomplete social tags");
   const image = meta.get("og:image");
@@ -67,7 +68,16 @@ for (const file of files) {
       check(!ids.has(a.id), "duplicate id " + a.id);
       ids.add(a.id);
     }
-    if (node.tagName === "img") check(a.alt !== undefined, "missing alt on " + a.src);
+    if (node.tagName === "img") {
+      check(a.alt !== undefined, "missing alt on " + a.src);
+      check(Number(a.width) > 0 && Number(a.height) > 0, "missing dimensions on " + a.src);
+      if (a.src && !a.src.endsWith(".svg")) {
+        const source = node.parentNode.childNodes.find(n => n.tagName === "source" && attr(n).type === "image/avif");
+        check(source && attr(source).srcset.includes(".avif "), "missing AVIF source for " + a.src);
+        check(a.src.endsWith(".webp") && a.srcset && a.sizes, "missing WebP fallback for " + a.src);
+      }
+    }
+    if (a["data-integrity"]) checkLink(a["data-src"]);
     checkLink(a.href);
     checkLink(a.src);
     if (a.srcset) for (const item of a.srcset.split(",")) checkLink(item.trim().split(/\s+/)[0]);

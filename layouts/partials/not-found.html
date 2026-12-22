@@ -19,7 +19,7 @@
               <path d="M183.033 302V263.281H226.751V236.279H183.033V128.271H154.424V236.279H33.8796V234.189L168.889 4.83307H138.673L0.77002 238.85V263.281H154.424V302H183.033Z" fill="#1F78D1" />
               <path d="M676.489 302V263.281H720.207V236.279H676.489V128.271H647.88V236.279H527.335V234.189L662.345 4.83307H632.129L494.226 238.85V263.281H647.88V302H676.489Z" fill="#1F78D1" />
             </svg>
-            <img class="no-js img-fluid" src="/img/404.webp" alt="" />
+            {{ partial "responsive-image.html" (dict "src" "img/404.webp" "class" "no-js img-fluid") }}
             <ul class="d-none works-list">
               {{ range where .Site.RegularPages "Type" "work" }}
                 <li>{{ .RelPermalink }}</li>

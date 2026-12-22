@@ -1,1 +1,1 @@
-{{ partial "responsive-image.html" (dict "src" .Destination "alt" .PlainText) }}
+{{ partial "responsive-image.html" (dict "src" .Destination "alt" .PlainText "priority" (eq .Ordinal 0)) }}

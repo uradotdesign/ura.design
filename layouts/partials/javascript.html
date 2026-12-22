@@ -8,5 +8,5 @@
 {{ end }}
 {{ if .HasShortcode "lottie" }}
   {{ $player := resources.Get "js/lottie-player.js" | minify | fingerprint }}
-  <script defer src="{{ $player.RelPermalink }}" integrity="{{ $player.Data.Integrity }}"></script>
+  <template id="animation-player" data-src="{{ $player.RelPermalink }}" data-integrity="{{ $player.Data.Integrity }}"></template>
 {{ end }}

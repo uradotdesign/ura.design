@@ -34,9 +34,12 @@ for (const button of filters) {
       option.setAttribute("aria-pressed", option === button);
     }
     const filter = button.dataset.filter;
+    let count = 0;
     for (const item of document.querySelectorAll("[data-categories]")) {
       item.hidden = !!filter && !item.dataset.categories.split(" ").includes(filter);
+      if (!item.hidden) count++;
     }
+    document.querySelector("#filter-status").textContent = button.textContent.trim() + " · " + count;
   });
 }
 
@@ -51,6 +54,26 @@ if (animations.length) {
       }
     }, { once: true });
   }
+  const loadPlayer = () => {
+    const source = document.querySelector("#animation-player");
+    if (!source) return;
+    const script = document.createElement("script");
+    script.src = source.dataset.src;
+    script.integrity = source.dataset.integrity;
+    source.remove();
+    document.head.append(script);
+  };
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(entries => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      observer.disconnect();
+      loadPlayer();
+    }, { rootMargin: "300px" });
+    for (const animation of animations) observer.observe(animation.parentElement);
+  } else {
+    loadPlayer();
+  }
+
   for (const action of ["play", "pause", "stop"]) {
     document.querySelectorAll(`#${action}All, [data-animation="${action}"]`).forEach(button => {
       button.addEventListener("click", () => animations.forEach(animation => animation[action]()));

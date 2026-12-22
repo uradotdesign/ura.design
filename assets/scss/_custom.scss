@@ -13,7 +13,7 @@ body {
   font-feature-settings: "calt" 1, "frac" 0, "case" 1, "ccmp" 1, "ss01" 1,
     "ss02" 1, "ss03" 1, "zero" 1;
   overflow-y: scroll;
-  color: $gray-800;
+  color: var(--ink);
 }
 
 @supports (font-variation-settings: normal) {
@@ -72,7 +72,7 @@ header .language.active, #navbar-mobile .language.active {
 
 // Backgrounds
 .background-white {
-  background-color: $white;
+  background-color: var(--surface);
 }
 
 .background-black {
@@ -218,7 +218,7 @@ nav .nav-link {
 #navbar-mobile .language {
   text-decoration: none;
   font-size: 2.5rem;
-  color: #fff;
+  color: $white;
   display: inline-block;
   transition: 0.3s;
   font-weight: 500;
@@ -245,27 +245,6 @@ nav .nav-link {
     font-size: 1.5rem;
     font-weight: 400;
     margin-bottom: 2rem;
-  }
-  a {
-    display: inline-flex;
-    align-items: center;
-    color: $white;
-    border: 2px solid $white;
-    padding: 0.85rem 1.5rem;
-    background-color: transparent;
-    text-decoration: none;
-    transition: 0.25s ease-in-out;
-
-    & span {
-      margin-left: 0.25rem;
-    }
-
-    &:hover,
-    &:focus-visible,
-    &:focus {
-      color: $blue-500;
-      background-color: $white;
-    }
   }
 }
 
@@ -328,7 +307,7 @@ footer {
 }
 
 .otfhelp:not(:last-of-type) {
-  border-bottom: 1px solid $gray-300;
+  border-bottom: 1px solid var(--rule);
 }
 
 #footerNav .nav-link {
@@ -499,12 +478,14 @@ footer {
 
 article.card {
   padding: 1.5rem;
-  background-color: $blue-50;
+  background-color: var(--surface-soft);
   border: none;
-  border-radius: 0;
+  border-radius: var(--radius);
   height: 100%;
 
   & .grayscale {
+    display: block;
+    border-radius: var(--control-radius);
     filter: grayscale(1);
     transition: 0.3s ease-in-out;
     max-height: 20rem;
@@ -519,7 +500,7 @@ article.card {
 
   & .title {
     font-size: 1.5rem;
-    font-weight: 800;
+    font-weight: 700;
     color: $blue-700;
     text-decoration: none;
     line-height: 1.1;
@@ -536,10 +517,14 @@ article .inline-svg {
 }
 
 article.first {
+  border-radius: var(--radius);
+  picture { display: block; overflow: hidden; border-radius: inherit; }
   height: 100%;
   position: relative;
 
   & .grayscale {
+    display: block;
+    border-radius: var(--control-radius);
     filter: grayscale(1);
     transition: 0.3s ease-in-out;
   }
@@ -553,9 +538,10 @@ article.first {
   // Let the headline and summary determine the minimum height of the cover.
   @media (min-width: 1200px) {
     display: grid;
-    img, .data { grid-area: 1 / 1; }
+    picture, .data { grid-area: 1 / 1; }
+    picture { min-width: 0; min-height: 0; }
     img { min-height: 0; margin: 0 !important; }
-    .data { align-self: end; z-index: 1; }
+    .data { align-self: end; z-index: 1; border-radius: 0 var(--radius); }
   }
 
   & .data {
@@ -579,68 +565,13 @@ article.first {
   color: $blue-800;
   padding: 4rem 5rem;
 
-  & a {
-    color: $blue-800;
-  }
-
-  & a.design {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    background-color: $blue-500;
-    color: $white;
-    padding: 1rem clamp(1rem, 3vw, 3rem);
-    border-radius: 0;
-    text-decoration: none;
-    transition: 0.25s ease-in-out;
-
-    &:hover, &:focus-visible {
-      background-color: $blue-800;
-    }
-
-    & span {
-      margin-left: 0.5rem;
-      transition: 0.25s ease-in-out;
-    }
-
-    &:hover,
-    &:focus-visible,
-    &:focus {
-      & span {
-        transform: translateX(0.25rem);
-      }
-    }
-  }
+  border-radius: var(--radius);
 }
 
 .signup {
-  background-color: $blue-600;
+  background-color: $blue-500;
   color: $white;
   padding: 4rem 5rem;
-
-  & a {
-    color: $blue-800;
-  }
-
-  & a.design {
-    color: $white;
-    border: 2px solid $white;
-    padding: 0.5rem 1.5rem;
-    background-color: transparent;
-    text-decoration: none;
-    transition: 0.25s ease-in-out;
-    display: inline-flex;
-    align-items: center;
-    font-weight: 500;
-
-    &:hover,
-    &:focus-visible,
-    &:focus {
-      color: $blue-500 !important;
-      background-color: $white;
-    }
-  }
 }
 
 address {
@@ -746,71 +677,57 @@ address {
 }
 
 .zoom-wrapper {
-  display: inline-block;
+  display: block;
   overflow: hidden;
   width: 100%;
+  border-radius: var(--radius);
+
+  picture, img { display: block; }
 
   & img {
     transition: transform 0.2s ease-in-out;
   }
 }
 
-.see-more {
-  color: $blue-500;
-  border: 2px solid $blue-500;
-  padding: 0.5rem 1.5rem;
-  background-color: transparent;
-  text-decoration: none;
-  transition: 0.25s ease-in-out;
+// One set of dimensions, spacing and interaction states for calls to action.
+.home a, .signup a.design, .schedule a.design, a.see-more, a.book-button, [data-animation] {
   display: inline-flex;
   align-items: center;
-
-  & span {
-    margin-left: 0.5rem;
-
-    &.inline-svg {
-      height: 1.2em;
-      width: 1.2em;
-      top: 0;
-    }
-  }
-
-  &:hover,
-  &:focus-visible,
-  &:focus {
-    color: $white !important;
-    background-color: $blue-500;
-  }
-}
-
-.book-button {
-  color: $gray-800 !important;
-  border: 2px solid $gray-800;
-  padding: 0.5rem 1.5rem;
-  background-color: transparent;
+  justify-content: center;
+  text-align: center;
+  gap: .6rem;
+  min-height: var(--control-height);
+  padding: .7rem 1.35rem;
+  border: 2px solid var(--action);
+  border-radius: var(--control-radius);
+  color: var(--action);
+  background: transparent;
+  font-size: 1rem;
+  line-height: 1.4;
+  font-weight: 600;
   text-decoration: none;
-  transition: 0.25s ease-in-out;
-  display: inline-flex;
-  align-items: center;
+  transition: background-color var(--ease), color var(--ease), border-color var(--ease);
 
-  & span {
-    margin-left: 0.5rem;
-    color: currentColor;
-
-    &.inline-svg {
-      height: 1.2em;
-      width: 1.2em;
-      top: 0;
-    }
-  }
-
-  &:hover,
-  &:focus-visible,
-  &:focus {
-    color: $white !important;
-    background-color: $gray-800;
+  .inline-svg { top: 0; flex: none; transition: transform var(--ease); }
+  &:is(:hover, :focus-visible) {
+    background: var(--action);
+    color: var(--on-action);
+    .inline-svg { transform: translateX(.18rem); }
   }
 }
+.schedule a.design {
+  color: var(--on-action);
+  background: var(--action);
+  &:is(:hover, :focus-visible) {
+    background: var(--action-hover);
+    border-color: var(--action-hover);
+  }
+}
+.home, .signup {
+  --action: #{$white};
+  --on-action: #{$blue-800};
+}
+a.book-button { --action: var(--ink); }
 
 .otfhelp .arrow-link {
   color: $blue-600;
@@ -919,7 +836,7 @@ details summary {
 }
 
 details:not(:last-of-type) {
-  border-bottom: 1px solid $gray-300;
+  border-bottom: 1px solid var(--rule);
 }
 
 details[open] summary svg {
@@ -1065,9 +982,9 @@ details[open] summary svg {
 .work {
   & a.title {
     display: inline-block;
-    font-weight: 400;
-    font-size: 1.5rem;
-    line-height: 120%;
+    font-weight: 600;
+    font-size: 1.4rem;
+    line-height: 1.3;
     color: $gray-900;
     text-decoration: none;
 
@@ -1089,9 +1006,10 @@ details[open] summary svg {
 }
 
 .categories a.title {
-  font-size: 1.5rem;
-  font-weight: 400;
-  color: #18181b;
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: $gray-900;
   text-decoration: none;
 
   &:hover {
@@ -1194,9 +1112,11 @@ details[open] summary svg {
   border: none;
   background: transparent;
   padding: 0;
-  margin-right: 1rem;
-  padding-bottom: 0.5rem;
-  color: $blue-500;
+  padding-inline: .65rem;
+  border-radius: var(--control-radius) var(--control-radius) 0 0;
+  color: var(--action);
+  font-weight: 500;
+  transition: background var(--ease);
   position: relative;
 
   &:after {
@@ -1215,7 +1135,8 @@ details[open] summary svg {
   &:hover,
   &:focus-visible,
   &.selected {
-    color: $blue-800;
+    background: var(--surface-soft);
+    color: var(--action-hover);
 
     &:after {
       transform: scaleX(1);
@@ -1280,7 +1201,7 @@ details[open] summary svg {
   background-color: $white;
   padding: 2rem;
   border: 1px solid $blue-200;
-  border-radius: 1rem;
+  border-radius: var(--radius);
   height: 100%;
 
   & p {
@@ -1350,9 +1271,7 @@ details[open] summary svg {
     max-height: 12rem;
   }
 
-  .button-filter {
-    margin-bottom: 0.5rem;
-  }
+
 
   .post .header {
     margin-top: -5rem;
@@ -1626,7 +1545,7 @@ body :is(a, button, summary, input):focus-visible {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
-.button-filter { min-height: 44px; }
+.button-filter { min-height: var(--control-height); }
 .categories img, article.card .grayscale { aspect-ratio: 16 / 9; object-fit: cover; height: auto; }
 @media (max-width: 1199.98px) {
   article.first .data { width: 100%; padding: 1.5rem; }
@@ -1640,7 +1559,9 @@ footer .copyright a { text-decoration: underline; text-underline-offset: .15em; 
 .client-logo { aspect-ratio: 2; object-fit: contain; }
 @media (max-width: 767.98px) {
   .tab { margin-top: 1.5rem; }
-  .button-filter { margin: 0 .5rem 0 0; }
+  article.first .data { border-radius: 0 0 var(--radius) var(--radius); }
+  .button-filter { margin-bottom: 0; font-size: .95rem; padding-inline: .4rem; }
+  #posts-filter, #work-filter { column-gap: .25rem !important; row-gap: 0 !important; }
   .project > .container-fluid { padding-top: 0 !important; }
   .project .sticky-xl-top { padding-top: 1.5rem !important; }
   .project .sticky-xl-top .mb-5 { margin-bottom: 1.5rem !important; }

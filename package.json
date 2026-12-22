@@ -6,9 +6,10 @@
   },
   "scripts": {
     "styles": "node scripts/styles.mjs",
-    "build": "npm run styles && hugo --minify --cleanDestinationDir --panicOnWarning && node scripts/pages.mjs",
+    "media": "node scripts/media.mjs",
+    "build": "npm run media && npm run styles && hugo --minify --cleanDestinationDir --panicOnWarning && node scripts/pages.mjs",
     "test": "node scripts/check-site.mjs",
-    "dev": "npm run styles && hugo server",
+    "dev": "npm run media && npm run styles && hugo server",
     "test:browser": "node scripts/check-browser.mjs"
   },
   "devDependencies": {
@@ -18,6 +19,7 @@
     "parse5": "8.1.1",
     "playwright-core": "1.66.1",
     "purgecss": "9.1.0",
-    "sass": "2.3.0"
+    "sass": "2.3.0",
+    "sharp": "0.35.6"
   }
 }

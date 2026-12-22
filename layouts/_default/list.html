@@ -15,13 +15,12 @@
         {{ with .Params.images }}
           {{ $image = index . 0 | relURL }}
         {{ else }}
-          {{ $cover := resources.Get (strings.TrimPrefix "/" .Params.image) }}
-          {{ $image = ($cover.Fill "672x378 webp q73").RelPermalink }}
+          {{ $image = .Params.image }}
         {{ end }}
         <div class="col-xl-4 col-md-6 categories">
           <a class="title d-block" href="{{ .RelPermalink }}">
             <span class="zoom-wrapper mb-3">
-              <img class="img-fluid w-100" src="{{ $image }}" width="640" height="360" {{ if eq $i 0 }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} alt="">
+              {{ partial "responsive-image.html" (dict "src" $image "card" (eq .Section "blog") "class" "img-fluid w-100" "sizes" "(max-width: 767px) calc(100vw - 48px), (max-width: 1199px) 45vw, 416px" "priority" (or (eq $i 0) (and (eq .Section "work") (lt $i 3)))) }}
             </span>
             {{ .Title }}
           </a>

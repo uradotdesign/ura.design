@@ -6,8 +6,8 @@ image = "/img/blog/github-ura-thumbnail.webp"
 categories = ["News"]
 +++
 
-{{% figure class="with-js" src="/img/blog/github-ura.svg" alt="GitHub and Ura Design logos" %}}
-{{% figure class="no-js" src="/img/blog/github-ura-thumbnail.webp" alt="GitHub and Ura Design logos" %}}
+{{< figure class="with-js" src="/img/blog/github-ura.svg" alt="GitHub and Ura Design logos" >}}
+{{< figure class="no-js" src="/img/blog/github-ura-thumbnail.webp" alt="GitHub and Ura Design logos" >}}
 
 We're excited to announce that Ura Design has joined GitHub's Secure Open Source (SOSS) Fund as an Ecosystem Partner! The SOSS Fund is a program designed to enhance the security and sustainability of open source projects by providing maintainers with financial support, training, and resources.
 

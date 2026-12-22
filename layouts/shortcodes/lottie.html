@@ -13,6 +13,6 @@
   {{ with .Get "caption" }}<div class="mt-1 fs-5">{{ . }}</div>{{ end }}
 </div>
 {{ if $solo }}
-  <button type="button" class="btn btn-outline-dark" data-animation="play">{{ if eq site.Language.Lang "de" }}Abspielen{{ else }}Play{{ end }}</button>
-  <button type="button" class="btn btn-outline-dark" data-animation="pause">Pause</button>
+  <button type="button" data-animation="play">{{ if eq site.Language.Lang "de" }}Abspielen{{ else }}Play{{ end }}</button>
+  <button type="button" data-animation="pause">Pause</button>
 {{ end }}

@@ -9,6 +9,6 @@ From information architecture to usability testing, we provide the right tools a
 ---
 
 <div class="d-flex align-items-center">
-<img src="/img/certifications/ux-certificate.webp" alt="UX Certified by the Nielsen Norman Group">
+{{< image src="/img/certifications/ux-certificate.webp" alt="UX Certified by the Nielsen Norman Group" >}}
 <p class="mb-0 ms-2">UX Certified by the Nielsen Norman Group<br /><a class="fw-bold color-gray-900" href="https://www.nngroup.com/ux-certification/verify/" target="_blank" rel="noopener noreferrer">#1049847</a></p>
 </div>
