@@ -15,7 +15,7 @@ Right before the end of 2023, I spoke with our Visual Design Lead Ergi. Anything
 
 <div class="col-lg-3 col-12 mt-lg-0 mt-4">
 
-[![Ergi](/img/blog/ergi-interview.webp "Ergi Shkelzeni")](/img/blog/ergi-interview.webp)
+{{< figure src="/img/blog/ergi-interview.webp" alt="Ergi Shkelzeni" link="/img/blog/ergi-interview.webp" sizes="(min-width: 1400px) 169px, (min-width: 1200px) 143px, (min-width: 992px) 116px, (min-width: 768px) 696px, (min-width: 576px) 516px, calc(100vw - 48px)" >}}
 </div>
 
 </div>

@@ -20,7 +20,7 @@
         <div class="col-xl-4 col-md-6 categories">
           <a class="title d-block" href="{{ .RelPermalink }}">
             <span class="zoom-wrapper mb-3">
-              {{ partial "responsive-image.html" (dict "src" $image "card" (eq .Section "blog") "class" "img-fluid w-100" "sizes" "(max-width: 767px) calc(100vw - 48px), (max-width: 1199px) 45vw, 416px" "priority" (or (eq $i 0) (and (eq .Section "work") (lt $i 3)))) }}
+              {{ partial "responsive-image.html" (dict "src" $image "card" (eq .Section "blog") "class" "img-fluid w-100" "sizes" hugo.Data.grid.third "priority" (or (eq $i 0) (and (eq .Section "work") (lt $i 3)))) }}
             </span>
             {{ .Title }}
           </a>

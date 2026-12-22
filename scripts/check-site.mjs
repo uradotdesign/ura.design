@@ -36,6 +36,11 @@ for (const file of files) {
   check(!/\[i18n\]|ZgotmplZ|<no value>/.test(html), "template placeholder");
   check(!/^(en|de)\/(authors|filters|postfilters|labs|opentechfund|otfhelp|services|testimonials|source|clients\/[^/]+)\//.test(file), "internal page published");
   check(sitemap.has(url) === !(hidden || alias), "incorrect sitemap inclusion");
+  check(links.some(l => l.rel === "icon" && l.href), "missing browser icon");
+  if (alias) {
+    check(files.has("favicon.ico"), "missing fallback browser icon");
+    check(tags("meta").map(attr).some(m => m["http-equiv"] === "refresh" && m.content === "0; url=" + target), "incorrect language redirect");
+  }
   check(hidden === !!meta.get("robots")?.includes("noindex"), "incorrect indexing directive");
   if (!hidden) check(canonical.length === 1 && canonical[0].href === target, "incorrect canonical");
   if (!alias) {
