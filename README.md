@@ -22,7 +22,7 @@ The production build cleans generated output in `public/`. The static checks cov
 
 Browser checks serve local files through Playwright request interception and block external requests. They exercise hover and focus states, filters, services, manual testimonials, sliders and contrast mode. They also check navigation when the script download fails, plus light and dark fallbacks with JavaScript disabled. Layout checks run at 320, 390 and 1440 CSS pixels, with extra checks for fallback images at 360, 850 and 1280 pixels. Automated accessibility checks complement keyboard, screen reader and device testing.
 
-To check WebKit locally, run `npx --no-install playwright-core install webkit` followed by `npm run test:browser -- --webkit`.
+CI runs `npm run test:browser -- --chrome` with the stable Chrome installation on the Ubuntu runner. To check WebKit locally, run `npx --no-install playwright-core install webkit` followed by `npm run test:browser -- --webkit`.
 
 ## Publishing
 

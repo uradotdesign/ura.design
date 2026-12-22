@@ -40,8 +40,10 @@ jobs:
       - run: npm audit --audit-level=high
       - run: npm run build
       - run: npm test
-      - run: npx --no-install playwright-core install --with-deps chromium --only-shell
-      - run: npm run test:browser
+      - name: Check routes and interactions in Chrome
+        run: |
+          google-chrome --version
+          npm run test:browser -- --chrome
       - name: Save checked site
         if: github.event_name == 'push'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

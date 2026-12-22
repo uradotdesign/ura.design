@@ -7,7 +7,9 @@ const axe = createRequire(import.meta.url).resolve("axe-core/axe.min.js");
 const origin = "https://old.ura.design";
 const files = new Set(readdirSync("public", { recursive: true }).map(f => f.replaceAll("\\", "/")));
 const pages = [...files].filter(f => f.endsWith(".html"));
-const browser = await (process.argv.includes("--webkit") ? webkit : chromium).launch();
+const browser = process.argv.includes("--webkit")
+  ? await webkit.launch()
+  : await chromium.launch(process.argv.includes("--chrome") ? { channel: "chrome" } : {});
 const results = [];
 
 // Route production URLs directly to the checked build. Never send analytics or form data.
